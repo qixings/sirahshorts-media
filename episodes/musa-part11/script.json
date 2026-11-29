@@ -1,0 +1,120 @@
+{
+ "title": "Musa, Part 11: The Hidden Wisdom",
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Each strange act hid a reason. Now the man revealed them.",
+     "spoken": "Each strange act hid a reason. Now the man revealed them.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "\"The ship belonged to poor people who worked at sea.\"",
+     "spoken": "\"The ship belonged to poor people who worked at sea.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "\"Beyond them was a king who seized every good ship by force.\"",
+     "spoken": "\"Beyond them was a king who seized every good ship by force.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "\"So I chose to make it faulty.\"",
+     "spoken": "\"So I chose to make it faulty.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "\"As for the boy, his parents were believers.\"",
+     "spoken": "\"As for the boy, his parents were believers.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "\"We feared he would burden them with transgression and disbelief.\"",
+     "spoken": "\"We feared he would burden them with transgression and disbelief.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "\"So we wished their Lord would give them one purer, and nearer to mercy.\"",
+     "spoken": "\"So we wished their Lord would give them one purer, and nearer to mercy.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "\"And the wall belonged to two orphan boys in the city.\"",
+     "spoken": "\"And the wall belonged to two orphan boys in the city.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "\"Beneath it was their treasure, and their father had been righteous.\"",
+     "spoken": "\"Beneath it was their treasure, and their father had been righteous.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "\"Your Lord willed they grow up and take it out, as a mercy.\"",
+     "spoken": "\"Your Lord willed they grow up and take it out, as a mercy.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "\"And I did not do it of my own accord.\"",
+     "spoken": "\"And I did not do it of my own accord.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 12,
+     "text": "Three acts that looked wrong, and behind each one, a mercy.",
+     "spoken": "Three acts that looked wrong, and behind each one, a mercy.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 13,
+     "text": "Next, a boy who dreamed of eleven stars. Follow for Prophet Yusuf.",
+     "spoken": "Next, a boy who dreamed of eleven stars. Follow for Prophet Yoosuf.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Quran 18:79-82 (Saheeh International via api.quran.com, checked 2026-11-30)",
+  "Line 1: 18:78 (I will inform you of the interpretation); 2-4: 18:79; 5-6: 18:80; 7: 18:81; 8-10: 18:82; 11: 18:82 (I did it not of my own accord); 12: summary of 18:79-82 (82: as a mercy from your Lord); 13: teaser for Yusuf 12:4.",
+  "Line 4 follows 18:79 (I intended to cause defect in it) without adding a reason beyond the verse's king.",
+  "The boy is never drawn; only the parents' empty home is shown with a lamp. The servant of Allah is only the green cloak. The name Khidr (Sahih al-Bukhari 122) is not spoken."
+ ]
+}
