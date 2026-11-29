@@ -1,0 +1,115 @@
+{
+ "title": "Sirah Shorts Special: The Palm Trunk That Cried",
+ "kind": "special",
+ "fact_notes": [
+  "Sahih al-Bukhari 3583 (Ibn Umar), 3584 (Jabir) and 3585 (Jabir via Anas), fetched from fawazahmed0/hadith-api (eng-bukhari) on 2026-11-29.",
+  "Line 2: 3585, the mosque roof was built over date-palm trunks used as pillars. Line 3: 3583/3585, he stood beside a trunk when giving the sermon.",
+  "Lines 4-6: 3584, an Ansari woman or man offered to make a pulpit, he said 'If you wish', on Friday he went to the pulpit. Narration says 'one of the Ansar' to keep both readings.",
+  "Line 7: 3584 'cried like a child'. Line 8: 3585 'a sound like of a pregnant she-camel' (shortened to she-camel). Line 9: 3584 descended and embraced it. Line 10: 3584 'moaning like a child being quietened', 3585 'it became quiet'.",
+  "Line 11: 3584 'It was crying for what it used to hear of religious knowledge (dhikr) given near to it'; rendered as 'the remembrance it used to hear'.",
+  "Line 12 is a reflection, not a claim. The Prophet (peace be upon him) and the companions are never shown, not even as light: only the mosque, palm trunks, the pulpit and lamps."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A palm trunk cried like a child, and the whole mosque heard it.",
+     "spoken": "A palm trunk cried like a child, and the whole mosque heard it.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 2,
+     "text": "In Madinah, the Prophet's mosque stood on pillars of date palm trunks.",
+     "spoken": "In Madeena, the Prophet's mosque stood on pillars of date palm trunks.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "When the Prophet, peace be upon him, gave a sermon, he stood by one trunk.",
+     "spoken": "When the Prophet, peace be upon him, gave a sermon, he stood by one trunk.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "Then one of the Ansar asked: \"Shall we make a pulpit for you?\"",
+     "spoken": "Then one of the Ansaar asked: \"Shall we make a pulpit for you?\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "He said: \"If you wish.\" So a pulpit was made.",
+     "spoken": "He said: \"If you wish.\" So a pulpit was made.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "On Friday, he went up the pulpit to give the sermon.",
+     "spoken": "On Friday, he went up the pulpit to give the sermon.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "And the palm trunk began to cry, like a child.",
+     "spoken": "And the palm trunk began to cry, like a child.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 8,
+     "text": "The people heard it, like the moaning of a she-camel.",
+     "spoken": "The people heard it, like the moaning of a she-camel.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "The Prophet came down from the pulpit and embraced it.",
+     "spoken": "The Prophet came down from the pulpit and embraced it.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "It moaned like a child being calmed, until it fell quiet.",
+     "spoken": "It moaned like a child being calmed, until it fell quiet.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 11,
+     "text": "He said: \"It cried for the remembrance it used to hear.\"",
+     "spoken": "He said: \"It cried for the remembrance it used to hear.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 12,
+     "text": "A palm trunk longed for his words. What about our hearts? Next is Musa. Follow for Part 11.",
+     "spoken": "A palm trunk longed for his words. What about our hearts? Next is Moosa. Follow for Part eleven.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
