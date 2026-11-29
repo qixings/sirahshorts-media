@@ -1751,6 +1751,26 @@
    "date": "2026-11-24",
    "playlist": "PLZ_eT7sWEYTQ",
    "thumbnail": "custom"
+  },
+  {
+   "kind": "chapter",
+   "prophet": "Musa",
+   "parts": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "From Pharaoh to Khidr",
+   "file": "long/musa-5-9.mp4",
+   "duration": 323.2,
+   "yt_video_id": "E7ZExQI_AaY",
+   "fb_video_id": "1889531679148267",
+   "date": "2026-11-29",
+   "playlist": "PLZ_eT7sWEYTQ",
+   "thumbnail": "pending",
+   "pending": "YouTube quota exceeded after upload: add to playlist PLZ_eT7sWEYTQ and set thumbnail long/musa-5-9.mp4.thumb.jpg on the next run"
   }
  ],
  "comments": {
