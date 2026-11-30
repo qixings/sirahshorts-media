@@ -350,7 +350,7 @@
    "video": "videos/musa-part10.mp4",
    "date": "2026-11-29",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1821102066685758",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -376,7 +376,13 @@
    "wa_text": "A hole in a ship, a pure soul, a wall for a town that refused them. Musa could not stay silent ⛵\n\nProphet Musa (AS), Part 10: Three Strange Acts\n📖 Surah Al-Kahf 18:71-78",
    "fact_notes": "Quran 18:71-78 checked line by line (Saheeh Intl, api.quran.com). 18:74 kept short and non-graphic; the boy is never drawn (a ball on the sand). Name Khidr not spoken.",
    "note": "Made by the daily run 2026-11-28; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster.",
-   "live_check_2026-11-30": "05:05 IST: Facebook live (reel 1821102066685758). NOT on Instagram (latest IG Reel is Part 9); YouTube unchecked (API 403/quota). 8 PM poster apparently did not run; 🚨 sent to Rony."
+   "live_check_2026-11-30": "05:05 IST: Facebook live (reel 1821102066685758). NOT on Instagram (latest IG Reel is Part 9); YouTube unchecked (API 403/quota). 8 PM poster apparently did not run; 🚨 sent to Rony.",
+   "ig_media_id": "18136805158790867",
+   "ig_permalink": "https://www.instagram.com/reel/DgX4FFNBnow/",
+   "yt_video_id": "_yGCz4h4wE4",
+   "pin_id": "228135537374148075",
+   "ig_story_id": "18113181782214032",
+   "posted_note": "Posted late on 2026-11-30 22:22 IST (missed 29 Nov, no poster task that night)"
   },
   {
    "n": 12,
@@ -389,7 +395,7 @@
    "video": "videos/special-palm-trunk.mp4",
    "date": "2026-11-30",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1940702430425916",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -415,7 +421,13 @@
    "pin_description": "A palm trunk cried like a child, and the whole mosque heard it. When a pulpit was made, the palm trunk the Prophet (peace be upon him) used to stand beside cried, until he came down and embraced it. Source: Sahih al-Bukhari 3583, 3584, 3585. #Seerah #IslamicHistory #IslamicStories #Islam",
    "wa_text": "A palm trunk cried like a child, and the whole mosque heard it 🌴\n\nSirah Shorts Special: The Palm Trunk That Cried\n📖 Source: Sahih al-Bukhari 3583, 3584, 3585",
    "fact_notes": "Sahih al-Bukhari 3583 (Ibn Umar), 3584 (Jabir) and 3585 (Jabir via Anas), fetched from fawazahmed0/hadith-api (eng-bukhari) on 2026-11-29. Line 2: 3585, the mosque roof was built over date-palm trunks used as pillars. Line 3: 3583/3585, he stood beside a trunk when giving the sermon. Lines 4-6: 3584, an Ansari woman or man offered to make a pulpit, he said 'If you wish', on Friday he went to the pulpit. Narration says 'one of the Ansar' to keep both readings. Line 7: 3584 'cried like a child'. Line 8: 3585 'a sound like of a pregnant she-camel' (shortened to she-camel). Line 9: 3584 descended and embraced it. Line 10: 3584 'moaning like a child being quietened', 3585 'it became quiet'. Line 11: 3584 'It was crying for what it used to hear of religious knowledge (dhikr) given near to it'; rendered as 'the remembrance it used to hear'. Line 12 is a reflection, not a claim. The Prophet (peace be upon him) and the companions are never shown, not even as light: only the mosque, palm trunks, the pulpit and lamps.",
-   "note": "Made by the daily run 2026-11-29; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Under 60s so the Story should work."
+   "note": "Made by the daily run 2026-11-29; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Under 60s so the Story should work.",
+   "ig_media_id": "17928764526442676",
+   "ig_permalink": "https://www.instagram.com/reel/DgX4LTzBq1D/",
+   "yt_video_id": "xbcW_YXXbfk",
+   "pin_id": "228135537374148076",
+   "ig_story_id": "18212284228373905",
+   "posted_note": "Posted manually 2026-11-30 22:23 IST after the 8 PM poster run did not publish"
   },
   {
    "n": 13,
@@ -2095,6 +2107,11 @@
    "date": "2026-11-30",
    "time_ist": "05:05",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API 403 (stats, comments, musa-5-9 playlist+thumbnail still pending). Musa Part 10 missing on Instagram, alert sent. Made musa-part11 for 1 Dec, FB scheduled. Monday outreach: 0 sent (vidIQ credits 9)."
+  },
+  {
+   "date": "2026-11-30",
+   "time_ist": "22:25",
+   "note": "Manual publish from chat: Musa Part 10 and special-palm-trunk posted to IG (Reel+Story), YouTube (Part 10 added to Musa playlist), Pinterest; Telegram LIVE + WhatsApp posts sent. The 8 PM poster fired at 20:01 but published nothing; cause not visible from chat."
   }
  ]
 }
