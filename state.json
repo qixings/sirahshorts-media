@@ -440,7 +440,7 @@
    "video": "videos/musa-part11.mp4",
    "date": "2026-12-01",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1459181542382879",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -465,7 +465,13 @@
    "pin_description": "A hole in a ship, a boy, a wall. Each one hid a mercy no one could see. The servant of Allah explains the ship, the boy and the wall, and Musa's journey of patience comes to its end. Surah Al-Kahf 18:79-82. #ProphetMusa #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "A hole in a ship, a boy, a wall. Each one hid a mercy no one could see 🌙\n\nProphet Musa (AS), Part 11: The Hidden Wisdom\n📖 Surah Al-Kahf 18:79-82",
    "fact_notes": "Quran 18:79-82 checked line by line (Saheeh Intl, api.quran.com, 2026-11-30). Line 4 follows 18:79 'I intended to cause defect in it' without adding reasons. The boy, parents and orphans are never drawn (house, lamps, wall, chest only). Last Musa part; teases Yusuf 12:4.",
-   "note": "Made by the daily run 2026-11-30; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. End card says PROPHET YUSUF (series end)."
+   "note": "Made by the daily run 2026-11-30; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. End card says PROPHET YUSUF (series end).",
+   "ig_media_id": "18248075236314934",
+   "ig_permalink": "https://www.instagram.com/reel/Dgabn6_Bwgw/",
+   "yt_video_id": "SzwsjWXHMxg",
+   "pin_id": "228135537374179987",
+   "ig_story_id": "18475763209187432",
+   "posted_note": "Posted manually 2026-12-01 22:14 IST after the 8 PM poster run did not publish"
   },
   {
    "n": 14,
@@ -2345,6 +2351,11 @@
    "date": "2026-12-01",
    "time_ist": "05:10",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quota exceeded again (stats, comments, musa-5-9 playlist+thumbnail pending). Made yusuf-part1 for 2 Dec 20:00, FB scheduled (1189382263486140). git push refused (repo not authorized for this scheduled run): files committed via Composio GitHub API, video at 720p due to the 4.7 MB limit; api.quran.com blocked locally, used workbench backup."
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "22:15",
+   "note": "Manual publish from chat: musa-part11 posted to IG (Reel+Story), YouTube (+Musa playlist), Pinterest; Telegram LIVE + WhatsApp sent. 8 PM poster fired 20:04 and published nothing again (second night); it sent a 🚨 per Rony."
   }
  ]
 }
