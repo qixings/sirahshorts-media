@@ -1,0 +1,111 @@
+{
+ "title": "Yusuf, Part 2: The Well",
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "His own brothers planned to make him disappear.",
+     "spoken": "His own brothers planned to make him disappear.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "They said, \"Our father loves Yusuf and his brother more than us.\"",
+     "spoken": "They said, \"Our father loves Yoosuf and his brother more than us.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 3,
+     "text": "\"Kill Yusuf, or cast him out, so our father looks only to us.\"",
+     "spoken": "\"Kill Yoosuf, or cast him out, so our father looks only to us.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "One said, \"Do not kill him. Throw him into the well, for travelers to find.\"",
+     "spoken": "One said, \"Do not kill him. Throw him into the well, for travelers to find.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "They said, \"Father, send him with us tomorrow, to eat and play.\"",
+     "spoken": "They said, \"Father, send him with us tomorrow, to eat and play.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 6,
+     "text": "Yaqub said, \"I fear a wolf will eat him while you are unaware.\"",
+     "spoken": "Yaa-qoob said, \"I fear a wolf will eat him while you are unaware.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 7,
+     "text": "So they took him, and put him into the bottom of the well.",
+     "spoken": "So they took him, and put him into the bottom of the well.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "But Allah inspired him, \"One day you will tell them of this deed.\"",
+     "spoken": "But Allah inspired him, \"One day you will tell them of this deed.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "At night they came to their father, weeping. \"A wolf ate him.\"",
+     "spoken": "At night they came to their father, weeping. \"A wolf ate him.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "And they brought his shirt, with false blood on it.",
+     "spoken": "And they brought his shirt, with false blood on it.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 11,
+     "text": "Yaqub said, \"Patience is most fitting, and Allah is the One I ask for help.\"",
+     "spoken": "Yaa-qoob said, \"Patience is most fitting, and Allah is the One I ask for help.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 12,
+     "text": "Then, at the well, a bucket came down. Follow for Part 3.",
+     "spoken": "Then, at the well, a bucket came down. Follow for Part three.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Quran 12:8-19 (Saheeh International via api.quran.com, fetched locally 2026-12-02).",
+  "Line 1: 12:9-10 (kill or cast him out; the well). Line 2: 12:8. Line 3: 12:9 ('the countenance of your father will then be only for you'). Line 4: 12:10 ('throw him into the bottom of the well; some travelers will pick him up'). Line 5: 12:11-12. Line 6: 12:13. Line 7: 12:15. Line 8: 12:15 ('You will surely inform them someday about this affair of theirs'). Line 9: 12:16-17. Line 10: 12:18. Line 11: 12:18 ('patience is most fitting, and Allah is the one sought for help'). Line 12: teaser for 12:19 (the water drawer let down his bucket).",
+  "No number of brothers stated (not in the Qur'an). No person drawn: Yusuf (AS) and Yaqub (AS) are lights; the brothers are only staffs and shadows; the wolf is only named, never shown attacking; the shirt's stain is a small muted mark, non-graphic."
+ ]
+}
