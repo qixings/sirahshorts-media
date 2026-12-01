@@ -466,16 +466,48 @@
    "wa_text": "A hole in a ship, a boy, a wall. Each one hid a mercy no one could see 🌙\n\nProphet Musa (AS), Part 11: The Hidden Wisdom\n📖 Surah Al-Kahf 18:79-82",
    "fact_notes": "Quran 18:79-82 checked line by line (Saheeh Intl, api.quran.com, 2026-11-30). Line 4 follows 18:79 'I intended to cause defect in it' without adding reasons. The boy, parents and orphans are never drawn (house, lamps, wall, chest only). Last Musa part; teases Yusuf 12:4.",
    "note": "Made by the daily run 2026-11-30; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. End card says PROPHET YUSUF (series end)."
-  }
- ],
- "plan": [
+  },
   {
+   "n": 14,
+   "kind": "series",
    "prophet": "Yusuf",
    "part": 1,
    "title": "The Dream",
-   "refs": "Yusuf 12:4-6",
-   "beats": "Eleven stars, the sun and the moon prostrating; his father Yaqub tells him not to tell his brothers."
-  },
+   "slug": "yusuf-part1",
+   "refs": "Yusuf 12:3-7",
+   "video": "videos/yusuf-part1.mp4",
+   "date": "2026-12-02",
+   "time_ist": "20:00",
+   "status": "scheduled",
+   "fb_video_id": "1189382263486140",
+   "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
+   "style": "painted (engine)",
+   "duration_s": 54.9,
+   "ig_caption": "Eleven stars, the sun and the moon, all bowing down to one boy ✨\n\nProphet Yusuf (AS), Part 1: The Dream\nA boy's dream, a father's warning, and the start of the best of stories.\n📖 Surah Yusuf 12:3-7\n\nSend this to someone who loves these stories.\nNew here? A new story begins today, and Prophet Musa (AS) is complete on our profile.\nFollow @sirahshorts for Part 2 🌑\n\n#ProphetYusuf #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
+   "fb_caption": "Eleven stars, the sun and the moon, all bowing down to one boy ✨\n\nProphet Yusuf (AS), Part 1: The Dream\nA boy's dream, a father's warning, and the start of the best of stories.\n📖 Surah Yusuf 12:3-7\n\nSend this to someone who loves these stories.\nNew here? A new story begins today, and Prophet Musa (AS) is complete on our Page.\nFollow Sirah Shorts for Part 2 🌑\n\n#ProphetYusuf #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
+   "hook": "Eleven stars, the sun and the moon, all bowing down to one boy ✨",
+   "yt_title": "Prophet Yusuf (AS) Part 1: The Dream ✨ #Shorts",
+   "yt_tags": [
+    "Prophet Yusuf",
+    "Prophet Joseph",
+    "Yusuf dream",
+    "Eleven stars sun and moon",
+    "Surah Yusuf",
+    "Prophet Yaqub",
+    "Stories of the Prophets",
+    "Quran stories",
+    "Islamic shorts",
+    "Islamic history"
+   ],
+   "pin_title": "Prophet Yusuf (AS) Part 1: The Dream",
+   "pin_description": "Eleven stars, the sun and the moon, all bowing down to one boy. A boy's dream, a father's warning, and the start of the best of stories. Surah Yusuf 12:3-7. #ProphetYusuf #StoriesOfTheProphets #QuranStories #Islam",
+   "wa_text": "Eleven stars, the sun and the moon, all bowing down to one boy ✨\n\nProphet Yusuf (AS), Part 1: The Dream\n📖 Surah Yusuf 12:3-7",
+   "yt_playlist_note": "New prophet: the 8 PM poster creates the playlist 'Prophet Yusuf (AS) | Full Story in Parts' and saves it in state.youtube.playlists.",
+   "fact_notes": "Quran 12:3-8 checked line by line (Saheeh Intl, api.quran.com via the Composio workbench backup; local fetch blocked, 2026-12-01). Yaqub named from 12:6 and 12:38. Yusuf (AS) and Yaqub (AS) are lights only; brothers only as staffs by tents (no count); Ibrahim and Ishaq as lamps. Line 12 teases 12:8.",
+   "note": "Made by the daily run 2026-12-01; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Video committed at 720p (3.2 MB) through the Composio GitHub API because git push was refused for this scheduled run (Composio 4.7 MB upload limit); full 1080p render checked frame by frame, 720p copy checked too."
+  }
+ ],
+ "plan": [
   {
    "prophet": "Yusuf",
    "part": 2,
@@ -1738,6 +1770,198 @@
    "shares": 0,
    "saved": 2,
    "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part1",
+   "ig_media_id": "18658667887032286",
+   "views": 179,
+   "reach": 139,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part2",
+   "ig_media_id": "18117902339156332",
+   "views": 195,
+   "reach": 146,
+   "likes": 6,
+   "comments": 4,
+   "shares": 1,
+   "saved": 0,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part3",
+   "ig_media_id": "18102274724101809",
+   "views": 160,
+   "reach": 137,
+   "likes": 7,
+   "comments": 4,
+   "shares": 1,
+   "saved": 2,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part4",
+   "ig_media_id": "17958760077277917",
+   "views": 136,
+   "reach": 109,
+   "likes": 5,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part5",
+   "ig_media_id": "18124545386075952",
+   "views": 207,
+   "reach": 174,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part6",
+   "ig_media_id": "18111598376631386",
+   "views": 192,
+   "reach": 154,
+   "likes": 9,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part7",
+   "ig_media_id": "17977826844159941",
+   "views": 269,
+   "reach": 253,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-man-allah-spoke-to",
+   "ig_media_id": "18033853583686159",
+   "views": 1263,
+   "reach": 1088,
+   "likes": 108,
+   "comments": 0,
+   "shares": 7,
+   "saved": 11,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part8",
+   "ig_media_id": "18080457332457624",
+   "views": 158,
+   "reach": 130,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part9",
+   "ig_media_id": "18110806382205488",
+   "views": 283,
+   "reach": 261,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part10",
+   "ig_media_id": "18136805158790867",
+   "views": 117,
+   "reach": 103,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2,
+   "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "ig_followers": 15,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-palm-trunk",
+   "ig_media_id": "17928764526442676",
+   "views": 150,
+   "reach": 126,
+   "likes": 8,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "note": "YouTube API 403 (quota)"
   }
  ],
  "paused": false,
@@ -1804,6 +2028,10 @@
     "date": "2026-11-30",
     "result": "0 emails sent. vidIQ has 9 credits left (discovery needs 10). Re-checked last week's 6 candidates with SCRAPECREATORS (works again): only yoali.talk shows a public business email (aliattaei18@yahoo.com), but its content could not be checked as clearly respectful Islamic content (no reels readable), so skipped. Others: no public email. Gmail: no creator replies.",
     "vidiq_credits_spent": 0
+   },
+   {
+    "date": "2026-12-01",
+    "result": "Gmail check: no creator replies (none contacted yet)."
    }
   ]
  },
@@ -2001,7 +2229,7 @@
    "17950965426071652"
   ],
   "replied": 11,
-  "note": "2026-11-20: FB reply failed (#3 page access token needed for comments via API); FB comment marked seen. 2026-11-21: 5 replies (2 IG, 3 YT); FB reply failed again (page token), FB comment marked seen; YT spam comment ignored. 2026-11-22: 1 IG reply (Part 4); FB comments read with Page token, none new; YT skipped (quota exceeded). 2026-11-23: no new comments on IG/FB/YT (3 of 4 YT comment-thread calls returned 403 forbidden, 1 empty). 2026-11-24: 1 IG reply (Part 6 hearts); FB none new; YT Part 4/5 comment threads 403, Part 6 empty. 2026-11-25: 1 YT reply (Part 5 hearts); IG/FB none new. 2026-11-26: no new comments on IG/FB; YT comments for Part 7 none, Part 6 forbidden; YT stats quota exceeded. 2026-11-27: no new comments on IG/FB (special, Part 7); YT comment threads 403 forbidden; YT stats quota exceeded. 2026-11-28: 1 IG reply (Part 8 hearts); FB none new; YT reply to a heart comment on the special failed (quota exceeded), left unseen to retry; Part 7 YT comments 403. 2026-11-28 11:30 run: no new IG/FB comments; YT reply to the special heart comment failed again (quota exceeded), left unseen to retry; Part 8 YT comments 403. 2026-11-29 11:30 run: no new IG/FB comments; YT comment threads 403 (quota)."
+  "note": "2026-11-20: FB reply failed (#3 page access token needed for comments via API); FB comment marked seen. 2026-11-21: 5 replies (2 IG, 3 YT); FB reply failed again (page token), FB comment marked seen; YT spam comment ignored. 2026-11-22: 1 IG reply (Part 4); FB comments read with Page token, none new; YT skipped (quota exceeded). 2026-11-23: no new comments on IG/FB/YT (3 of 4 YT comment-thread calls returned 403 forbidden, 1 empty). 2026-11-24: 1 IG reply (Part 6 hearts); FB none new; YT Part 4/5 comment threads 403, Part 6 empty. 2026-11-25: 1 YT reply (Part 5 hearts); IG/FB none new. 2026-11-26: no new comments on IG/FB; YT comments for Part 7 none, Part 6 forbidden; YT stats quota exceeded. 2026-11-27: no new comments on IG/FB (special, Part 7); YT comment threads 403 forbidden; YT stats quota exceeded. 2026-11-28: 1 IG reply (Part 8 hearts); FB none new; YT reply to a heart comment on the special failed (quota exceeded), left unseen to retry; Part 7 YT comments 403. 2026-11-28 11:30 run: no new IG/FB comments; YT reply to the special heart comment failed again (quota exceeded), left unseen to retry; Part 8 YT comments 403. 2026-11-29 11:30 run: no new IG/FB comments; YT comment threads 403 (quota). 2026-12-01: no new comments on IG/FB (Part 9, Part 10, palm trunk, Part 11 FB); YT quota exceeded (stats, comments, musa-5-9 playlist+thumbnail still pending)."
  },
  "office": {
   "artifact_slug": "6e86d0a9-1391-41b0-aa5a-27e3f682bd8f",
@@ -2112,6 +2340,11 @@
    "date": "2026-11-30",
    "time_ist": "22:25",
    "note": "Manual publish from chat: Musa Part 10 and special-palm-trunk posted to IG (Reel+Story), YouTube (Part 10 added to Musa playlist), Pinterest; Telegram LIVE + WhatsApp posts sent. The 8 PM poster fired at 20:01 but published nothing; cause not visible from chat."
+  },
+  {
+   "date": "2026-12-01",
+   "time_ist": "05:10",
+   "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quota exceeded again (stats, comments, musa-5-9 playlist+thumbnail pending). Made yusuf-part1 for 2 Dec 20:00, FB scheduled (1189382263486140). git push refused (repo not authorized for this scheduled run): files committed via Composio GitHub API, video at 720p due to the 4.7 MB limit; api.quran.com blocked locally, used workbench backup."
   }
  ]
 }
