@@ -1,0 +1,111 @@
+{
+ "title": "Yusuf, Part 1: The Dream",
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Eleven stars, the sun and the moon, all bowing down to one boy.",
+     "spoken": "Eleven stars, the sun and the moon, all bowing down to one boy.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "Allah says of this story: We relate to you the best of stories.",
+     "spoken": "Allah says of this story: We relate to you the best of stories.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 3,
+     "text": "The boy was Yusuf, and he went to his father, Yaqub.",
+     "spoken": "The boy was Yoosuf, and he went to his father, Yaa-qoob.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "\"O my father, I saw eleven stars, and the sun and the moon.\"",
+     "spoken": "\"O my father, I saw eleven stars, and the sun and the moon.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "\"I saw them bowing down to me.\"",
+     "spoken": "\"I saw them bowing down to me.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "His father said, \"My son, do not tell this vision to your brothers,\"",
+     "spoken": "His father said, \"My son, do not tell this vision to your brothers,\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "\"or they will make a plan against you.\"",
+     "spoken": "\"or they will make a plan against you.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "\"Satan is a clear enemy to man.\"",
+     "spoken": "\"Satan is a clear enemy to man.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "\"Your Lord will choose you, and teach you the meaning of dreams.\"",
+     "spoken": "\"Your Lord will choose you, and teach you the meaning of dreams.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "\"He will complete His favor on you, as He did on Ibrahim and Ishaq.\"",
+     "spoken": "\"He will complete His favor on you, as He did on Ibraaheem and Is-haaq.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 11,
+     "text": "In Yusuf and his brothers are signs for those who ask.",
+     "spoken": "In Yoosuf and his brothers are signs for those who ask.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 12,
+     "text": "But his brothers had already begun to talk. Follow for Part 2.",
+     "spoken": "But his brothers had already begun to talk. Follow for Part two.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Quran 12:3-8 (Saheeh International via api.quran.com through the Composio workbench backup, checked 2026-12-01; local fetch was blocked by the proxy).",
+  "Line 1: 12:4 (eleven stars, sun and moon prostrating to him; 'bowing down'). Line 2: 12:3 'We relate to you the best of stories'. Line 3: 12:4 'Joseph said to his father'; father named Yaqub from 12:6 'family of Jacob' and 12:38 'my fathers Abraham, Isaac and Jacob'. Lines 4-5: 12:4. Lines 6-8: 12:5. Line 9: 12:6 'choose you and teach you the interpretation of narratives [events or dreams]'. Line 10: 12:6. Line 11: 12:7. Line 12: teaser for 12:8 (the brothers said...).",
+  "No person drawn: Yusuf (AS) and Yaqub (AS) are glowing lights only (Yaqub larger and warmer). Brothers shown only as a row of shepherd staffs by their tents (no count implied). Ibrahim and Ishaq shown only as lamps."
+ ]
+}
