@@ -484,7 +484,7 @@
    "video": "videos/yusuf-part1.mp4",
    "date": "2026-12-02",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1189382263486140",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -510,7 +510,12 @@
    "wa_text": "Eleven stars, the sun and the moon, all bowing down to one boy ✨\n\nProphet Yusuf (AS), Part 1: The Dream\n📖 Surah Yusuf 12:3-7",
    "yt_playlist_note": "New prophet: the 8 PM poster creates the playlist 'Prophet Yusuf (AS) | Full Story in Parts' and saves it in state.youtube.playlists.",
    "fact_notes": "Quran 12:3-8 checked line by line (Saheeh Intl, api.quran.com via the Composio workbench backup; local fetch blocked, 2026-12-01). Yaqub named from 12:6 and 12:38. Yusuf (AS) and Yaqub (AS) are lights only; brothers only as staffs by tents (no count); Ibrahim and Ishaq as lamps. Line 12 teases 12:8.",
-   "note": "Made by the daily run 2026-12-01; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Video committed at 720p (3.2 MB) through the Composio GitHub API because git push was refused for this scheduled run (Composio 4.7 MB upload limit); full 1080p render checked frame by frame, 720p copy checked too."
+   "note": "Made by the daily run 2026-12-01; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Video committed at 720p (3.2 MB) through the Composio GitHub API because git push was refused for this scheduled run (Composio 4.7 MB upload limit); full 1080p render checked frame by frame, 720p copy checked too.",
+   "ig_media_id": "18137958949670268",
+   "ig_permalink": "https://www.instagram.com/reel/DgcyLg6to2k/",
+   "ig_story_id": "17899701246683190",
+   "yt_video_id": "9pkMrOu1UxU",
+   "pin_id": "228135537374209664"
   },
   {
    "n": 15,
@@ -2133,7 +2138,8 @@
   "handle": "@sirah.shorts",
   "category_id": "27",
   "playlists": {
-   "Musa": "PLZ_eT7sWEYTQ"
+   "Musa": "PLZ_eT7sWEYTQ",
+   "Yusuf": "PLF_BA_gb_jlg"
   },
   "verified": "2026-11-18"
  },
