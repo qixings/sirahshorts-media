@@ -1,0 +1,124 @@
+{
+ "title": "Sirah Shorts Special: A Thousand Fed at the Trench",
+ "kind": "special",
+ "fact_notes": [
+  "Sahih al-Bukhari 4101 and 4102 (Jabir ibn Abdullah), fetched locally from fawazahmed0/hadith-api (eng-bukhari) on 2026-12-03.",
+  "Line 2: 4101 'we were digging on the day of al-Khandaq ... we had not eaten anything for three days'. Line 3: 4101 'a stone was tied to his belly'.",
+  "Line 4: 4101 'I saw the Prophet in a state that I cannot treat lightly', asked leave to go home. Line 5: 4101 barley and a she-goat; 4102 one sa of barley and a kid.",
+  "Line 6: 4102 'I said to him secretly ... you and another person'; 4101 'one or two men'. Line 7: 4102 'O people of the Trench! Jabir has prepared a meal so let us go'. Line 8: 4102 'Don't put down your earthenware meat pot (from the fireplace) or bake your dough till I come'.",
+  "Line 9: 4102 he invoked Allah's blessings in the dough and in the pot (the spitting detail is left out for brevity, nothing added). Line 10: 4101 he cut bread, put the meat over it and gave it to his companions; 'Enter and do not throng'.",
+  "Line 11: 4102 'They were one thousand ... they all ate'. Line 12: 4102 'our earthenware pot was still bubbling (full of meat) as if it had not decreased'.",
+  "The Prophet (peace be upon him), Jabir, his wife and the companions are never shown, not even as light: only the trench, the rock, spades, the stone, the barley, the pot, the oven, bread and lamps."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "One small pot of food, and a thousand hungry people ate their fill.",
+     "spoken": "One small pot of food, and a thousand hungry people ate their fill.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 2,
+     "text": "The believers were digging the Trench, with nothing to eat for three days.",
+     "spoken": "The believers were digging the Trench, with nothing to eat for three days.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "The Prophet, peace be upon him, had a stone tied to his belly from hunger.",
+     "spoken": "The Prophet, peace be upon him, had a stone tied to his belly from hunger.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "Jabir saw it, and hurried home.",
+     "spoken": "Jaabir saw it, and hurried home.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "His wife had a little barley, and they had one young goat.",
+     "spoken": "His wife had a little barley, and they had one young goat.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "They cooked it, and Jabir whispered: \"Come, with one or two men.\"",
+     "spoken": "They cooked it, and Jaabir whispered: \"Come, with one or two men.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "But he called out: \"O people of the Trench! Jabir has made food. Let us go.\"",
+     "spoken": "But he called out: \"O people of the Trench! Jaabir has made food. Let us go.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "He said: \"Keep the pot on the fire, and do not bake the dough until I come.\"",
+     "spoken": "He said: \"Keep the pot on the fire, and do not bake the dough until I come.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "He came, and asked Allah to bless the dough and the pot.",
+     "spoken": "He came, and asked Allah to bless the dough and the pot.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "He told them: \"Come in, and do not crowd,\" and served bread and meat.",
+     "spoken": "He told them: \"Come in, and do not crowd,\" and served bread and meat.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 11,
+     "text": "A thousand people ate until they were full.",
+     "spoken": "A thousand people ate until they were full.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 12,
+     "text": "And the pot was still bubbling, as if nothing was taken.",
+     "spoken": "And the pot was still bubbling, as if nothing was taken.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 13,
+     "text": "Next is Prophet Yusuf. Follow for Part 3.",
+     "spoken": "Next is Prophet Yoosuf. Follow for Part three.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
