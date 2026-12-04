@@ -1,0 +1,111 @@
+{
+ "title": "Yusuf, Part 3: Sold in Egypt",
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A boy alone in a dark well, then a bucket came down.",
+     "spoken": "A boy alone in a dark well, then a bucket came down.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "Travelers stopped nearby, and sent their water drawer.",
+     "spoken": "Travelers stopped nearby, and sent their water drawer.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 3,
+     "text": "He let down his bucket, and cried, \"Good news! Here is a boy!\"",
+     "spoken": "He let down his bucket, and cried, \"Good news! Here is a boy!\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "They hid him away as merchandise, and Allah knew what they did.",
+     "spoken": "They hid him away as merchandise, and Allah knew what they did.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "They sold him cheap, for a few dirhams, content with little.",
+     "spoken": "They sold him cheap, for a few dir-hams, content with little.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "In Egypt, the man who bought him said to his wife,",
+     "spoken": "In Egypt, the man who bought him said to his wife,",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.2
+    },
+    {
+     "id": 7,
+     "text": "\"Make his stay comfortable. Perhaps he will benefit us, or we will adopt him as a son.\"",
+     "spoken": "\"Make his stay comfortable. Perhaps he will benefit us, or we will adopt him as a son.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "So Allah settled Yusuf in the land, to teach him the meaning of dreams.",
+     "spoken": "So Allah settled Yoosuf in the land, to teach him the meaning of dreams.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "Allah always carries out His plan, but most people do not know.",
+     "spoken": "Allah always carries out His plan, but most people do not know.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 10,
+     "text": "When he reached his full strength, Allah gave him wisdom and knowledge.",
+     "spoken": "When he reached his full strength, Allah gave him wisdom and knowledge.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "And this is how Allah rewards those who do good.",
+     "spoken": "And this is how Allah rewards those who do good.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 12,
+     "text": "But in that house, a hard test was waiting. Follow for Part 4.",
+     "spoken": "But in that house, a hard test was waiting. Follow for Part four.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Quran 12:19-23 (Saheeh International via api.quran.com, fetched locally 2026-12-04).",
+  "Line 1: 12:15 (bottom of the well) and 12:19 (he let down his bucket). Line 2: 12:19 ('there came a company of travelers; then they sent their water drawer'). Line 3: 12:19 ('Good news! Here is a boy'). Line 4: 12:19 ('they concealed him, taking him as merchandise; and Allah was Knowing of what they did'). Line 5: 12:20 ('sold him for a reduced price, a few dirhams, and they were, concerning him, of those content with little'). Lines 6-7: 12:21 ('the one from Egypt who bought him said to his wife, Make his residence comfortable. Perhaps he will benefit us, or we will adopt him as a son'). Line 8: 12:21 ('We established Joseph in the land that We might teach him the interpretation of events'). Line 9: 12:21 ('Allah is predominant over His affair, but most of the people do not know'). Line 10: 12:22 ('when he reached maturity, We gave him judgement and knowledge'). Line 11: 12:22 ('thus We reward the doers of good'). Line 12: modest teaser for 12:23 (a test in the house), no details.",
+  "No person drawn: Yusuf (AS) is a light only; the travelers are camels, packs and a lantern; the buyer and his wife are never shown (a house, a doorway, lamps). The buyer is not named (al-Aziz is only named from 12:30)."
+ ]
+}
