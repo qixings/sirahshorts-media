@@ -1,0 +1,111 @@
+{
+ "title": "Yusuf, Part 4: The Test",
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Locked doors, a torn shirt, and a young man who chose Allah.",
+     "spoken": "Locked doors, a torn shirt, and a young man who chose Allah.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "Yusuf grew up in the house of the man who bought him.",
+     "spoken": "Yoosuf grew up in the house of the man who bought him.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "But the woman of that house closed the doors, and called him to her.",
+     "spoken": "But the woman of that house closed the doors, and called him to her.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "He said, \"I seek refuge in Allah! Wrongdoers will never succeed.\"",
+     "spoken": "He said, \"I seek refuge in Allah! Wrongdoers will never succeed.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "Allah showed him a sign, to turn evil and shame away from him.",
+     "spoken": "Allah showed him a sign, to turn evil and shame away from him.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "They both raced to the door, and she tore his shirt from behind.",
+     "spoken": "They both raced to the door, and she tore his shirt from behind.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "Her husband was at the door. She said, \"Punish him, or imprison him!\"",
+     "spoken": "Her husband was at the door. She said, \"Punish him, or imprison him!\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "Yusuf said, \"It was she who tried to tempt me.\"",
+     "spoken": "Yoosuf said, \"It was she who tried to tempt me.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "A witness from her family said, \"If it is torn in front, she is truthful.\"",
+     "spoken": "A witness from her family said, \"If it is torn in front, she is truthful.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 10,
+     "text": "\"But if it is torn from behind, he is the truthful one.\"",
+     "spoken": "\"But if it is torn from behind, he is the truthful one.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 11,
+     "text": "The shirt was torn from behind. Yusuf was innocent.",
+     "spoken": "The shirt was torn from behind. Yoosuf was innocent.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 12,
+     "text": "But his test was not over yet. Follow for Part 5.",
+     "spoken": "But his test was not over yet. Follow for Part five.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Quran 12:21-29 (Saheeh International via api.quran.com, fetched locally 2026-12-05).",
+  "Line 1: hook, summarising 12:23-28 (closed doors 12:23, torn shirt 12:25, refuge in Allah 12:23). Line 2: 12:21 and 12:23 ('she, in whose house he was'). Line 3: 12:23 ('sought to seduce him. She closed the doors and said, Come, you'), worded modestly as 'called him to her'. Line 4: 12:23 ('the refuge of Allah ... wrongdoers will not succeed'); the clause 'he is my master' is left out because scholars differ whether it refers to Allah or the husband. Line 5: 12:24 ('had he not seen the proof of his Lord ... that We should avert from him evil and immorality'); the clause about inclining is left out to keep it modest and avoid differing interpretations. Line 6: 12:25 ('they both raced to the door, and she tore his shirt from the back'). Line 7: 12:25 ('found her husband at the door ... that he be imprisoned or a painful punishment'). Line 8: 12:26 ('It was she who sought to seduce me'), 'tempt' for modesty. Lines 9-10: 12:26-27 (the witness from her family). Line 11: 12:28 (he saw his shirt torn from the back) with 12:27 (then he is of the truthful). Line 12: teaser for 12:30-35 (the test continues; prison in Part 5), no details.",
+  "No person drawn: Yusuf (AS) is a light only; the woman and her husband are never shown, not as shapes or shadows (closed doors, a lamp, a hanging torn shirt, a balance of truth). Nothing sensual: no room interiors beyond doors and corridor."
+ ]
+}
