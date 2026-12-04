@@ -571,7 +571,7 @@
    "video": "videos/special-trench-feast.mp4",
    "date": "2026-12-04",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1751306216415111",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -597,7 +597,12 @@
    "pin_description": "One small pot of food, and a thousand hungry people ate their fill. While digging the Trench, Jabir cooked a little barley and one young goat, and with the Prophet's (peace be upon him) dua for blessing, a thousand people ate from it. Source: Sahih al-Bukhari 4101, 4102. #Seerah #IslamicHistory #IslamicStories #Islam",
    "wa_text": "One small pot of food, and a thousand hungry people ate their fill 🍲\n\nSirah Shorts Special: A Thousand Fed at the Trench\n📖 Source: Sahih al-Bukhari 4101, 4102",
    "fact_notes": "Sahih al-Bukhari 4101 and 4102 (Jabir), fetched locally from fawazahmed0/hadith-api on 2026-12-03 and checked line by line (see episodes/special-trench-feast/script.json). Spitting detail left out; nothing added. The Prophet (peace be upon him), Jabir, his wife and companions never shown, not even as light: pot, oven, trench, spades, stone, barley, goat, bread, lamps only.",
-   "note": "Made by the daily run 2026-12-03 (special every 4 days: 26 Nov, 30 Nov, 4 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused again (repo not authorized for this scheduled run): rendered locally and checked, then re-rendered identically in the Composio workbench (timing and frames verified to match) and committed via GitHub API at 720p (2.7 MB) because of the 4.7 MB API body limit."
+   "note": "Made by the daily run 2026-12-03 (special every 4 days: 26 Nov, 30 Nov, 4 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused again (repo not authorized for this scheduled run): rendered locally and checked, then re-rendered identically in the Composio workbench (timing and frames verified to match) and committed via GitHub API at 720p (2.7 MB) because of the 4.7 MB API body limit.",
+   "ig_media_id": "17921020989560229",
+   "ig_permalink": "https://www.instagram.com/reel/Dgh7vDvIIw6/",
+   "yt_video_id": "eKklSUopy-w",
+   "pin_id": "228135537374269770",
+   "story": "failed (IG Fatal code -1, tried twice)"
   },
   {
    "n": 17,
