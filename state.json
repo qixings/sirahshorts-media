@@ -615,7 +615,7 @@
    "video": "videos/yusuf-part3.mp4",
    "date": "2026-12-05",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "3143770092630105",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -640,7 +640,12 @@
    "pin_description": "A dark well, a bucket, and a boy sold for a few coins. Found by travelers, sold for a few dirhams, and taken into a house in Egypt, as Allah planned. Surah Yusuf 12:19-22. #ProphetYusuf #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "A dark well, a bucket, and a boy sold for a few coins 🪣\n\nProphet Yusuf (AS), Part 3: Sold in Egypt\n📖 Surah Yusuf 12:19-22",
    "fact_notes": "Quran 12:19-22 checked line by line (Saheeh Intl, api.quran.com local fetch, 2026-12-04); see episodes/yusuf-part3/script.json. Buyer not named (al-Aziz only from 12:30). Yusuf (AS) is a light only; travelers are camels, packs and a lantern; the buyer and his wife are never shown (house, doorway, lamps). Ends with a modest teaser for 12:23.",
-   "note": "Made by the daily run 2026-12-04; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Under 60s so the Story should work. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (frame fingerprints match the checked render) and committed via GitHub API at 720p (3.1 MB)."
+   "note": "Made by the daily run 2026-12-04; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Under 60s so the Story should work. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (frame fingerprints match the checked render) and committed via GitHub API at 720p (3.1 MB).",
+   "ig_media_id": "18124423150982925",
+   "ig_permalink": "https://www.instagram.com/reel/DgkgfgdBgoo/",
+   "yt_video_id": "gHBXn3vkl9I",
+   "pin_id": "228135537374299158",
+   "ig_story_id": "18191436715418613"
   },
   {
    "n": 18,
