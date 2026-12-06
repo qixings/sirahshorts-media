@@ -658,7 +658,7 @@
    "video": "videos/yusuf-part4.mp4",
    "date": "2026-12-06",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "3638459209662722",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -683,7 +683,12 @@
    "pin_description": "Locked doors, a torn shirt, and a young man who chose Allah. She closed the doors, he sought refuge in Allah, and a shirt torn from behind proved his innocence. Surah Yusuf 12:23-28. #ProphetYusuf #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "Locked doors, a torn shirt, and a young man who chose Allah 🚪\n\nProphet Yusuf (AS), Part 4: The Test\n📖 Surah Yusuf 12:23-28",
    "fact_notes": "Quran 12:21-29 checked line by line (Saheeh Intl, api.quran.com local fetch, 2026-12-05); see episodes/yusuf-part4/script.json. Kept modest per rule 3: 'called him to her' and 'tempt' for 'seduce'; 'he is my master' and the 'would have inclined' clause left out (scholars differ). No person drawn, not even as a shape: Yusuf (AS) is a light; the woman and her husband are never shown (doors, lamps, a torn shirt on a peg, a balance). Ends teasing 12:30-35 (prison in Part 5).",
-   "note": "Made by the daily run 2026-12-05; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (same timing.json and font checksums, frames compared) and committed via GitHub API at 720p."
+   "note": "Made by the daily run 2026-12-05; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (same timing.json and font checksums, frames compared) and committed via GitHub API at 720p.",
+   "ig_media_id": "18148761007581769",
+   "ig_permalink": "https://www.instagram.com/reel/DgnFR3KtvJ9/",
+   "yt_video_id": "_Fu1v1cf2vA",
+   "pin_id": "228135537374328172",
+   "story": "failed: Instagram publish Fatal (code -1)"
   },
   {
    "n": 19,
