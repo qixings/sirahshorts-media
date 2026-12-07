@@ -1,0 +1,119 @@
+{
+ "title": "Sirah Shorts Special: The Queen Who Asked for a House in Paradise",
+ "kind": "special",
+ "fact_notes": [
+  "Qur'an fetched locally from api.quran.com (translation 20, Saheeh International) on 2026-12-07; Sahih al-Bukhari 3411 and 3433 fetched locally from fawazahmed0/hadith-api (eng-bukhari).",
+  "Line 1: 66:11 'My Lord, build for me near You a house in Paradise'; the palace is implied by 28:8-9 (she is in Pharaoh's household).",
+  "Line 2: 66:11 'the wife of Pharaoh ... save me from Pharaoh and his deeds and save me from the wrongdoing people'.",
+  "Line 3: 28:7-8 'the family of Pharaoh picked him up [out of the river]' (the child of Musa's mother, 28:7).",
+  "Lines 4-5: 28:9 'A comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son.'",
+  "Line 6: 66:11 'Allah presents an example of those who believed: the wife of Pharaoh'.",
+  "Lines 7-8: 66:11, quoted.",
+  "Line 9: reflection on 66:11 (her dua asks for a house near Allah and to be saved from Pharaoh); no new fact.",
+  "Lines 10-11: the name Asiya and 'reached perfection' come from Sahih al-Bukhari 3411 (also 3433), not from the Qur'an, and the narration says so. Phrased 'among the women ... with Maryam' rather than 'only two', since other reports name more women.",
+  "No person is drawn: she is shown only as a lit window and a lamp; Prophet Musa (AS) as a baby appears only as the glowing light in the basket; Pharaoh only as the dark palace."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "She lived in Pharaoh's palace, and asked Allah for a house in Paradise.",
+     "spoken": "She lived in Pharaoh's palace, and asked Allah for a house in Paradise.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 2,
+     "text": "She was the wife of Pharaoh, a king who did great wrong.",
+     "spoken": "She was the wife of Pharaoh, a king who did great wrong.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "One day, Pharaoh's family picked baby Musa out of the river.",
+     "spoken": "One day, Pharaoh's family picked baby Moosa out of the river.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "She said: \"A comfort of the eye for me and you. Do not kill him.\"",
+     "spoken": "She said: \"A comfort of the eye for me and you. Do not kill him.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "\"Perhaps he will benefit us, or we may adopt him as a son.\"",
+     "spoken": "\"Perhaps he will benefit us, or we may adopt him as a son.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 6,
+     "text": "Allah gives her in the Qur'an as an example for all who believe.",
+     "spoken": "Allah gives her in the Quran as an example for all who believe.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 7,
+     "text": "She prayed: \"My Lord, build for me near You a house in Paradise.\"",
+     "spoken": "She prayed: \"My Lord, build for me near You a house in Paradise.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "\"And save me from Pharaoh and his deeds, and from the wrongdoing people.\"",
+     "spoken": "\"And save me from Pharaoh and his deeds, and from the wrongdoing people.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 9,
+     "text": "She chose a house near Allah over a palace near Pharaoh.",
+     "spoken": "She chose a house near Allah over a palace near Pharaoh.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 10,
+     "text": "In Sahih al-Bukhari, the Prophet, peace be upon him, named her Asiya.",
+     "spoken": "In Saheeh al-Bukhaari, the Prophet, peace be upon him, named her Aasiya.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "He said she was among the women who reached perfection, with Maryam.",
+     "spoken": "He said she was among the women who reached perfection, with Maryam.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 12,
+     "text": "Next is Prophet Yusuf. Follow for Part 6.",
+     "spoken": "Next is Prophet Yoosuf. Follow for Part six.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
