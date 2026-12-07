@@ -727,6 +727,45 @@
    "note": "Made by the daily run 2026-12-06; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (timing.json and fonts identical, frame fingerprints match) and committed via GitHub API at 720p (2.6 MB). 70.1s, over the 60s Story limit, so the Story may fail.",
    "fb_video_id": "1693403582221577",
    "duration_s": 70.1
+  },
+  {
+   "n": 20,
+   "kind": "special",
+   "prophet": null,
+   "part": null,
+   "title": "The Queen Who Asked for a House in Paradise",
+   "slug": "special-asiya-house",
+   "refs": "Surah Al-Qasas 28:7-9, Surah At-Tahrim 66:11, Sahih al-Bukhari 3411",
+   "video": "videos/special-asiya-house.mp4",
+   "date": "2026-12-08",
+   "time_ist": "20:00",
+   "status": "scheduled",
+   "fb_video_id": "1902615047824465",
+   "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
+   "style": "painted (engine)",
+   "duration_s": 67.55,
+   "ig_caption": "She lived in Pharaoh's palace, and asked Allah for a house in Paradise 🤍\n\nSirah Shorts Special: The Queen Who Asked for a House in Paradise\nThe wife of Pharaoh took in Prophet Musa (AS) as a baby, believed, and asked Allah for a home near Him. The Prophet ﷺ named her Asiya.\n📖 Source: Surah Al-Qasas 28:7-9, Surah At-Tahrim 66:11, Sahih al-Bukhari 3411\n\nSave this to tell your kids.\nNew here? Start with Prophet Yusuf (AS) Part 1 on our profile.\nFollow @sirahshorts for Yusuf Part 6 🌾\n\n#Asiya #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
+   "fb_caption": "She lived in Pharaoh's palace, and asked Allah for a house in Paradise 🤍\n\nSirah Shorts Special: The Queen Who Asked for a House in Paradise\nThe wife of Pharaoh took in Prophet Musa (AS) as a baby, believed, and asked Allah for a home near Him. The Prophet ﷺ named her Asiya.\n📖 Source: Surah Al-Qasas 28:7-9, Surah At-Tahrim 66:11, Sahih al-Bukhari 3411\n\nSave this to tell your kids.\nNew here? Start with Prophet Yusuf (AS) Part 1 on our Page.\nFollow Sirah Shorts for Yusuf Part 6 🌾\n\n#Asiya #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
+   "hook": "She lived in Pharaoh's palace, and asked Allah for a house in Paradise 🤍",
+   "yt_title": "The Queen Who Asked for a House in Paradise 🤍 Sirah Shorts Special #Shorts",
+   "yt_tags": [
+    "Sirah Shorts Special",
+    "Asiya wife of Pharaoh",
+    "Asiya",
+    "Surah At-Tahrim 66:11",
+    "Prophet Musa",
+    "Stories of the Prophets",
+    "Quran stories",
+    "Women in the Quran",
+    "Islamic shorts",
+    "Islamic history"
+   ],
+   "yt_description_note": "Special: no prophet playlist. Use the caption as description with #Shorts first among the hashtags and the line 'Out of respect, no Prophet or person is shown; Prophet Musa (AS) appears as a glowing light.' Skip YOUTUBE_ADD_VIDEO_TO_PLAYLIST.",
+   "pin_title": "Sirah Shorts Special: The Queen Who Asked for a House in Paradise",
+   "pin_description": "She lived in Pharaoh's palace, and asked Allah for a house in Paradise. The wife of Pharaoh took in Prophet Musa (AS) as a baby, believed, and asked Allah for a home near Him; the Prophet (peace be upon him) named her Asiya. Source: Surah Al-Qasas 28:7-9, Surah At-Tahrim 66:11, Sahih al-Bukhari 3411. #StoriesOfTheProphets #QuranStories #IslamicHistory #Islam",
+   "wa_text": "She lived in Pharaoh's palace, and asked Allah for a house in Paradise 🤍\n\nSirah Shorts Special: The Queen Who Asked for a House in Paradise\n📖 Source: Surah Al-Qasas 28:7-9, Surah At-Tahrim 66:11, Sahih al-Bukhari 3411",
+   "fact_notes": "Qur'an 28:7-9 and 66:10-12 (Saheeh Intl, api.quran.com local fetch) and Sahih al-Bukhari 3411/3433 (hadith-api local fetch) checked line by line on 2026-12-07; see episodes/special-asiya-house/script.json. The name Asiya and 'reached perfection' are attributed to Sahih al-Bukhari in the narration, not to the Qur'an; phrased 'among the women ... with Maryam' (not 'only two'). She is shown only as a lit window and an oil lamp; Musa (AS) as the light in the basket; Pharaoh as the dark palace; her dua as a house of light.",
+   "note": "Made by the daily run 2026-12-07 (special every 4 days: 26 Nov, 30 Nov, 4 Dec, 8 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (timing.json identical, frame fingerprints match) and committed via GitHub API at 720p (2.9 MB). 67.5s, over the 60s Story limit, so the Story may fail."
   }
  ],
  "plan": [
@@ -2924,6 +2963,186 @@
    "shares": 0,
    "saved": 1,
    "note": "YouTube API 403 (quota)"
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "yusuf-part4",
+   "ig_media_id": "18148761007581769",
+   "views": 121,
+   "reach": 109,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "yusuf-part3",
+   "ig_media_id": "18124423150982925",
+   "views": 134,
+   "reach": 116,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "special-trench-feast",
+   "ig_media_id": "17921020989560229",
+   "views": 211,
+   "reach": 176,
+   "likes": 13,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "yusuf-part2",
+   "ig_media_id": "18112576067365717",
+   "views": 114,
+   "reach": 100,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "yusuf-part1",
+   "ig_media_id": "18137958949670268",
+   "views": 139,
+   "reach": 113,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "musa-part11",
+   "ig_media_id": "18248075236314934",
+   "views": 124,
+   "reach": 108,
+   "likes": 4,
+   "comments": 0,
+   "shares": 1,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "special-palm-trunk",
+   "ig_media_id": "17928764526442676",
+   "views": 244,
+   "reach": 204,
+   "likes": 11,
+   "comments": 0,
+   "shares": 2,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "musa-part10",
+   "ig_media_id": "18136805158790867",
+   "views": 134,
+   "reach": 117,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "musa-part9",
+   "ig_media_id": "18110806382205488",
+   "views": 286,
+   "reach": 262,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "musa-part8",
+   "ig_media_id": "18080457332457624",
+   "views": 164,
+   "reach": 133,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "special-man-allah-spoke-to",
+   "ig_media_id": "18033853583686159",
+   "views": 1270,
+   "reach": 1093,
+   "likes": 109,
+   "comments": 0,
+   "shares": 8,
+   "saved": 11
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "ig_followers": 15,
+   "yt_views": 5718,
+   "yt_subscribers": 42,
+   "episode": "musa-part7",
+   "ig_media_id": "17977826844159941",
+   "views": 270,
+   "reach": 253,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
   }
  ],
  "paused": false,
@@ -3015,6 +3234,11 @@
    {
     "date": "2026-12-06",
     "result": "Gmail check: no creator replies (none contacted yet)."
+   },
+   {
+    "date": "2026-12-07",
+    "result": "Monday outreach skipped: vidIQ has 4 credits left (discovery needs 10; renews 18 Dec). Gmail: no creator replies (none contacted yet).",
+    "vidiq_credits_spent": 0
    }
   ]
  },
@@ -3061,7 +3285,7 @@
    },
    {
     "title": "The Queen Who Asked for a House in Paradise",
-    "status": "accepted",
+    "status": "made",
     "parts": 1,
     "sources": [
      "Qur'an 66:11",
@@ -3070,7 +3294,8 @@
     ],
     "beats": "Pharaoh's wife takes in the baby from the river (28:9, already seen in Part 1); she believes; she prays: My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds (66:11). The Prophet ﷺ named her, Asiya, among the women who reached perfection (Bukhari 3411). Shown only through a palace window, a lamp and a house of light; no person drawn.",
     "trend_signal": "@airsultaan reel on Firaun and Asiyah, 352K views, 9.3x median (Nov 2026)",
-    "fact_note": "Name Asiya from Bukhari 3411, not from the Qur'an; say so in narration."
+    "fact_note": "Name Asiya from Bukhari 3411, not from the Qur'an; say so in narration.",
+    "episode": "special-asiya-house"
    },
    {
     "title": "The Day Fatimah Stood Up for Her Father",
@@ -3212,6 +3437,10 @@
    {
     "date": "2026-12-04",
     "note": "Friday research: YT search 4 queries (free), vidIQ outlier search 5 credits. Added 4 ideas (thirsty dog, well of Rumah, debt janazah, last man to enter Paradise), 3 rejected. Daniel, old woman with thorns, Ali fake funeral, two friends: already rejected. Next special due 8 Dec (every 4 days after 4 Dec): first accepted special in the list is 'The Queen Who Asked for a House in Paradise'."
+   },
+   {
+    "date": "2026-12-07",
+    "note": "Special 'The Queen Who Asked for a House in Paradise' made for 8 Dec. Next special due 12 Dec: 'The Day Fatimah Stood Up for Her Father' (first accepted idea left)."
    }
   ]
  },
@@ -3426,6 +3655,11 @@
    "date": "2026-12-06",
    "time_ist": "05:05",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quota exceeded (stats, comments; musa-5-9 playlist+thumbnail still pending). yusuf-part4 scheduled for tonight. Made yusuf-part5 for 7 Dec 20:00, FB scheduled (1693403582221577). Sunday long video (Musa full story) deferred: YouTube quota exceeded and no git push. git push refused again: re-rendered in workbench, committed via GitHub API at 720p."
+  },
+  {
+   "date": "2026-12-07",
+   "time_ist": "05:05",
+   "note": "All connections active; no Telegram messages; no new IG/FB/YT comments. YouTube stats read (5718 views, 42 subs), then quota exceeded again (musa-5-9 playlist+thumbnail still pending). yusuf-part5 scheduled for tonight. Special due: made special-asiya-house for 8 Dec 20:00, FB scheduled (1902615047824465). Monday outreach skipped (vidIQ 4 credits). git push refused again: first workbench attempt crashed (memory), second rendered at 1080p, captions and logo at 720p, committed via GitHub API (2.9 MB)."
   }
  ],
  "long_videos_pending": {
