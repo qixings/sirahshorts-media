@@ -701,7 +701,7 @@
    "video": "videos/yusuf-part5.mp4",
    "date": "2026-12-07",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
    "ig_caption": "He chose prison over sin, and Allah answered him ⛓️\n\nProphet Yusuf (AS), Part 5: Prison\nTwo prisoners, two dreams, and a call to the One God before every answer.\n📖 Surah Yusuf 12:33-42\n\nSend this to someone who loves these stories.\nNew here? Start with Part 1, pinned on our profile.\nFollow @sirahshorts for Part 6 🌾\n\n#ProphetYusuf #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
@@ -726,7 +726,12 @@
    "fact_notes": "Quran 12:28-43 checked line by line (Saheeh Intl, api.quran.com local fetch, 2026-12-06); see episodes/yusuf-part5/script.json. 12:30-32 (the women's banquet) left out for modesty; 12:41 'crucified, birds eat from his head' rendered as 'put to death'. Yusuf (AS) is a light only; the two young men are two small oil lamps; dreams as grapes, cup, bread and birds. Ends teasing 12:43 (the king's dream).",
    "note": "Made by the daily run 2026-12-06; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (timing.json and fonts identical, frame fingerprints match) and committed via GitHub API at 720p (2.6 MB). 70.1s, over the 60s Story limit, so the Story may fail.",
    "fb_video_id": "1693403582221577",
-   "duration_s": 70.1
+   "duration_s": 70.1,
+   "ig_media_id": "18117816319887190",
+   "ig_permalink": "https://www.instagram.com/reel/DgpqFBThIiP/",
+   "yt_video_id": "-IrMNP_e2yE",
+   "pin_id": "228135537374354174",
+   "story": "failed: Instagram publish Fatal (code -1), 70.1s over 60s Story limit"
   },
   {
    "n": 20,
