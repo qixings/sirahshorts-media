@@ -1,0 +1,104 @@
+{
+ "title": "Yusuf, Part 6: The King's Dream",
+ "fact_notes": [
+  "Quran 12:41-51 (Saheeh International via api.quran.com, fetched locally 2026-12-08).",
+  "Line 1: hook from 12:43-44 (the king's dream; the court could not interpret it). Lines 2-3: 12:43 (seven fat cows eaten by seven lean, seven green spikes and others dry; 'O eminent ones, explain to me my vision, if you should interpret visions'). Line 4: 12:44 ('a mixture of false dreams, and we are not learned in the interpretation of dreams'). Lines 5-6: 12:45 ('the one who was freed and remembered after a time said, I will inform you of its interpretation, so send me forth'). Line 7: 12:46 ('Joseph, O man of truth, explain to us'). Line 8: 12:47 (plant seven years consecutively; leave what you harvest in its spikes, except a little from which you eat). Line 9: 12:48 (seven difficult years consume what you saved, except a little you store). Line 10: 12:49 (a year in which people are given rain and in which they press). Line 11: 12:50 ('Bring him to me'; Yusuf tells the messenger to return and ask the king about the women), teaser for Part 7.",
+  "Left out: what the question was (12:50-51, the women) is kept for Part 7; 'press [olives and grapes]' kept as 'press' since the bracket is the translator's.",
+  "No person drawn: Yusuf (AS) is a light only; the king is never shown (a throne and lamps); the chiefs are a row of small lamps; the freed man is one small lamp with the cup he served; the messenger is a moving lantern."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Seven fat cows, eaten by seven thin ones. Who could explain it?",
+     "spoken": "Seven fat cows, eaten by seven thin ones. Who could explain it?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "The king said, \"Seven fat cows eaten by seven lean, seven green ears of grain, and others dry.\"",
+     "spoken": "The king said, \"Seven fat cows eaten by seven lean, seven green ears of grain, and others dry.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "\"O chiefs, explain my vision, if you can interpret dreams.\"",
+     "spoken": "\"O chiefs, explain my vision, if you can interpret dreams.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "They said, \"Mixed-up dreams. We do not know how to interpret dreams.\"",
+     "spoken": "They said, \"Mixed-up dreams. We do not know how to interpret dreams.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "Then the freed prisoner remembered, after a long time.",
+     "spoken": "Then the freed prisoner remembered, after a long time.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "\"Send me,\" he said, \"and I will bring you its meaning.\"",
+     "spoken": "\"Send me,\" he said, \"and I will bring you its meaning.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 7,
+     "text": "He came to Yusuf: \"O man of truth, explain this dream to us.\"",
+     "spoken": "He came to Yoosuf: \"O man of truth, explain this dream to us.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "Yusuf said, \"Plant for seven years. Leave the harvest in its ears, except a little to eat.\"",
+     "spoken": "Yoosuf said, \"Plant for seven years. Leave the harvest in its ears, except a little to eat.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "\"Then seven hard years will eat what you saved, except a little you store.\"",
+     "spoken": "\"Then seven hard years will eat what you saved, except a little you store.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 10,
+     "text": "\"Then a year will come with rain, and people will press again.\"",
+     "spoken": "\"Then a year will come with rain, and people will press again.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 11,
+     "text": "The king said, \"Bring him to me.\" But Yusuf sent him back with a question. Follow for Part 7.",
+     "spoken": "The king said, \"Bring him to me.\" But Yoosuf sent him back with a question. Follow for Part seven.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
