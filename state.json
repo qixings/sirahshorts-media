@@ -788,7 +788,7 @@
    "video": "videos/yusuf-part6.mp4",
    "date": "2026-12-09",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1875730423875479",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -813,7 +813,12 @@
    "pin_description": "Seven fat cows eaten by seven thin ones, and only a man in prison could explain it. The court called it mixed-up dreams, but Yusuf (AS) saw seven years of plenty, seven hard years, then a year of rain. Surah Yusuf 12:43-50. #ProphetYusuf #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "Seven fat cows eaten by seven thin ones, and only a man in prison could explain it 🌾\n\nProphet Yusuf (AS), Part 6: The King's Dream\n📖 Surah Yusuf 12:43-50",
    "fact_notes": "Qur'an 12:41-51 (Saheeh Intl, api.quran.com local fetch, 2026-12-08) checked line by line; see episodes/yusuf-part6/script.json. 'Others dry' kept without a number (the verse gives none); 'press' kept without the translator's bracket. Yusuf (AS) is a light only; the king is an empty throne; the chiefs are small lamps; the freed man is a lamp and his cup; the messenger a lantern. Ends teasing 12:50 (he sends the messenger back with a question).",
-   "note": "Made by the daily run 2026-12-08; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (script, paint file and timing.json identical by sha256, frame fingerprints match) and committed via GitHub API at 720p (3.4 MB). Narration fitted to 70s (tempo 1.10). 70.1s, over the 60s Story limit, so the Story may fail."
+   "note": "Made by the daily run 2026-12-08; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (script, paint file and timing.json identical by sha256, frame fingerprints match) and committed via GitHub API at 720p (3.4 MB). Narration fitted to 70s (tempo 1.10). 70.1s, over the 60s Story limit, so the Story may fail.",
+   "ig_media_id": "18098396012168274",
+   "ig_permalink": "https://www.instagram.com/reel/DguzycVPBC0/",
+   "yt_video_id": "a-abdRHlN5Y",
+   "pin_id": "228135537374405169",
+   "story": "failed: 70s over 60s Story limit"
   },
   {
    "n": 22,
