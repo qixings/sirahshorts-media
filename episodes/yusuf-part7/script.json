@@ -1,0 +1,112 @@
+{
+ "title": "Yusuf, Part 7: Over the Treasures",
+ "fact_notes": [
+  "Quran 12:49-58 (Saheeh International via api.quran.com, fetched locally 2026-12-09).",
+  "Line 1: 12:50 ('Bring him to me'; he sent the messenger back, so he did not come out at once). Lines 2-3: 12:50 ('Return to your master and ask him what is the case of the women who cut their hands. Indeed, my Lord is Knowing of their plan'). Line 4: 12:51 ('What was your condition when you sought to seduce Joseph?'), worded modestly as 'tried to tempt'. Line 5: 12:51 ('Perfect is Allah! We know about him no evil'). Lines 6-7: 12:51 ('Now the truth has become evident. It was I who sought to seduce him, and indeed, he is of the truthful'). Line 8: 12:54 ('Bring him to me; I will appoint him exclusively for myself'). Line 9: 12:54 ('Indeed, you are today established [in position] and trusted'). Line 10: 12:55 ('Appoint me over the storehouses of the land. Indeed, I will be a knowing guardian'). Line 11: 12:56 (We established Joseph in the land; We do not allow to be lost the reward of those who do good). Line 12: 12:58 (the brothers came seeking food; he recognized them, he was unknown to them), teaser for Part 8.",
+  "Left out: 12:52-53 (scholars differ whether the wife of al-Aziz or Yusuf (AS) is speaking), and 12:57. No famine is stated in the narration, only that they came for food.",
+  "No person drawn: Yusuf (AS) is a light only; the king is an empty throne; the women are seven small lamps beside a dish of cut citrons and knives laid down; the wife of al-Aziz is a single lamp; the messenger is a lantern; the brothers are a row of staffs and camels at the gate."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "The king called for him, but Yusuf would not leave prison yet.",
+     "spoken": "The king called for him, but Yoosuf would not leave prison yet.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "\"Go back,\" he said, \"ask about the women who cut their hands.\"",
+     "spoken": "\"Go back,\" he said, \"ask about the women who cut their hands.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "\"Surely my Lord knows their plan.\"",
+     "spoken": "\"Surely my Lord knows their plan.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "The king asked the women, \"What happened when you tried to tempt Yusuf?\"",
+     "spoken": "The king asked the women, \"What happened when you tried to tempt Yoosuf?\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "They said, \"Perfect is Allah! We know no evil about him.\"",
+     "spoken": "They said, \"Perfect is Allah! We know no evil about him.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "The wife of al-Aziz said, \"The truth is clear now. It was I who tried to tempt him.\"",
+     "spoken": "The wife of al-Azeez said, \"The truth is clear now. It was I who tried to tempt him.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.3
+    },
+    {
+     "id": 7,
+     "text": "\"And he is truthful.\"",
+     "spoken": "\"And he is truthful.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 8,
+     "text": "The king said, \"Bring him to me. I will keep him for myself.\"",
+     "spoken": "The king said, \"Bring him to me. I will keep him for myself.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "\"Today you are established with us, and trusted.\"",
+     "spoken": "\"Today you are established with us, and trusted.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 10,
+     "text": "Yusuf said, \"Put me over the storehouses of the land. I am a knowing guardian.\"",
+     "spoken": "Yoosuf said, \"Put me over the storehouses of the land. I am a knowing guardian.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 11,
+     "text": "So Allah established Yusuf in the land. The reward of the good is never lost.",
+     "spoken": "So Allah established Yoosuf in the land. The reward of the good is never lost.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 12,
+     "text": "Then travelers came for food: his own brothers. They did not know him. Follow for Part 8.",
+     "spoken": "Then travelers came for food: his own brothers. They did not know him. Follow for Part eight.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
