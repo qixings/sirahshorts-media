@@ -1,0 +1,104 @@
+{
+ "title": "Yusuf, Part 8: The Brothers Return",
+ "fact_notes": [
+  "Quran 12:58-76 (Saheeh International via api.quran.com, fetched locally 2026-12-10).",
+  "Line 1: 12:70 (he put the bowl into the bag of his brother) and 12:72 ('the measure of the king'), a flash-forward hook. Line 2: 12:58 (came seeking food; he recognized them, he was unknown to them). Line 3: 12:59 (furnished them with supplies; 'I give full measure'; 'Bring me a brother of yours from your father'). Line 4: 12:64 ('Should I entrust you with him except as I entrusted you with his brother before?'). Line 5: 12:64 ('But Allah is the best guardian'). Line 6: 12:69 (he took his brother to himself: 'Indeed, I am your brother, so do not despair'). Line 7: 12:70. Line 8: 12:70 ('O caravan, indeed you are thieves'). Line 9: 12:73 ('By Allah ... we have not been thieves'). Line 10: 12:76 (began with their bags before his brother's bag, then extracted it from his brother's bag). Line 11: 12:76 ('Thus did We plan for Joseph'), teaser for 12:77.",
+  "Left out: 12:60-63, 12:65-68 (the gates), 12:71-72 reward, 12:74-75. The brother's name (Binyamin, from tradition) is not used; he is only 'his brother'. No number of brothers stated.",
+  "No person drawn: Yusuf (AS) and Yaqub (AS) are lights only; the brother is a small lamp; the brothers are staffs and laden camels; the caller is a lantern at the gate; the king is never shown, only his cup."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A king's cup in his brother's bag, and Yusuf himself put it there.",
+     "spoken": "A king's cup in his brother's bag, and Yoosuf himself put it there.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 2,
+     "text": "His brothers came for food. Yusuf knew them, but they did not know him.",
+     "spoken": "His brothers came for food. Yoosuf knew them, but they did not know him.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "He gave them full measure and said, \"Bring me your brother from your father.\"",
+     "spoken": "He gave them full measure and said, \"Bring me your brother from your father.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 4,
+     "text": "Their father said, \"Shall I trust you with him, as I trusted you with his brother before?\"",
+     "spoken": "Their father said, \"Shall I trust you with him, as I trusted you with his brother before?\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "\"But Allah is the best guardian.\"",
+     "spoken": "\"But Allah is the best guardian.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 6,
+     "text": "When they came back, Yusuf took his brother aside: \"I am your brother. Do not despair.\"",
+     "spoken": "When they came back, Yoosuf took his brother aside: \"I am your brother. Do not despair.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 7,
+     "text": "Then he put the king's cup in his brother's bag.",
+     "spoken": "Then he put the king's cup in his brother's bag.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "A caller cried out, \"O caravan, you are thieves!\"",
+     "spoken": "A caller cried out, \"O caravan, you are thieves!\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "\"By Allah,\" they said, \"we are not thieves.\"",
+     "spoken": "\"By Allah,\" they said, \"we are not thieves.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 10,
+     "text": "Bag after bag was searched, until the cup came out of his brother's bag.",
+     "spoken": "Bag after bag was searched, until the cup came out of his brother's bag.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 11,
+     "text": "Thus did Allah plan for Yusuf. What will the brothers say now? Follow for Part 9.",
+     "spoken": "Thus did Allah plan for Yoosuf. What will the brothers say now? Follow for Part nine.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
