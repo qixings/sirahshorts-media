@@ -831,7 +831,7 @@
    "video": "videos/yusuf-part7.mp4",
    "date": "2026-12-10",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1710936110822222",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -856,7 +856,12 @@
    "pin_description": "The king called him out of prison, but he asked for the truth to come out first. The women spoke, the truth came out, and Allah established Yusuf (AS) over the storehouses of the land. Surah Yusuf 12:50-58. #ProphetYusuf #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "The king called him out of prison, but he asked for the truth to come out first 👑\n\nProphet Yusuf (AS), Part 7: Over the Treasures\n📖 Surah Yusuf 12:50-58",
    "fact_notes": "Qur'an 12:49-58 (Saheeh Intl, api.quran.com local fetch, 2026-12-09) checked line by line; see episodes/yusuf-part7/script.json. 12:51 worded modestly ('tried to tempt'). 12:52-53 left out (scholars differ who is speaking). Teaser from 12:58 without claiming a famine. Yusuf (AS) is a light only; the king an empty throne; the women seven lamps by a dish of citrons and knives; the wife of al-Aziz one lamp; the messenger a lantern; the brothers camels and staffs.",
-   "note": "Made by the daily run 2026-12-09; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (script, paint file and timing.json identical by sha256, frame fingerprints match) and committed via GitHub API at 720p (2.9 MB). 67.6s, over the 60s Story limit, so the Story may fail."
+   "note": "Made by the daily run 2026-12-09; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (script, paint file and timing.json identical by sha256, frame fingerprints match) and committed via GitHub API at 720p (2.9 MB). 67.6s, over the 60s Story limit, so the Story may fail.",
+   "ig_media_id": "18138056948511195",
+   "ig_permalink": "https://www.instagram.com/reel/DgxYZHPhmtn/",
+   "yt_video_id": "k1dd93HVRk0",
+   "pin_id": "228135537374429884",
+   "story": "failed (video 67.6s, over 60s limit)"
   },
   {
    "n": 23,
