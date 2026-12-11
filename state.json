@@ -874,7 +874,7 @@
    "video": "videos/yusuf-part8.mp4",
    "date": "2026-12-11",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "2348719209310238",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -899,7 +899,13 @@
    "pin_description": "A king's cup in his brother's bag, and Yusuf himself put it there. The brothers come back for grain, a father trusts them with his son, and a cup is found where no one expected. Surah Yusuf 12:58-76. #ProphetYusuf #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "A king's cup in his brother's bag, and Yusuf himself put it there 🏺\n\nProphet Yusuf (AS), Part 8: The Brothers Return\n📖 Surah Yusuf 12:58-76",
    "fact_notes": "Quran 12:58-76 (Saheeh International via api.quran.com, fetched locally 2026-12-10). Line 1: 12:70 (he put the bowl into the bag of his brother) and 12:72 ('the measure of the king'), a flash-forward hook. Line 2: 12:58 (came seeking food; he recognized them, he was unknown to them). Line 3: 12:59 (furnished them with supplies; 'I give full measure'; 'Bring me a brother of yours from your father'). Line 4: 12:64 ('Should I entrust you with him except as I entrusted you with his brother before?'). Line 5: 12:64 ('But Allah is the best guardian'). Line 6: 12:69 (he took his brother to himself: 'Indeed, I am your brother, so do not despair'). Line 7: 12:70. Line 8: 12:70 ('O caravan, indeed you are thieves'). Line 9: 12:73 ('By Allah ... we have not been thieves'). Line 10: 12:76 (began with their bags before his brother's bag, then extracted it from his brother's bag). Line 11: 12:76 ('Thus did We plan for Joseph'), teaser for 12:77. Left out: 12:60-63, 12:65-68 (the gates), 12:71-72 reward, 12:74-75. The brother's name (Binyamin, from tradition) is not used; he is only 'his brother'. No number of brothers stated. No person drawn: Yusuf (AS) and Yaqub (AS) are lights only; the brother is a small lamp; the brothers are staffs and laden camels; the caller is a lantern at the gate; the king is never shown, only his cup.",
-   "note": "Made by the daily run 2026-12-10; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (script, paint file and timing.json identical by md5) and committed via GitHub API at 720p. 59.9s, under the 60s Story limit."
+   "note": "Made by the daily run 2026-12-10; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (script, paint file and timing.json identical by md5) and committed via GitHub API at 720p. 59.9s, under the 60s Story limit. 8 PM poster 2026-12-11: Reel, Story, YT Short and Pin live; YT playlist add failed (quotaExceeded), retry adding 7z9nHyBJ7AY to the Yusuf playlist.",
+   "ig_media_id": "17895874155454305",
+   "ig_permalink": "https://www.instagram.com/reel/Dgz9YVpuBqL/",
+   "yt_video_id": "7z9nHyBJ7AY",
+   "pin_id": "228135537374457142",
+   "ig_story_id": "18156424258555272",
+   "yt_playlist_pending": true
   },
   {
    "n": 24,
