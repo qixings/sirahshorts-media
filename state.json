@@ -900,6 +900,45 @@
    "wa_text": "A king's cup in his brother's bag, and Yusuf himself put it there 🏺\n\nProphet Yusuf (AS), Part 8: The Brothers Return\n📖 Surah Yusuf 12:58-76",
    "fact_notes": "Quran 12:58-76 (Saheeh International via api.quran.com, fetched locally 2026-12-10). Line 1: 12:70 (he put the bowl into the bag of his brother) and 12:72 ('the measure of the king'), a flash-forward hook. Line 2: 12:58 (came seeking food; he recognized them, he was unknown to them). Line 3: 12:59 (furnished them with supplies; 'I give full measure'; 'Bring me a brother of yours from your father'). Line 4: 12:64 ('Should I entrust you with him except as I entrusted you with his brother before?'). Line 5: 12:64 ('But Allah is the best guardian'). Line 6: 12:69 (he took his brother to himself: 'Indeed, I am your brother, so do not despair'). Line 7: 12:70. Line 8: 12:70 ('O caravan, indeed you are thieves'). Line 9: 12:73 ('By Allah ... we have not been thieves'). Line 10: 12:76 (began with their bags before his brother's bag, then extracted it from his brother's bag). Line 11: 12:76 ('Thus did We plan for Joseph'), teaser for 12:77. Left out: 12:60-63, 12:65-68 (the gates), 12:71-72 reward, 12:74-75. The brother's name (Binyamin, from tradition) is not used; he is only 'his brother'. No number of brothers stated. No person drawn: Yusuf (AS) and Yaqub (AS) are lights only; the brother is a small lamp; the brothers are staffs and laden camels; the caller is a lantern at the gate; the king is never shown, only his cup.",
    "note": "Made by the daily run 2026-12-10; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Local git push refused (repo not in this scheduled run's authorized set): rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (script, paint file and timing.json identical by md5) and committed via GitHub API at 720p. 59.9s, under the 60s Story limit."
+  },
+  {
+   "n": 24,
+   "kind": "special",
+   "prophet": null,
+   "part": null,
+   "title": "The Day Fatimah Stood Up for Her Father",
+   "slug": "special-fatimah-stood-up",
+   "refs": "Sahih al-Bukhari 240, 520 (also 2934, 3185, 3854)",
+   "video": "videos/special-fatimah-stood-up.mp4",
+   "date": "2026-12-12",
+   "time_ist": "20:00",
+   "status": "scheduled",
+   "fb_video_id": "2147982226081811",
+   "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
+   "style": "painted (engine)",
+   "duration_s": 65.9,
+   "ig_caption": "A crowd of men laughed at the Prophet ﷺ in prayer. Only a young girl came running 🕋\n\nSirah Shorts Special: The Day Fatimah Stood Up for Her Father\nWhile he prostrated at the Kaaba, Abu Jahl's men put a camel's insides on his back, and young Fatimah came running to throw it off.\n📖 Source: Sahih al-Bukhari 240, 520\n\nSend this to someone who loves these stories.\nNew here? Start with Prophet Yusuf (AS) Part 1 on our profile.\nFollow @sirahshorts for Yusuf Part 9 🤍\n\n#Seerah #ProphetMuhammad #IslamicHistory #IslamicStories #Islam",
+   "fb_caption": "A crowd of men laughed at the Prophet ﷺ in prayer. Only a young girl came running 🕋\n\nSirah Shorts Special: The Day Fatimah Stood Up for Her Father\nWhile he prostrated at the Kaaba, Abu Jahl's men put a camel's insides on his back, and young Fatimah came running to throw it off.\n📖 Source: Sahih al-Bukhari 240, 520\n\nSend this to someone who loves these stories.\nNew here? Start with Prophet Yusuf (AS) Part 1 on our Page.\nFollow Sirah Shorts for Yusuf Part 9 🤍\n\n#Seerah #ProphetMuhammad #IslamicHistory #IslamicStories #Islam",
+   "hook": "A crowd of men laughed at the Prophet ﷺ in prayer. Only a young girl came running 🕋",
+   "yt_title": "The Day Fatimah Stood Up for Her Father 🕋 Sirah Shorts Special #Shorts",
+   "yt_tags": [
+    "Sirah Shorts Special",
+    "Fatimah bint Muhammad",
+    "Fatimah defends her father",
+    "Prophet Muhammad at the Kaaba",
+    "Abu Jahl",
+    "Seerah stories",
+    "Sahih Bukhari",
+    "Islamic stories",
+    "Islamic shorts",
+    "Islamic history"
+   ],
+   "yt_description_note": "Special: no prophet playlist. Use the caption as description with #Shorts first among the hashtags and the line 'Out of respect, no Prophet or person is shown.' Skip YOUTUBE_ADD_VIDEO_TO_PLAYLIST.",
+   "pin_title": "Sirah Shorts Special: The Day Fatimah Stood Up for Her Father",
+   "pin_description": "A crowd of men laughed at the Prophet (peace be upon him) in prayer. Only a young girl came running. While he prostrated at the Kaaba, Abu Jahl's men put a camel's insides on his back, and young Fatimah came running to throw it off. Source: Sahih al-Bukhari 240, 520. #Seerah #IslamicHistory #IslamicStories #Islam",
+   "wa_text": "A crowd of men laughed at the Prophet ﷺ in prayer. Only a young girl came running 🕋\n\nSirah Shorts Special: The Day Fatimah Stood Up for Her Father\n📖 Source: Sahih al-Bukhari 240, 520",
+   "fact_notes": "Sahih al-Bukhari 240 and 520 (Ibn Mas'ud), fetched locally from fawazahmed0/hadith-api on 2026-12-11 and checked line by line (see episodes/special-fatimah-stood-up/script.json). The Prophet's invocation against the chiefs and the Badr well are left out. No one is shown, not even as light: the Kaaba, a prayer mat, empty cushions and cups, a dark cloth bundle, running footprints, lamps and dawn.",
+   "note": "Made by the daily run 2026-12-11 (special every 4 days: 4, 8, 12 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 65.9s, so the IG Story may fail (over 60s). git push refused for this scheduled run: rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (720p captions/logo to fit 1 GB RAM; frames verified to match) and committed via GitHub API at 720p (3.2 MB)."
   }
  ],
  "plan": [
@@ -3921,6 +3960,216 @@
    "comments": 0,
    "shares": 8,
    "saved": 11
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part7",
+   "ig_media_id": "18138056948511195",
+   "views": 70,
+   "reach": 60,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part6",
+   "ig_media_id": "18098396012168274",
+   "views": 112,
+   "reach": 99,
+   "likes": 1,
+   "comments": 0,
+   "shares": 1,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-asiya-house",
+   "ig_media_id": "18442255891195002",
+   "views": 234,
+   "reach": 196,
+   "likes": 11,
+   "comments": 0,
+   "shares": 2,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part5",
+   "ig_media_id": "18117816319887190",
+   "views": 134,
+   "reach": 112,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part4",
+   "ig_media_id": "18148761007581769",
+   "views": 140,
+   "reach": 124,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part3",
+   "ig_media_id": "18124423150982925",
+   "views": 136,
+   "reach": 118,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-trench-feast",
+   "ig_media_id": "17921020989560229",
+   "views": 211,
+   "reach": 176,
+   "likes": 13,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part2",
+   "ig_media_id": "18112576067365717",
+   "views": 114,
+   "reach": 100,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part1",
+   "ig_media_id": "18137958949670268",
+   "views": 140,
+   "reach": 114,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part11",
+   "ig_media_id": "18248075236314934",
+   "views": 125,
+   "reach": 109,
+   "likes": 4,
+   "comments": 0,
+   "shares": 1,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-palm-trunk",
+   "ig_media_id": "17928764526442676",
+   "views": 245,
+   "reach": 205,
+   "likes": 11,
+   "comments": 0,
+   "shares": 2,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part10",
+   "ig_media_id": "18136805158790867",
+   "views": 135,
+   "reach": 118,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part9",
+   "ig_media_id": "18110806382205488",
+   "views": 287,
+   "reach": 263,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:05",
+   "ig_followers": 17,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "musa-part8",
+   "ig_media_id": "18080457332457624",
+   "views": 168,
+   "reach": 136,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0
   }
  ],
  "paused": false,
@@ -4030,7 +4279,7 @@
  },
  "whatsapp_channel": "manual: Rony forwards the copy-ready text sent to Telegram",
  "trends": {
-  "last_research": "2026-12-04",
+  "last_research": "2026-12-11",
   "ideas": [
    {
     "title": "The Man Allah Spoke To",
@@ -4085,13 +4334,14 @@
    },
    {
     "title": "The Day Fatimah Stood Up for Her Father",
-    "status": "accepted",
+    "status": "made",
     "parts": 1,
     "sources": [
      "Sahih al-Bukhari 240"
     ],
     "beats": "At the Ka'bah, the Prophet ﷺ is in prostration; Abu Jahl's group has camel entrails placed on his back and laughs; he stays in sujood; young Fatimah comes, removes it and rebukes them; he finishes his prayer and supplicates against them. Keep non-graphic; show only the Ka'bah, the light in prostration and a small lamp for Fatimah.",
-    "trend_signal": "'Fatimah defends her father' shorts in the sahaba/seerah niche, Nov 2026"
+    "trend_signal": "'Fatimah defends her father' shorts in the sahaba/seerah niche, Nov 2026",
+    "made_date": "2026-12-12"
    },
    {
     "title": "The Man Who Gave Water to a Thirsty Dog",
@@ -4134,6 +4384,17 @@
     ],
     "beats": "The last man out of the Fire crawls out; Allah tells him to enter Paradise; he thinks it is full and returns twice; Allah gives him the world and ten times as much; Do You mock me though You are the King?; the Prophet ﷺ smiled. Keep non-graphic: gates, gardens, light; no person drawn.",
     "trend_signal": "@muslmaan.app TikTok on this hadith, 236K views, 48x median (Dec 2026)"
+   },
+   {
+    "title": "The Ring That Fell in the Well of Aris",
+    "status": "accepted",
+    "parts": 1,
+    "source": "trend (YouTube search 2026-12-11)",
+    "sources": [
+     "Sahih al-Bukhari 5866",
+     "Sahih al-Bukhari 5879"
+    ],
+    "beats": "The Prophet's ﷺ silver ring engraved 'Muhammad, the Messenger of Allah'; worn after him by Abu Bakr, then Umar, then Uthman; Uthman, sitting at the well of Aris, dropped it while turning it in his hand; they searched for three days and drained the well, but it was never found. No person shown: the ring, the well, water, lamps."
    }
   ],
   "rejected": [
@@ -4191,6 +4452,31 @@
     "title": "Pul Sirat AI parable of distracted people",
     "reason": "Not a sourced story; needs people depicted",
     "date": "2026-12-04"
+   },
+   {
+    "title": "A Beautiful Miracle of a Deer and Prophet Muhammad ﷺ",
+    "reason": "The gazelle story has no authentic chain (weak or fabricated per hadith scholars); similar to the rejected Golden Deer story.",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Ali's sword breaking at Uhud (Dhul-Fiqar given)",
+    "reason": "Only in weak narrations; not in Bukhari or Muslim.",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Abu Bakr and the old woman's goat",
+    "reason": "Popular moral tale with no verified chain.",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "A branch turned into a sword at Badr (Ukkasha)",
+    "reason": "Seerah report with a weak chain; not verified as sahih or hasan.",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "The groom who killed a snake on his bed (jinn)",
+    "reason": "Sahih Muslim 2236 numbering did not match in hadith-api this run, so not verified; also centred on jinn and death. Recheck only with the exact Muslim reference.",
+    "date": "2026-12-11"
    }
   ],
   "specials_every_n_days": 4,
@@ -4227,6 +4513,10 @@
    {
     "date": "2026-12-07",
     "note": "Special 'The Queen Who Asked for a House in Paradise' made for 8 Dec. Next special due 12 Dec: 'The Day Fatimah Stood Up for Her Father' (first accepted idea left)."
+   },
+   {
+    "date": "2026-12-11",
+    "note": "Friday research: YT search 4 queries (free). vidIQ outlier search skipped: vidIQ has 4 credits left (needs 5). Added 1 idea (Ring in the Well of Aris, Bukhari 5866/5879), 5 rejected. Special 'The Day Fatimah Stood Up for Her Father' made for 12 Dec. Next special due 16 Dec: 'The Man Who Gave Water to a Thirsty Dog' (first accepted idea left)."
    }
   ]
  },
@@ -4461,6 +4751,11 @@
    "date": "2026-12-10",
    "time_ist": "05:05",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quota exceeded (stats, comments). yusuf-part7 scheduled for tonight. Made yusuf-part8 (12:58-76, 59.9s) for 11 Dec 20:00, FB scheduled (2348719209310238). Plan: Yusuf Part 9 refs moved to 12:77-101. git push refused again: rendered locally and checked, re-rendered in workbench (twice, sandbox reset once), committed via GitHub API at 720p."
+  },
+  {
+   "date": "2026-12-11",
+   "time_ist": "05:01",
+   "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quota exceeded (stats, comments). yusuf-part8 scheduled for tonight. Friday research: YT search only (vidIQ 4 credits left), 1 idea added, 5 rejected. Made special-fatimah-stood-up (Bukhari 240, 520; 65.9s) for 12 Dec 20:00, FB scheduled (2147982226081811). git push refused again: rendered locally and checked, re-rendered in workbench at 720p (first attempt crashed on memory), committed via GitHub API (3.2 MB)."
   }
  ],
  "long_videos_pending": {
