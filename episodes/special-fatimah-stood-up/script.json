@@ -1,0 +1,124 @@
+{
+ "title": "Sirah Shorts Special: The Day Fatimah Stood Up for Her Father",
+ "kind": "special",
+ "fact_notes": [
+  "Sahih al-Bukhari 240 and 520 (Abdullah ibn Mas'ud), also 2934, 3185, 3854; fetched locally from fawazahmed0/hadith-api (eng-bukhari) on 2026-12-11.",
+  "Line 1: 520 'A passerby went to Fatima, who was a young girl in those days. She came running'. Line 2: 240 'the Prophet was offering prayers at the Ka`ba'; 520 'praying beside the Ka`ba'.",
+  "Line 3: 240 'Abu Jahl was sitting with some of his companions'. Line 4: 240 'Who amongst you will bring the abdominal contents of a camel ... and put it on the back of Muhammad, when he prostrates?'",
+  "Line 5: 240 'The most unfortunate of them got up and brought it. He waited'; 520 names him `Uqba bin Abi Mu'ait. Line 6: 240 'placed it on his back between his shoulders'. Line 7: 240 'They started laughing and falling on one another'.",
+  "Line 8: 240 'did not lift his head up till Fatima came'. Line 9: 520 'A passerby went to Fatima, who was a young girl'. Line 10: 240 'Fatima came and threw that away from his back'. Line 11: 520 'cursed upon the Quraish on their faces' (rendered 'spoke out against them to their faces').",
+  "Line 12: 240 Ibn Mas'ud: 'I was watching but could not do any thing. I wish I had some people with me to hold out against them'; 'A young girl did not wait' is reflection on 520 'came running'. The Prophet's invocation against the chiefs and the Badr well are left out (sensitive, beyond the story).",
+  "Specials never show the Prophet (peace be upon him), Fatimah or anyone, not even as light: only the Kaaba at dusk, lamps, a prayer mat, empty sitting cushions, a dark cloth bundle, running footprints in the sand and a rising dawn."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A young girl came running, to protect her father from a crowd of men.",
+     "spoken": "A young girl came running, to protect her father from a crowd of men.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 2,
+     "text": "Her father, the Prophet, peace be upon him, was praying at the Kaaba.",
+     "spoken": "Her father, the Prophet, peace be upon him, was praying at the Kaaba.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "Abu Jahl sat nearby with his companions, watching.",
+     "spoken": "Abu Jahl sat nearby with his companions, watching.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "One said: \"Who will put a slaughtered camel's insides on his back, when he prostrates?\"",
+     "spoken": "One said: \"Who will put a slaughtered camel's insides on his back, when he prostrates?\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "The worst of them, Uqba, brought it, and waited.",
+     "spoken": "The worst of them, Ookba, brought it, and waited.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "When he went down in prostration, Uqba laid it between his shoulders.",
+     "spoken": "When he went down in prostration, Ookba laid it between his shoulders.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "They laughed so hard, they fell on one another.",
+     "spoken": "They laughed so hard, they fell on one another.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "He stayed in prostration, and did not lift his head.",
+     "spoken": "He stayed in prostration, and did not lift his head.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "Someone ran to tell Fatimah, who was only a young girl then.",
+     "spoken": "Someone ran to tell Faatimah, who was only a young girl then.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "She came running, and threw it off her father's back.",
+     "spoken": "She came running, and threw it off her father's back.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "Then she turned, and spoke out against them to their faces.",
+     "spoken": "Then she turned, and spoke out against them to their faces.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 12,
+     "text": "A man who watched wished he had help to stop them. A young girl did not wait.",
+     "spoken": "A man who watched wished he had help to stop them. A young girl did not wait.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 13,
+     "text": "Next is Prophet Yusuf. Follow for Part 9.",
+     "spoken": "Next is Prophet Yoosuf. Follow for Part nine.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
