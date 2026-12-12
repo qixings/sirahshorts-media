@@ -918,7 +918,7 @@
    "video": "videos/special-fatimah-stood-up.mp4",
    "date": "2026-12-12",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "2147982226081811",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -944,7 +944,12 @@
    "pin_description": "A crowd of men laughed at the Prophet (peace be upon him) in prayer. Only a young girl came running. While he prostrated at the Kaaba, Abu Jahl's men put a camel's insides on his back, and young Fatimah came running to throw it off. Source: Sahih al-Bukhari 240, 520. #Seerah #IslamicHistory #IslamicStories #Islam",
    "wa_text": "A crowd of men laughed at the Prophet ﷺ in prayer. Only a young girl came running 🕋\n\nSirah Shorts Special: The Day Fatimah Stood Up for Her Father\n📖 Source: Sahih al-Bukhari 240, 520",
    "fact_notes": "Sahih al-Bukhari 240 and 520 (Ibn Mas'ud), fetched locally from fawazahmed0/hadith-api on 2026-12-11 and checked line by line (see episodes/special-fatimah-stood-up/script.json). The Prophet's invocation against the chiefs and the Badr well are left out. No one is shown, not even as light: the Kaaba, a prayer mat, empty cushions and cups, a dark cloth bundle, running footprints, lamps and dawn.",
-   "note": "Made by the daily run 2026-12-11 (special every 4 days: 4, 8, 12 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 65.9s, so the IG Story may fail (over 60s). git push refused for this scheduled run: rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (720p captions/logo to fit 1 GB RAM; frames verified to match) and committed via GitHub API at 720p (3.2 MB)."
+   "note": "Made by the daily run 2026-12-11 (special every 4 days: 4, 8, 12 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 65.9s, so the IG Story may fail (over 60s). git push refused for this scheduled run: rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (720p captions/logo to fit 1 GB RAM; frames verified to match) and committed via GitHub API at 720p (3.2 MB).",
+   "ig_media_id": "17918245467578826",
+   "ig_permalink": "https://www.instagram.com/reel/Dg2iGGAoOrn/",
+   "yt_video_id": "ifs1c-SQlzM",
+   "pin_id": "228135537374483566",
+   "ig_story": "failed (65.9s, over 60s)"
   },
   {
    "n": 25,
