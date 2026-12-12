@@ -1,0 +1,88 @@
+{
+ "title": "Yusuf, Part 9: I Am Yusuf",
+ "fact_notes": [
+  "Quran 12:77-93 (Saheeh International via api.quran.com, fetched locally 2026-12-12).",
+  "Line 1: 12:84 (his eyes became white from grief) and 12:86-87 (complains only to Allah; do not despair of relief from Allah). Line 2: 12:76-79 (the cup found; Yusuf refused to take anyone but him with whom the possession was found). Line 3: 12:80-81 (the eldest will not leave the land; the others return and tell their father). Line 4: 12:83. Line 5: 12:87. Line 6: 12:88-89 ('Back in Egypt': they entered upon him again, addressing him as Azeez). Line 7: 12:90. Line 8: 12:92. Line 9: 12:93 (cast it over the face of my father), cliffhanger for 12:94-96.",
+  "Left out: 12:77 (their remark about a brother who stole before), 12:78 (their offer to take one of them instead), 12:82, 12:85, 12:88 details (poor goods, asking for charity), 12:91. The brother's name (Binyamin, from tradition) is not used. Yaqub is named in the Qur'an (12:6, 12:38, 12:68).",
+  "No person drawn: Yusuf (AS) and Yaqub (AS) are lights only; the brother is a small lamp; the eldest is a single staff left at the gate; the brothers are staffs and camels; the shirt is a plain tunic."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A father wept until his eyes turned white, yet never lost hope in Allah.",
+     "spoken": "A father wept until his eyes turned white, yet never lost hope in Allah.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "The cup was found, and Yusuf kept his brother in Egypt.",
+     "spoken": "The cup was found, and Yoosuf kept his brother in Egypt.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "The eldest stayed behind. The others went home and told their father.",
+     "spoken": "The eldest stayed behind. The others went home and told their father.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Yaqub said, \"Patience is most fitting. Perhaps Allah will bring them all back.\"",
+     "spoken": "Yaa-qoob said, \"Patience is most fitting. Perhaps Allah will bring them all back.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "\"Go, search for Yusuf and his brother. Never despair of relief from Allah.\"",
+     "spoken": "\"Go, search for Yoosuf and his brother. Never despair of relief from Allah.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 6,
+     "text": "Back in Egypt, Yusuf asked, \"Do you know what you did to Yusuf and his brother?\"",
+     "spoken": "Back in Egypt, Yoosuf asked, \"Do you know what you did to Yoosuf and his brother?\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 7,
+     "text": "They said, \"Are you indeed Yusuf?\" He said, \"I am Yusuf, and this is my brother.\"",
+     "spoken": "They said, \"Are you indeed Yoosuf?\" He said, \"I am Yoosuf, and this is my brother.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 8,
+     "text": "\"No blame on you today. May Allah forgive you.\"",
+     "spoken": "\"No blame on you today. May Allah forgive you.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 9,
+     "text": "\"Cast my shirt over my father's face.\" Will he see again? Follow for Part 10.",
+     "spoken": "\"Cast my shirt over my father's face.\" Will he see again? Follow for Part ten.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
