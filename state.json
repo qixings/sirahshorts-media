@@ -968,7 +968,7 @@
    "video": "videos/yusuf-part9.mp4",
    "date": "2026-12-13",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1679317127071409",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -993,10 +993,13 @@
    "pin_description": "A father wept until his eyes turned white, yet he never lost hope in Allah. Yaqub (AS) holds on to patience, the brothers return to Egypt, and Yusuf (AS) reveals who he is and forgives them. Surah Yusuf 12:77-93. #ProphetYusuf #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "A father wept until his eyes turned white, yet he never lost hope in Allah 🤍\n\nProphet Yusuf (AS), Part 9: I Am Yusuf\n📖 Surah Yusuf 12:77-93",
    "fact_notes": "Quran 12:77-93 (Saheeh International via api.quran.com, fetched locally 2026-12-12). Line 1: 12:84 (his eyes became white from grief) and 12:86-87 (complains only to Allah; do not despair of relief from Allah). Line 2: 12:76-79 (the cup found; Yusuf refused to take anyone but him with whom the possession was found). Line 3: 12:80-81 (the eldest will not leave the land; the others return and tell their father). Line 4: 12:83. Line 5: 12:87. Line 6: 12:88-89 ('Back in Egypt': they entered upon him again, addressing him as Azeez). Line 7: 12:90. Line 8: 12:92. Line 9: 12:93 (cast it over the face of my father), cliffhanger for 12:94-96. Left out: 12:77 (their remark about a brother who stole before), 12:78 (their offer to take one of them instead), 12:82, 12:85, 12:88 details (poor goods, asking for charity), 12:91. The brother's name (Binyamin, from tradition) is not used. Yaqub is named in the Qur'an (12:6, 12:38, 12:68). No person drawn: Yusuf (AS) and Yaqub (AS) are lights only; the brother is a small lamp; the eldest is a single staff left at the gate; the brothers are staffs and camels; the shirt is a plain tunic.",
-   "ig_media_id": null,
-   "ig_permalink": null,
+   "ig_media_id": "18084690332751294",
+   "ig_permalink": "https://www.instagram.com/reel/Dg5Gx9TTsRH/",
    "yt_video_id": null,
-   "production_note": "Voice re-recorded once with a shorter script (first take ran 88s); long pauses trimmed and tempo 1.08 to fit 60s. Rendered and checked locally at 1080p; published file re-rendered in the Composio workbench at 720p (git push not authorized for scheduled runs)."
+   "production_note": "Voice re-recorded once with a shorter script (first take ran 88s); long pauses trimmed and tempo 1.08 to fit 60s. Rendered and checked locally at 1080p; published file re-rendered in the Composio workbench at 720p (git push not authorized for scheduled runs).",
+   "pin_id": "228135537374513503",
+   "ig_story_id": "17922582471538952",
+   "yt_pending": "YouTube upload failed 2026-12-13 20:05 IST: API quota exceeded (403 quotaExceeded). Needs upload + Yusuf playlist add. Pin links to the IG Reel instead of YouTube; WhatsApp post sent with the IG link."
   },
   {
    "n": 26,
