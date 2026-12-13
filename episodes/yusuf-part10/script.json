@@ -1,0 +1,96 @@
+{
+ "title": "Yusuf, Part 10: The Reunion",
+ "fact_notes": [
+  "Quran 12:94-101 (Saheeh International via api.quran.com, fetched locally 2026-12-13). Nuh teaser: Al-Ankabut 29:14 (a thousand years minus fifty).",
+  "Line 1: 12:94 (caravan departed, 'I find the smell of Joseph'); 'old' from 12:78 ('he has a father, an old man'). Line 2: 12:95. Line 3: 12:96 (bearer of good tidings cast it over his face; the shirt is the one from 12:93). Line 4: 12:96 (he returned seeing). Line 5: 12:96. Line 6: 12:97-98. Line 7: 12:99-100 (took his parents to himself, raised his parents upon the throne). Line 8: 12:100 (they bowed to him; 'this is the explanation of my vision of before, my Lord has made it reality'). Line 9: 12:101. Line 10: 29:14 teaser.",
+  "Left out: 12:99 'Enter Egypt, Allah willing, safe', 12:100 'He was good to me', prison and Satan details, 12:101 sovereignty and dreams lines. The mother is not named and never drawn. Yaqub is named in the Qur'an (12:6, 12:38, 12:68).",
+  "No person drawn: Yusuf (AS) and Yaqub (AS) are lights only; parents as a second soft light only for Yaqub, the mother as a lamp; the brothers are staffs and camels; the bearer is a lone camel; the shirt is a plain tunic; the throne is an empty raised seat."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "As the caravan left Egypt, an old father said, \"I find the smell of Yusuf.\"",
+     "spoken": "As the caravan left Egypt, an old father said, \"I find the smell of Yoosuf.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "Those around him said, \"By Allah, you are still in your old error.\"",
+     "spoken": "Those around him said, \"By Allah, you are still in your old error.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 3,
+     "text": "Then the bearer of good news came and cast the shirt over his face.",
+     "spoken": "Then the bearer of good news came, and cast the shirt over his face.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "And Yaqub could see again.",
+     "spoken": "And Yaa-qoob could see again.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 5,
+     "text": "\"Did I not tell you? I know from Allah what you do not know.\"",
+     "spoken": "\"Did I not tell you? I know from Allah what you do not know.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "His sons said, \"Ask forgiveness for us.\" He said, \"I will ask my Lord.\"",
+     "spoken": "His sons said, \"Ask forgiveness for us.\" He said, \"I will ask my Lord.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 7,
+     "text": "In Egypt, Yusuf embraced his parents and raised them upon the throne.",
+     "spoken": "In Egypt, Yoosuf embraced his parents, and raised them upon the throne.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "They bowed before him. \"Father, this is my dream of long ago, made true.\"",
+     "spoken": "They bowed before him. \"Father, this is my dream of long ago, made true.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 9,
+     "text": "And he prayed, \"Let me die a Muslim, and join me with the righteous.\"",
+     "spoken": "And he prayed, \"Let me die a Muslim, and join me with the righteous.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 10,
+     "text": "Next, a prophet who called his people for 950 years. Follow for Prophet Nuh.",
+     "spoken": "Next, a prophet who called his people for nine hundred and fifty years. Follow for Prophet Nooh.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
