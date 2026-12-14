@@ -1,0 +1,123 @@
+{
+ "title": "Sirah Shorts Special: The Man Who Gave Water to a Thirsty Dog",
+ "kind": "special",
+ "fact_notes": [
+  "Sahih al-Bukhari 2363, also 2466, 6009 and 173 (Abu Huraira); fetched locally from fawazahmed0/hadith-api (eng-bukhari) on 2026-12-15.",
+  "Line 1: hook summarising 2363 ('went down the well ... watered the dog. Allah thanked him ... and forgave him'). Line 2: all versions are the Prophet's (peace be upon him) words.",
+  "Line 3: 6009 'While a man was walking on a road, he became very thirsty'. Line 4: 6009 'came across a well, got down into it, drank'. Line 5: 2363/6009 'saw a dog panting and licking (eating) mud because of excessive thirst'.",
+  "Line 6: 2466/6009 'This dog is suffering from thirst as I did'. Line 7: 2466 'went down the well again'. Line 8: 2363 'filled his shoe with water, caught hold of it with his teeth and climbed up'; 6009 'held it in his mouth'.",
+  "Line 9: 2363 'watered the dog'. Line 10: 2363 'Allah thanked him for his deed and forgave him'. Lines 11-12: 2363 'Is there a reward for us in serving the animals? Yes, there is a reward for serving any animate (living being)'.",
+  "The man is never drawn, not even as light: only the road, footprints, the well, a leather shoe, the dog, water and a glow of mercy."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A man climbed down a well for a thirsty dog, and Allah forgave him.",
+     "spoken": "A man climbed down a well for a thirsty dog, and Allah forgave him.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 2,
+     "text": "The Prophet, peace be upon him, told this story.",
+     "spoken": "The Prophet, peace be upon him, told this story.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "A man was walking on a road, and he became very thirsty.",
+     "spoken": "A man was walking on a road, and he became very thirsty.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "He came to a well, climbed down into it, and drank.",
+     "spoken": "He came to a well, climbed down into it, and drank.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "When he came out, he saw a dog panting, licking mud from thirst.",
+     "spoken": "When he came out, he saw a dog panting, licking mud from thirst.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "He said to himself: this dog is as thirsty as I was.",
+     "spoken": "He said to himself: this dog is as thirsty as I was.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "So he went down into the well again.",
+     "spoken": "So he went down into the well again.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "He filled his shoe with water, held it in his mouth, and climbed back up.",
+     "spoken": "He filled his shoe with water, held it in his mouth, and climbed back up.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "Then he gave the dog water to drink.",
+     "spoken": "Then he gave the dog water to drink.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 10,
+     "text": "Allah thanked him for that deed, and forgave him.",
+     "spoken": "Allah thanked him for that deed, and forgave him.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 11,
+     "text": "The companions asked: is there a reward for us in serving animals?",
+     "spoken": "The companions asked: is there a reward for us in serving animals?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 12,
+     "text": "He said: yes, there is a reward for serving any living being.",
+     "spoken": "He said: yes, there is a reward for serving any living being.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 13,
+     "text": "Next is Prophet Nuh. Follow for Part 2.",
+     "spoken": "Next is Prophet Nooh. Follow for Part two.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
