@@ -1012,7 +1012,7 @@
    "video": "videos/yusuf-part10.mp4",
    "date": "2026-12-14",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1158374510395119",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1037,7 +1037,11 @@
    "pin_description": "As the caravan left Egypt, far away his father said: I find the smell of Yusuf. A shirt cast over a father's face, his sight returned, a family reunited, and a childhood dream made true. Surah Yusuf 12:94-101. #ProphetYusuf #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "As the caravan left Egypt, far away his father said: I find the smell of Yusuf 🐪\n\nProphet Yusuf (AS), Part 10: The Reunion\n📖 Surah Yusuf 12:94-101",
    "fact_notes": "Quran 12:94-101 checked line by line (Saheeh Intl, api.quran.com local fetch, 2026-12-13); Nuh teaser from 29:14. 'Old' father from 12:78. 12:100 bowing kept as in the verse ('they bowed before him'). Mother never named or drawn (a lamp). Yusuf (AS) and Yaqub (AS) lights only; brothers are staffs; bearer is a lone camel. Last Yusuf part; end card PROPHET NUH. Narration tempo 1.08 to fit 66s.",
-   "note": "Made by the daily run 2026-12-13; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail."
+   "note": "Made by the daily run 2026-12-13; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. 8 PM poster 2026-12-14: IG Reel live; Story failed (over 60s); YouTube not uploaded (API quota exceeded, alert sent); Pin linked to IG Reel; WhatsApp post uses IG link.",
+   "ig_media_id": "18234148984336547",
+   "ig_permalink": "https://www.instagram.com/reel/Dg7rl6aismp/",
+   "yt_video_id": null,
+   "pin_id": "228135537374540435"
   },
   {
    "n": 27,
