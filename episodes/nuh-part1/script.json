@@ -1,0 +1,88 @@
+{
+ "title": "Nuh, Part 1: Nine Hundred and Fifty Years",
+ "fact_notes": [
+  "Quran Al-Ankabut 29:14 and Nuh 71:1-23 (Saheeh International via api.quran.com, fetched locally 2026-12-14).",
+  "Line 1: 29:14 (a thousand years minus fifty). Line 2: 71:1. Line 3: 71:2-3 ('obey me' left out for length). Line 4: 71:5-6 (night and day; increased them only in flight). Line 5: 71:7. Line 6: 71:10. Line 7: 71:11-12. Line 8: 71:23 ('Never leave your gods'). Line 9: teaser for Part 2, Hud 11:37 ('construct the ship under Our observation').",
+  "Left out: 71:8-9 (openly and in secret) and 71:15-16 (seven heavens, moon and sun) were voiced but cut for length; the names of the five idols (71:23), 71:4, 71:13-14, 71:17-20, and Nuh's supplication against them (71:26-27).",
+  "No person drawn: Nuh (AS) is a glowing light only; his people are shown as houses with shut doors, lamps going out, covered shapes of cloth (no bodies), and plain standing stones for idols (no faces or figures)."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "For 950 years, one prophet called his people to Allah.",
+     "spoken": "For nine hundred and fifty years, one prophet called his people to Allah.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 2,
+     "text": "Allah sent Nuh to his people: \"Warn them, before a painful punishment comes.\"",
+     "spoken": "Allah sent Nooh to his people. \"Warn them, before a painful punishment comes.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 3,
+     "text": "\"O my people, I am a clear warner. Worship Allah and fear Him.\"",
+     "spoken": "\"O my people, I am a clear warner. Worship Allah and fear Him.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "He called them by night and by day, but they only ran further away.",
+     "spoken": "He called them by night, and by day, but they only ran further away.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "They put their fingers in their ears and covered themselves with their garments.",
+     "spoken": "They put their fingers in their ears, and covered themselves with their garments.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "\"Ask forgiveness of your Lord. Indeed, He is ever Forgiving.\"",
+     "spoken": "\"Ask forgiveness of your Lord. Indeed, He is ever Forgiving.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "\"He will send you rain, and give you wealth, children, gardens and rivers.\"",
+     "spoken": "\"He will send you rain, and give you wealth, children, gardens, and rivers.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "But they held on to their idols and said, \"Never leave your gods.\"",
+     "spoken": "But they held on to their idols, and said, \"Never leave your gods.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 9,
+     "text": "Then Allah gave Nuh a command: build the ship. Follow for Part 2.",
+     "spoken": "Then Allah gave Nooh a command. Build the ship. Follow for Part two.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
