@@ -1054,7 +1054,7 @@
    "video": "videos/nuh-part1.mp4",
    "date": "2026-12-15",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1440987801448703",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1080,7 +1080,13 @@
    "wa_text": "He called his people for 950 years, night and day. They put their fingers in their ears 🌙\n\nProphet Nuh (AS), Part 1: Nine Hundred and Fifty Years\n📖 Surah Al-Ankabut 29:14, Surah Nuh 71:1-23",
    "yt_playlist_note": "New prophet: the 8 PM poster creates the playlist 'Prophet Nuh (AS) | Full Story in Parts' and saves it in state.youtube.playlists.",
    "fact_notes": "Quran 29:14 and 71:1-28 fetched locally (Saheeh Intl, api.quran.com, 2026-12-14) and checked line by line: 29:14, 71:1, 71:2-3, 71:5-6, 71:7, 71:10, 71:11-12, 71:23; last line teases Hud 11:37 (build the ship). Idol names and Nuh's supplication left out. Nuh (AS) is a light only; his people are houses with shut doors and curtained windows; idols are plain faceless stones. Two voiced lines (71:8-9, 71:15-16) cut for length; narration tempo 1.07 to 62s.",
-   "note": "Made by the daily run 2026-12-14; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. Local git push refused (repo not authorized for this scheduled run): rendered locally and checked, re-rendered in the Composio workbench (timing verified identical) and committed via GitHub API at 720p."
+   "note": "Made by the daily run 2026-12-14; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. Local git push refused (repo not authorized for this scheduled run): rendered locally and checked, re-rendered in the Composio workbench (timing verified identical) and committed via GitHub API at 720p.",
+   "ig_media_id": "17878923780638851",
+   "ig_permalink": "https://www.instagram.com/reel/Dg-QaRTw6hI/",
+   "yt_video_id": null,
+   "pin_id": null,
+   "yt_pending": true,
+   "post_notes": "8 PM poster 2026-12-15: IG Reel live; Story failed (Fatal, over 60s); YouTube not uploaded (API quotaExceeded), Nuh playlist not created, needs a manual upload; Pinterest create_pin 500 twice, no pin; Telegram LIVE + alert + WhatsApp post (IG link) sent."
   },
   {
    "n": 28,
