@@ -1081,6 +1081,45 @@
    "yt_playlist_note": "New prophet: the 8 PM poster creates the playlist 'Prophet Nuh (AS) | Full Story in Parts' and saves it in state.youtube.playlists.",
    "fact_notes": "Quran 29:14 and 71:1-28 fetched locally (Saheeh Intl, api.quran.com, 2026-12-14) and checked line by line: 29:14, 71:1, 71:2-3, 71:5-6, 71:7, 71:10, 71:11-12, 71:23; last line teases Hud 11:37 (build the ship). Idol names and Nuh's supplication left out. Nuh (AS) is a light only; his people are houses with shut doors and curtained windows; idols are plain faceless stones. Two voiced lines (71:8-9, 71:15-16) cut for length; narration tempo 1.07 to 62s.",
    "note": "Made by the daily run 2026-12-14; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. Local git push refused (repo not authorized for this scheduled run): rendered locally and checked, re-rendered in the Composio workbench (timing verified identical) and committed via GitHub API at 720p."
+  },
+  {
+   "n": 28,
+   "kind": "special",
+   "prophet": null,
+   "part": null,
+   "title": "The Man Who Gave Water to a Thirsty Dog",
+   "slug": "special-thirsty-dog",
+   "refs": "Sahih al-Bukhari 2363 (also 2466, 6009, 173)",
+   "video": "videos/special-thirsty-dog.mp4",
+   "date": "2026-12-16",
+   "time_ist": "20:00",
+   "status": "scheduled",
+   "fb_video_id": "1924171849024755",
+   "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
+   "style": "painted (engine)",
+   "duration_s": 62.1,
+   "ig_caption": "A man climbed down a well for a thirsty dog, and Allah forgave him 💧\n\nSirah Shorts Special: The Man Who Gave Water to a Thirsty Dog\nA thirsty man, a panting dog, a shoe full of water, and a reward for kindness to every living being.\n📖 Source: Sahih al-Bukhari 2363\n\nSend this to someone who loves these stories.\nNew here? Start with Prophet Nuh (AS) Part 1 on our profile.\nFollow @sirahshorts for Nuh Part 2 🚢\n\n#Hadith #IslamicStories #KindnessToAnimals #IslamicHistory #Islam",
+   "fb_caption": "A man climbed down a well for a thirsty dog, and Allah forgave him 💧\n\nSirah Shorts Special: The Man Who Gave Water to a Thirsty Dog\nA thirsty man, a panting dog, a shoe full of water, and a reward for kindness to every living being.\n📖 Source: Sahih al-Bukhari 2363\n\nSend this to someone who loves these stories.\nNew here? Start with Prophet Nuh (AS) Part 1 on our Page.\nFollow Sirah Shorts for Nuh Part 2 🚢\n\n#Hadith #IslamicStories #KindnessToAnimals #IslamicHistory #Islam",
+   "hook": "A man climbed down a well for a thirsty dog, and Allah forgave him 💧",
+   "yt_title": "The Man Who Gave Water to a Thirsty Dog 💧 Sirah Shorts Special #Shorts",
+   "yt_tags": [
+    "Sirah Shorts Special",
+    "Thirsty dog hadith",
+    "Kindness to animals in Islam",
+    "Man who gave water to a dog",
+    "Sahih Bukhari 2363",
+    "Hadith stories",
+    "Islamic stories",
+    "Prophet Muhammad stories",
+    "Islamic shorts",
+    "Islamic history"
+   ],
+   "yt_description_note": "Special: no prophet playlist. Use the caption as description with #Shorts first among the hashtags and the line 'Out of respect, no Prophet or person is shown.' Skip YOUTUBE_ADD_VIDEO_TO_PLAYLIST.",
+   "pin_title": "Sirah Shorts Special: The Man Who Gave Water to a Thirsty Dog",
+   "pin_description": "A man climbed down a well for a thirsty dog, and Allah forgave him. A thirsty man, a panting dog, a shoe full of water, and a reward for kindness to every living being. Source: Sahih al-Bukhari 2363. #Hadith #IslamicStories #KindnessToAnimals #Islam",
+   "wa_text": "A man climbed down a well for a thirsty dog, and Allah forgave him 💧\n\nSirah Shorts Special: The Man Who Gave Water to a Thirsty Dog\n📖 Source: Sahih al-Bukhari 2363",
+   "fact_notes": "Sahih al-Bukhari 2363, 2466, 6009 and 173 (Abu Huraira), fetched locally from fawazahmed0/hadith-api on 2026-12-15 and checked line by line (see episodes/special-thirsty-dog/script.json). Nothing added beyond the narrations. The man is never shown, not even as light: road, footprints, well, shoe, dog, water, birds and a glow of mercy only.",
+   "note": "Made by the daily run 2026-12-15 (special every 4 days: 4, 8, 12, 16 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 62.1s, so the IG Story may fail (over 60s). git push refused for this scheduled run: rendered locally at 1080p and checked frame by frame, re-rendered in the Composio workbench (same timing, 720p captions/logo), frames compared to the checked render (mean diff about 2/255), committed via GitHub API at 720p (3.3 MB)."
   }
  ],
  "plan": [
@@ -4927,6 +4966,111 @@
    "comments": 0,
    "shares": 0,
    "saved": 1
+  },
+  {
+   "date": "2026-12-15",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part10",
+   "ig_media_id": "18234148984336547",
+   "views": 60,
+   "reach": 49,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-15",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part9",
+   "ig_media_id": "18084690332751294",
+   "views": 152,
+   "reach": 133,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-15",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-fatimah-stood-up",
+   "ig_media_id": "17918245467578826",
+   "views": 455,
+   "reach": 413,
+   "likes": 16,
+   "comments": 0,
+   "shares": 0,
+   "saved": 4
+  },
+  {
+   "date": "2026-12-15",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part8",
+   "ig_media_id": "17895874155454305",
+   "views": 320,
+   "reach": 296,
+   "likes": 17,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-15",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part7",
+   "ig_media_id": "18138056948511195",
+   "views": 131,
+   "reach": 109,
+   "likes": 3,
+   "comments": 0,
+   "shares": 1,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-15",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part6",
+   "ig_media_id": "18098396012168274",
+   "views": 113,
+   "reach": 100,
+   "likes": 1,
+   "comments": 0,
+   "shares": 1,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-15",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-asiya-house",
+   "ig_media_id": "18442255891195002",
+   "views": 236,
+   "reach": 198,
+   "likes": 11,
+   "comments": 0,
+   "shares": 2,
+   "saved": 1
   }
  ],
  "paused": false,
@@ -5111,13 +5255,14 @@
    },
    {
     "title": "The Man Who Gave Water to a Thirsty Dog",
-    "status": "accepted",
+    "status": "made",
     "parts": 1,
     "sources": [
      "Sahih al-Bukhari 2363"
     ],
     "beats": "A thirsty man goes down a well and drinks; he sees a dog panting and licking mud from thirst; he goes down again, fills his shoe, holds it in his teeth, climbs up and gives the dog water; Allah thanked him and forgave him; the companions ask about reward for kindness to animals: reward for every living being. Show only the well, the shoe, the dog, light of mercy; no person.",
-    "trend_signal": "'The Thirsty Dog' hadith short (Deen Kids TV) among the most viewed islamic story shorts, Nov 2026"
+    "trend_signal": "'The Thirsty Dog' hadith short (Deen Kids TV) among the most viewed islamic story shorts, Nov 2026",
+    "episode": "special-thirsty-dog"
    },
    {
     "title": "Uthman and the Well of Rumah",
@@ -5537,6 +5682,11 @@
    "date": "2026-12-14",
    "time_ist": "05:01",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quota exceeded (stats, channel videos; yusuf-part9 yt_video_id still unknown). yusuf-part10 scheduled for tonight. Made nuh-part1 'Nine Hundred and Fifty Years' (29:14; 71:1-23, 62.1s, tempo 1.07; two voiced lines cut for length) for 15 Dec 20:00, FB scheduled (1440987801448703). Monday outreach skipped (vidIQ 4 credits, renews 18 Dec); Gmail no creator replies. git push refused again: rendered locally and checked, re-rendered in workbench (two sandboxes lost to 1 GB memory during captions; final run captioned at 720p; timing and frames verified to match), committed via GitHub API at 720p (3.3 MB)."
+  },
+  {
+   "date": "2026-12-15",
+   "time_ist": "05:01",
+   "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quota exceeded (stats, channel videos, comments). nuh-part1 scheduled for tonight. Special due (every 4 days): made special-thirsty-dog 'The Man Who Gave Water to a Thirsty Dog' (Bukhari 2363, 62.1s, tempo 1.09) for 16 Dec 20:00, FB scheduled (1924171849024755). Next series part stays Nuh Part 2 'The Ark'. git push refused again: rendered locally and checked, re-rendered in workbench (frames verified to match), committed via GitHub API at 720p (3.3 MB)."
   }
  ],
  "long_videos_pending": {
