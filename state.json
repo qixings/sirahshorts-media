@@ -995,11 +995,11 @@
    "fact_notes": "Quran 12:77-93 (Saheeh International via api.quran.com, fetched locally 2026-12-12). Line 1: 12:84 (his eyes became white from grief) and 12:86-87 (complains only to Allah; do not despair of relief from Allah). Line 2: 12:76-79 (the cup found; Yusuf refused to take anyone but him with whom the possession was found). Line 3: 12:80-81 (the eldest will not leave the land; the others return and tell their father). Line 4: 12:83. Line 5: 12:87. Line 6: 12:88-89 ('Back in Egypt': they entered upon him again, addressing him as Azeez). Line 7: 12:90. Line 8: 12:92. Line 9: 12:93 (cast it over the face of my father), cliffhanger for 12:94-96. Left out: 12:77 (their remark about a brother who stole before), 12:78 (their offer to take one of them instead), 12:82, 12:85, 12:88 details (poor goods, asking for charity), 12:91. The brother's name (Binyamin, from tradition) is not used. Yaqub is named in the Qur'an (12:6, 12:38, 12:68). No person drawn: Yusuf (AS) and Yaqub (AS) are lights only; the brother is a small lamp; the eldest is a single staff left at the gate; the brothers are staffs and camels; the shirt is a plain tunic.",
    "ig_media_id": "18084690332751294",
    "ig_permalink": "https://www.instagram.com/reel/Dg5Gx9TTsRH/",
-   "yt_video_id": null,
+   "yt_video_id": "BN36RxLPgaA",
    "production_note": "Voice re-recorded once with a shorter script (first take ran 88s); long pauses trimmed and tempo 1.08 to fit 60s. Rendered and checked locally at 1080p; published file re-rendered in the Composio workbench at 720p (git push not authorized for scheduled runs).",
    "pin_id": "228135537374513503",
    "ig_story_id": "17922582471538952",
-   "yt_pending": "YouTube upload failed 2026-12-13 20:05 IST: API quota exceeded (403 quotaExceeded). Needs upload + Yusuf playlist add. Pin links to the IG Reel instead of YouTube; WhatsApp post sent with the IG link."
+   "yt_fix": "Uploaded manually 2026-12-16 15:15 IST after 8 PM quotaExceeded; added to playlist."
   },
   {
    "n": 26,
@@ -1040,8 +1040,9 @@
    "note": "Made by the daily run 2026-12-13; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. 8 PM poster 2026-12-14: IG Reel live; Story failed (over 60s); YouTube not uploaded (API quota exceeded, alert sent); Pin linked to IG Reel; WhatsApp post uses IG link.",
    "ig_media_id": "18234148984336547",
    "ig_permalink": "https://www.instagram.com/reel/Dg7rl6aismp/",
-   "yt_video_id": null,
-   "pin_id": "228135537374540435"
+   "yt_video_id": "zYDDZ_GGVao",
+   "pin_id": "228135537374540435",
+   "yt_fix": "Uploaded manually 2026-12-16 15:15 IST after 8 PM quotaExceeded; added to playlist."
   },
   {
    "n": 27,
@@ -1083,10 +1084,10 @@
    "note": "Made by the daily run 2026-12-14; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. Local git push refused (repo not authorized for this scheduled run): rendered locally and checked, re-rendered in the Composio workbench (timing verified identical) and committed via GitHub API at 720p.",
    "ig_media_id": "17878923780638851",
    "ig_permalink": "https://www.instagram.com/reel/Dg-QaRTw6hI/",
-   "yt_video_id": null,
+   "yt_video_id": "IXeM4F25BMg",
    "pin_id": null,
-   "yt_pending": true,
-   "post_notes": "8 PM poster 2026-12-15: IG Reel live; Story failed (Fatal, over 60s); YouTube not uploaded (API quotaExceeded), Nuh playlist not created, needs a manual upload; Pinterest create_pin 500 twice, no pin; Telegram LIVE + alert + WhatsApp post (IG link) sent."
+   "post_notes": "8 PM poster 2026-12-15: IG Reel live; Story failed (Fatal, over 60s); YouTube not uploaded (API quotaExceeded), Nuh playlist not created, needs a manual upload; Pinterest create_pin 500 twice, no pin; Telegram LIVE + alert + WhatsApp post (IG link) sent.",
+   "yt_fix": "Uploaded manually 2026-12-16 15:15 IST after 8 PM quotaExceeded; added to playlist."
   },
   {
    "n": 28,
@@ -5341,7 +5342,8 @@
   "category_id": "27",
   "playlists": {
    "Musa": "PLZ_eT7sWEYTQ",
-   "Yusuf": "PLF_BA_gb_jlg"
+   "Yusuf": "PLF_BA_gb_jlg",
+   "Nuh": "PLCAOL0B4o5Kk"
   },
   "verified": "2026-11-18"
  },
@@ -5714,8 +5716,7 @@
    "fb_video_id": "1889531679148267",
    "date": "2026-11-29",
    "playlist": "PLZ_eT7sWEYTQ",
-   "thumbnail": "pending",
-   "pending": "YouTube quota exceeded after upload: add to playlist PLZ_eT7sWEYTQ and set thumbnail long/musa-5-9.mp4.thumb.jpg on the next run"
+   "thumbnail": "custom"
   }
  ],
  "comments": {
