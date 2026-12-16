@@ -1,0 +1,96 @@
+{
+ "title": "Nuh, Part 2: The Ark",
+ "fact_notes": [
+  "Quran Hud 11:36-44 (Saheeh International via api.quran.com, fetched locally 2026-12-16).",
+  "Line 1: 11:38 (whenever an assembly of the eminent passed by, they ridiculed him). Line 2: 11:36. Line 3: 11:40 (Our command came and the oven overflowed). Line 4: 11:40 (two mates of each, family, whoever believed; none believed except a few). Line 5: 11:42. Line 6: 11:42. Line 7: 11:43. Line 8: 11:43 (the waves came between them). Line 9: 11:44 (Judiyy). Line 10: teaser for Ibrahim Part 1 (Al-An'am 6:76).",
+  "Left out: 11:38-39 Nuh's reply to the mockers; 'and he was among the drowned' (kept modest: only 'the waves came between them'); the exception 'except those about whom the word has preceded' (11:40); 11:45-48 Nuh's plea for his son. Nothing from Israiliyyat (no ark size, no years of building, no animal lists). Cut for length before voicing: 11:37 (build the ship under Our eyes) and 11:41 (in the name of Allah is its course and anchorage).",
+  "No person drawn: Nuh (AS) is a glowing light only; the chiefs are shown only as passing lanterns; the son is a small lamp on a far hilltop; the animals are simple pairs of birds, sheep, cows and camels going up a ramp."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Each time the chiefs passed by, they mocked the man building a ship.",
+     "spoken": "Each time the chiefs passed by, they mocked the man building a ship.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 2,
+     "text": "Allah told Nuh: no one else from your people will believe.",
+     "spoken": "Allah told Nooh. No one else from your people will believe.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 3,
+     "text": "Then Allah's command came, and the oven gushed over.",
+     "spoken": "Then Allah's command came, and the oven gushed over.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 4,
+     "text": "\"Load two of every kind, your family, and the believers.\" Only a few believed.",
+     "spoken": "\"Load two of every kind, your family, and the believers.\" Only a few believed.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "And it sailed with them through waves like mountains.",
+     "spoken": "And it sailed with them, through waves like mountains.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 6,
+     "text": "Nuh called to his son: \"O my son, come aboard with us.\"",
+     "spoken": "Nooh called to his son. \"O my son, come aboard with us.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "\"I will take refuge on a mountain.\" \"Today no one is safe from Allah's decree, except whom He shows mercy.\"",
+     "spoken": "\"I will take refuge on a mountain.\" \"Today, no one is safe from Allah's decree, except whom He shows mercy.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "And the waves came between them.",
+     "spoken": "And the waves came between them.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 9,
+     "text": "\"O earth, swallow your water. O sky, hold back.\" The ship rested on Al-Judi.",
+     "spoken": "\"O earth, swallow your water. O sky, hold back.\" The ship rested on Al-Joodee.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 10,
+     "text": "Next, a young man looks at the stars. Follow for Prophet Ibrahim.",
+     "spoken": "Next, a young man looks at the stars. Follow for Prophet Ibraaheem.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
