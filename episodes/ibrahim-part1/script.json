@@ -1,0 +1,105 @@
+{
+ "title": "Ibrahim, Part 1: The Star, the Moon and the Sun",
+ "fact_notes": [
+  "Quran Al-An'am 6:74-83 (Saheeh International via api.quran.com, fetched locally 2026-12-17).",
+  "Line 1: 6:76-78 (star, moon and sun set). Line 2: 6:74 (Azar is named in the Qur'an). Line 3: 6:75. Lines 4-5: 6:76. Lines 6-7: 6:77. Line 8: 6:78. Line 9: 6:78. Line 10: 6:79. Line 11: teaser for Part 2 (Al-Anbiya 21:58-59, the idols found broken).",
+  "Left out: whether Ibrahim spoke as reasoning or as an argument to his people (scholars differ; 6:83 calls it Our argument given to Ibrahim against his people); 6:80-82 the people's argument. Nothing from Israiliyyat.",
+  "No person drawn: Ibrahim (AS) is a glowing light only; his father and people are shown only as idols, a lamp-lit house and a row of lamps.",
+  "Cut for length after voicing: line 3 (6:75), line 7 (6:77, 'unless my Lord guides me'), line 9 (6:78, 'I am free of what you associate'), and the end of line 1 ('and his people were shaken', not stated in these verses). Film 59.8s, tempo 1.0."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "The star set. The moon set. The sun set. Then Ibrahim spoke.",
+     "spoken": "The star set. The moon set. The sun set. Then Ibraaheem spoke.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 2,
+     "text": "He asked his father Azar: \"Do you take idols as gods? You and your people are clearly astray.\"",
+     "spoken": "He asked his father, Aazar. \"Do you take idols as gods? You and your people are clearly astray.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 3,
+     "text": "Allah showed him the realm of the heavens and the earth, so he would be certain.",
+     "spoken": "Allah showed him the realm of the heavens and the earth, so he would be certain.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 4,
+     "text": "When the night covered him, he saw a star: \"This is my lord.\"",
+     "spoken": "When the night covered him, he saw a star. \"This is my lord.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "When it set, he said, \"I do not love things that set.\"",
+     "spoken": "When it set, he said, \"I do not love things that set.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 6,
+     "text": "The moon rose: \"This is my lord.\" But the moon set too.",
+     "spoken": "The moon rose. \"This is my lord.\" But the moon set too.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "\"Unless my Lord guides me, I will be among those gone astray.\"",
+     "spoken": "\"Unless my Lord guides me, I will be among those gone astray.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 8,
+     "text": "The sun rose: \"This is my lord, this is greater.\" And the sun set.",
+     "spoken": "The sun rose. \"This is my lord. This is greater.\" And the sun set.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 9,
+     "text": "\"O my people, I am free of all you associate with Allah.\"",
+     "spoken": "\"O my people, I am free of all you associate with Allah.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "\"I turn my face to the One who created the heavens and the earth.\"",
+     "spoken": "\"I turn my face to the One who created the heavens and the earth.\"",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.7
+    },
+    {
+     "id": 11,
+     "text": "Next, the idols are found broken. Follow for Part 2.",
+     "spoken": "Next, the idols are found broken. Follow for Part Two.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
