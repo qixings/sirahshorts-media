@@ -1144,7 +1144,7 @@
    "video": "videos/nuh-part2.mp4",
    "date": "2026-12-17",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1841548974642168",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1169,7 +1169,12 @@
    "pin_description": "His own son refused the ark and said: I will take refuge on a mountain. A ship built at Allah's command, the oven gushing over, pairs of every kind, waves like mountains, and the ship at rest on Al-Judi. Surah Hud 11:36-44. #ProphetNuh #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "His own son refused the ark and said: I will take refuge on a mountain 🌊\n\nProphet Nuh (AS), Part 2: The Ark\n📖 Surah Hud 11:36-44",
    "fact_notes": "Hud 11:36-48 fetched locally (Saheeh Intl, api.quran.com, 2026-12-16) and checked line by line: 11:38, 11:36, 11:40 (oven; pairs, family, believers; only a few), 11:42 (waves like mountains; call to his son), 11:43 (mountain; no protector except whom He has mercy on; waves came between them), 11:44 (Judi); last line teases Ibrahim (6:76). Kept modest: 'he was among the drowned' not voiced. 11:37 and 11:41 cut for length before voicing. Nothing from Israiliyyat. No person drawn: Nuh (AS) is a light; the chiefs are passing lanterns; the son is a small lamp on a hilltop; animals are simple pairs.",
-   "note": "Made by the daily run 2026-12-16; last part of Nuh, next is Ibrahim Part 1 (new YouTube playlist needed). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. Local git push refused (repo not authorized for this scheduled run): rendered locally and checked, re-rendered in the Composio workbench (timing identical), committed via GitHub API at 720p (2.9 MB)."
+   "note": "Made by the daily run 2026-12-16; last part of Nuh, next is Ibrahim Part 1 (new YouTube playlist needed). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. Local git push refused (repo not authorized for this scheduled run): rendered locally and checked, re-rendered in the Composio workbench (timing identical), committed via GitHub API at 720p (2.9 MB).",
+   "ig_media_id": "18409047724202973",
+   "ig_permalink": "https://www.instagram.com/reel/DhDaBt3PMDv/",
+   "yt_video_id": "O_PW-R_7RlM",
+   "pin_id": "228135537374614096",
+   "story": "failed (video over 60s)"
   },
   {
    "n": 30,
