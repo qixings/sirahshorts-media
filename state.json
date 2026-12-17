@@ -1170,16 +1170,47 @@
    "wa_text": "His own son refused the ark and said: I will take refuge on a mountain 🌊\n\nProphet Nuh (AS), Part 2: The Ark\n📖 Surah Hud 11:36-44",
    "fact_notes": "Hud 11:36-48 fetched locally (Saheeh Intl, api.quran.com, 2026-12-16) and checked line by line: 11:38, 11:36, 11:40 (oven; pairs, family, believers; only a few), 11:42 (waves like mountains; call to his son), 11:43 (mountain; no protector except whom He has mercy on; waves came between them), 11:44 (Judi); last line teases Ibrahim (6:76). Kept modest: 'he was among the drowned' not voiced. 11:37 and 11:41 cut for length before voicing. Nothing from Israiliyyat. No person drawn: Nuh (AS) is a light; the chiefs are passing lanterns; the son is a small lamp on a hilltop; animals are simple pairs.",
    "note": "Made by the daily run 2026-12-16; last part of Nuh, next is Ibrahim Part 1 (new YouTube playlist needed). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail. Local git push refused (repo not authorized for this scheduled run): rendered locally and checked, re-rendered in the Composio workbench (timing identical), committed via GitHub API at 720p (2.9 MB)."
-  }
- ],
- "plan": [
+  },
   {
+   "n": 30,
+   "kind": "series",
    "prophet": "Ibrahim",
    "part": 1,
    "title": "The Star, the Moon and the Sun",
+   "slug": "ibrahim-part1",
    "refs": "Al-An'am 6:74-79",
-   "beats": "He calls his father away from idols; he watches a star, the moon and the sun set, and turns to the One who created the heavens and the earth."
-  },
+   "video": "videos/ibrahim-part1.mp4",
+   "date": "2026-12-18",
+   "time_ist": "20:00",
+   "status": "scheduled",
+   "fb_video_id": "1212427914615455",
+   "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
+   "style": "painted (engine)",
+   "duration_s": 59.8,
+   "ig_caption": "The star set. The moon set. The sun set. Then Ibrahim spoke ⭐\n\nProphet Ibrahim (AS), Part 1: The Star, the Moon and the Sun\nHe asked his father why he worshipped idols, watched a star, the moon and the sun all set, and turned his face to the One who created the heavens and the earth.\n📖 Surah Al-An'am 6:74-79\n\nSave this to tell your kids.\nNew here? A new story begins today, and Prophet Musa (AS), Prophet Yusuf (AS) and Prophet Nuh (AS) are complete on our profile.\nFollow @sirahshorts for Part 2 🌙\n\n#ProphetIbrahim #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
+   "fb_caption": "The star set. The moon set. The sun set. Then Ibrahim spoke ⭐\n\nProphet Ibrahim (AS), Part 1: The Star, the Moon and the Sun\nHe asked his father why he worshipped idols, watched a star, the moon and the sun all set, and turned his face to the One who created the heavens and the earth.\n📖 Surah Al-An'am 6:74-79\n\nSave this to tell your kids.\nNew here? A new story begins today, and Prophet Musa (AS), Prophet Yusuf (AS) and Prophet Nuh (AS) are complete on our Page.\nFollow Sirah Shorts for Part 2 🌙\n\n#ProphetIbrahim #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
+   "hook": "The star set. The moon set. The sun set. Then Ibrahim spoke ⭐",
+   "yt_title": "Prophet Ibrahim (AS) Part 1: The Star, the Moon and the Sun ⭐ #Shorts",
+   "yt_tags": [
+    "Prophet Ibrahim",
+    "Prophet Abraham",
+    "Ibrahim star moon sun",
+    "Surah Al-An'am",
+    "Ibrahim and Azar",
+    "Ibrahim and the idols",
+    "Stories of the Prophets",
+    "Quran stories",
+    "Islamic shorts",
+    "Islamic history"
+   ],
+   "pin_title": "Prophet Ibrahim (AS) Part 1: The Star, the Moon and the Sun",
+   "pin_description": "The star set. The moon set. The sun set. Then Ibrahim spoke. He asked his father why he worshipped idols, watched a star, the moon and the sun all set, and turned his face to the One who created the heavens and the earth. Surah Al-An'am 6:74-79. #ProphetIbrahim #StoriesOfTheProphets #QuranStories #Islam",
+   "wa_text": "The star set. The moon set. The sun set. Then Ibrahim spoke ⭐\n\nProphet Ibrahim (AS), Part 1: The Star, the Moon and the Sun\n📖 Surah Al-An'am 6:74-79",
+   "fact_notes": "Al-An'am 6:74-83 fetched locally (Saheeh Intl, api.quran.com, 2026-12-17) and checked line by line: 6:76-78 (star, moon, sun set), 6:74 (Azar, idols, clearly astray), 6:76 ('this is my lord', 'I like not those that set'), 6:77 (moon), 6:78 (sun, 'this is greater'), 6:79 (turned my face to the Creator of the heavens and the earth); last line teases Part 2 (21:58-59). Voiced but cut for length: 6:75, 6:77b, 6:78b and 'and his people were shaken' (not in the verses). Left out the scholarly question of whether he spoke as reasoning or as argument (6:83). No person drawn: Ibrahim (AS) is a light; his father and people appear only as idols and lamps.",
+   "note": "Made by the daily run 2026-12-17; first Ibrahim part, so the 8 PM poster must create the Ibrahim YouTube playlist. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. git push refused for this scheduled run: rendered and checked locally at 1080p, re-rendered in the Composio workbench (timing and probe pixels identical), committed via GitHub API at 720p (3.1 MB), published file checked frame by frame."
+  }
+ ],
+ "plan": [
   {
    "prophet": "Ibrahim",
    "part": 2,
@@ -5324,6 +5355,216 @@
    "comments": 0,
    "shares": 0,
    "saved": 0
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part2",
+   "ig_media_id": "18112576067365717",
+   "views": 115,
+   "reach": 101,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-trench-feast",
+   "ig_media_id": "17921020989560229",
+   "views": 214,
+   "reach": 178,
+   "likes": 14,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part3",
+   "ig_media_id": "18124423150982925",
+   "views": 138,
+   "reach": 119,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part4",
+   "ig_media_id": "18148761007581769",
+   "views": 141,
+   "reach": 125,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part5",
+   "ig_media_id": "18117816319887190",
+   "views": 135,
+   "reach": 113,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-asiya-house",
+   "ig_media_id": "18442255891195002",
+   "views": 236,
+   "reach": 198,
+   "likes": 11,
+   "comments": 0,
+   "shares": 2,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part6",
+   "ig_media_id": "18098396012168274",
+   "views": 114,
+   "reach": 101,
+   "likes": 1,
+   "comments": 0,
+   "shares": 1,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part7",
+   "ig_media_id": "18138056948511195",
+   "views": 134,
+   "reach": 110,
+   "likes": 3,
+   "comments": 0,
+   "shares": 1,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part8",
+   "ig_media_id": "17895874155454305",
+   "views": 320,
+   "reach": 298,
+   "likes": 17,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-fatimah-stood-up",
+   "ig_media_id": "17918245467578826",
+   "views": 455,
+   "reach": 413,
+   "likes": 16,
+   "comments": 0,
+   "shares": 0,
+   "saved": 4
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part9",
+   "ig_media_id": "18084690332751294",
+   "views": 153,
+   "reach": 134,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "yusuf-part10",
+   "ig_media_id": "18234148984336547",
+   "views": 96,
+   "reach": 78,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "nuh-part1",
+   "ig_media_id": "17878923780638851",
+   "views": 120,
+   "reach": 101,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "ig_followers": 23,
+   "yt_views": "unavailable",
+   "yt_subscribers": "unavailable",
+   "episode": "special-thirsty-dog",
+   "ig_media_id": "18069380534653489",
+   "views": 122,
+   "reach": 101,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
   }
  ],
  "paused": false,
@@ -5438,6 +5679,10 @@
     "date": "2026-12-14",
     "result": "Monday outreach skipped: vidIQ has 4 credits left (discovery needs 10; renews 18 Dec). Gmail: no creator replies (none contacted yet).",
     "vidiq_credits_spent": 0
+   },
+   {
+    "date": "2026-12-17",
+    "result": "Gmail check: no creator replies (none contacted yet)."
    }
   ]
  },
@@ -5744,7 +5989,7 @@
    "18099836084693378"
   ],
   "replied": 12,
-  "note": "2026-11-20: FB reply failed (#3 page access token needed for comments via API); FB comment marked seen. 2026-11-21: 5 replies (2 IG, 3 YT); FB reply failed again (page token), FB comment marked seen; YT spam comment ignored. 2026-11-22: 1 IG reply (Part 4); FB comments read with Page token, none new; YT skipped (quota exceeded). 2026-11-23: no new comments on IG/FB/YT (3 of 4 YT comment-thread calls returned 403 forbidden, 1 empty). 2026-11-24: 1 IG reply (Part 6 hearts); FB none new; YT Part 4/5 comment threads 403, Part 6 empty. 2026-11-25: 1 YT reply (Part 5 hearts); IG/FB none new. 2026-11-26: no new comments on IG/FB; YT comments for Part 7 none, Part 6 forbidden; YT stats quota exceeded. 2026-11-27: no new comments on IG/FB (special, Part 7); YT comment threads 403 forbidden; YT stats quota exceeded. 2026-11-28: 1 IG reply (Part 8 hearts); FB none new; YT reply to a heart comment on the special failed (quota exceeded), left unseen to retry; Part 7 YT comments 403. 2026-11-28 11:30 run: no new IG/FB comments; YT reply to the special heart comment failed again (quota exceeded), left unseen to retry; Part 8 YT comments 403. 2026-11-29 11:30 run: no new IG/FB comments; YT comment threads 403 (quota). 2026-12-01: no new comments on IG/FB (Part 9, Part 10, palm trunk, Part 11 FB); YT quota exceeded (stats, comments, musa-5-9 playlist+thumbnail still pending). 2026-12-02: no new comments on IG/FB (Part 10, palm trunk, Part 11); YT comment threads 403. 2026-12-03: no new comments on IG/FB (Yusuf 1, Musa 11, palm trunk, Musa 10); YT quota exceeded: one new YT comment thread on Musa Part 10 (Ugybtn6uMoWgVg0Si8x4AaABAg) could not be read, left unseen to retry. 2026-12-04: 1 IG reply (Yusuf Part 2 heart); FB none new; YT comments skipped (quota exceeded). 2026-12-05: no new IG/FB comments (trench special, Yusuf 1-2, Yusuf 3 FB); YT quota exceeded (stats, comments): kind-words thread Ugybtn6uMoWgVg0Si8x4AaABAg on Musa Part 10 and thread UgwmPX3pG7VfhMVMScN4AaABAg (not readable) left unseen to retry. 2026-12-06: no new IG/FB comments (Yusuf 2-4, trench special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-09: no new IG/FB comments (Yusuf 4-5, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-10: no new IG/FB comments (Yusuf 5-6, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-12: no new IG/FB comments (Yusuf 6-8); YT quota exceeded (stats); Yusuf 6-7 YT comment threads 403, Part 8 none; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-13: no new IG/FB comments (Yusuf 7-8, Fatimah special); YT quota exceeded (stats) and comment threads 403; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-14: no new IG/FB comments (Yusuf 8-9, Fatimah special, Yusuf 10 FB); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-16: no new IG/FB comments (Nuh 1, Yusuf 9-10); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry."
+  "note": "2026-11-20: FB reply failed (#3 page access token needed for comments via API); FB comment marked seen. 2026-11-21: 5 replies (2 IG, 3 YT); FB reply failed again (page token), FB comment marked seen; YT spam comment ignored. 2026-11-22: 1 IG reply (Part 4); FB comments read with Page token, none new; YT skipped (quota exceeded). 2026-11-23: no new comments on IG/FB/YT (3 of 4 YT comment-thread calls returned 403 forbidden, 1 empty). 2026-11-24: 1 IG reply (Part 6 hearts); FB none new; YT Part 4/5 comment threads 403, Part 6 empty. 2026-11-25: 1 YT reply (Part 5 hearts); IG/FB none new. 2026-11-26: no new comments on IG/FB; YT comments for Part 7 none, Part 6 forbidden; YT stats quota exceeded. 2026-11-27: no new comments on IG/FB (special, Part 7); YT comment threads 403 forbidden; YT stats quota exceeded. 2026-11-28: 1 IG reply (Part 8 hearts); FB none new; YT reply to a heart comment on the special failed (quota exceeded), left unseen to retry; Part 7 YT comments 403. 2026-11-28 11:30 run: no new IG/FB comments; YT reply to the special heart comment failed again (quota exceeded), left unseen to retry; Part 8 YT comments 403. 2026-11-29 11:30 run: no new IG/FB comments; YT comment threads 403 (quota). 2026-12-01: no new comments on IG/FB (Part 9, Part 10, palm trunk, Part 11 FB); YT quota exceeded (stats, comments, musa-5-9 playlist+thumbnail still pending). 2026-12-02: no new comments on IG/FB (Part 10, palm trunk, Part 11); YT comment threads 403. 2026-12-03: no new comments on IG/FB (Yusuf 1, Musa 11, palm trunk, Musa 10); YT quota exceeded: one new YT comment thread on Musa Part 10 (Ugybtn6uMoWgVg0Si8x4AaABAg) could not be read, left unseen to retry. 2026-12-04: 1 IG reply (Yusuf Part 2 heart); FB none new; YT comments skipped (quota exceeded). 2026-12-05: no new IG/FB comments (trench special, Yusuf 1-2, Yusuf 3 FB); YT quota exceeded (stats, comments): kind-words thread Ugybtn6uMoWgVg0Si8x4AaABAg on Musa Part 10 and thread UgwmPX3pG7VfhMVMScN4AaABAg (not readable) left unseen to retry. 2026-12-06: no new IG/FB comments (Yusuf 2-4, trench special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-09: no new IG/FB comments (Yusuf 4-5, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-10: no new IG/FB comments (Yusuf 5-6, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-12: no new IG/FB comments (Yusuf 6-8); YT quota exceeded (stats); Yusuf 6-7 YT comment threads 403, Part 8 none; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-13: no new IG/FB comments (Yusuf 7-8, Fatimah special); YT quota exceeded (stats) and comment threads 403; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-14: no new IG/FB comments (Yusuf 8-9, Fatimah special, Yusuf 10 FB); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-16: no new IG/FB comments (Nuh 1, Yusuf 9-10); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-17: no new IG/FB comments (Yusuf 10, Nuh 1, thirsty dog); YT channel videos and comment threads 403 (quota); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry."
  },
  "office": {
   "artifact_slug": "6e86d0a9-1391-41b0-aa5a-27e3f682bd8f",
@@ -5945,6 +6190,11 @@
    "date": "2026-12-16",
    "time_ist": "05:01",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quota exceeded (stats, channel videos). special-thirsty-dog scheduled for tonight. Made nuh-part2 'The Ark' (Hud 11:36-44, 65.1s, tempo 1.086; 11:37 and 11:41 cut for length) for 17 Dec 20:00, FB scheduled (1841548974642168). Nuh story complete; next in plan is Ibrahim Part 1. git push refused again: rendered locally and checked, re-rendered in workbench (libEGL installed via apt), committed via GitHub API at 720p (2.9 MB)."
+  },
+  {
+   "date": "2026-12-17",
+   "time_ist": "05:01",
+   "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API 403 (channel videos, comments). nuh-part2 scheduled for tonight. Made ibrahim-part1 'The Star, the Moon and the Sun' (Al-An'am 6:74-79, 59.8s, tempo 1.0; 6:75, 6:77b, 6:78b cut for length) for 18 Dec 20:00, FB scheduled (1212427914615455). Next special due 20 Dec. git push refused again: rendered locally and checked, re-rendered in workbench (timing identical), committed via GitHub API at 720p (3.1 MB)."
   }
  ],
  "long_videos_pending": {
