@@ -1288,6 +1288,27 @@
    "title": "Building the House",
    "refs": "Al-Baqarah 2:125-129; Sahih al-Bukhari 3364",
    "beats": "Ibrahim and Ismail raise the foundations of the House; their dua: accept from us, and send a messenger among them. Ismail brings a stone and Ibrahim stands on it to keep building (Bukhari 3364; the Maqam Ibrahim of 2:125)."
+  },
+  {
+   "prophet": "Yunus",
+   "part": 1,
+   "title": "Swallowed by the Whale",
+   "refs": "As-Saffat 37:139-142; Al-Anbiya 21:87",
+   "beats": "He left in anger to a laden ship; lots were cast and he lost; the fish swallowed him while he was blameworthy."
+  },
+  {
+   "prophet": "Yunus",
+   "part": 2,
+   "title": "A Prayer in the Darkness",
+   "refs": "Al-Anbiya 21:87-88; As-Saffat 37:143-146",
+   "beats": "In the darknesses he called: there is no god but You, glory be to You, I was among the wrongdoers; Allah saved him; cast on open shore, ill; a gourd plant grown over him."
+  },
+  {
+   "prophet": "Yunus",
+   "part": 3,
+   "title": "The Town That Believed",
+   "refs": "As-Saffat 37:147-148; Yunus 10:98",
+   "beats": "Sent to a hundred thousand or more; they believed; the punishment of disgrace was lifted and they were given enjoyment for a time."
   }
  ],
  "stats": [
@@ -6424,7 +6445,7 @@
   {
    "date": "2026-12-18",
    "time_ist": "05:01",
-   "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quotaExceeded (channel stats), YT comments 403 on 2 of 3. ibrahim-part1 scheduled for tonight. Friday research: 4 YT searches, vidIQ skipped (4 credits), Maqam Ibrahim (Bukhari 3364) folded into Ibrahim Part 7, 4 rejected. Made ibrahim-part2 'The Broken Idols' (Al-Anbiya 21:52-68, 61.1s, tempo 1.11; 21:57 cut after voicing) for 19 Dec 20:00, FB scheduled (1180482937862376). Next special due 20 Dec: Uthman and the Well of Rumah. git push refused again: rendered and checked locally, re-rendered in the workbench (720p captions to fit 1 GB RAM), frames compared, committed via GitHub API at 720p (2.9 MB)."
+   "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quotaExceeded (channel stats), YT comments 403 on 2 of 3. ibrahim-part1 scheduled for tonight. Friday research: 4 YT searches, vidIQ skipped (4 credits), Maqam Ibrahim (Bukhari 3364) folded into Ibrahim Part 7, 4 rejected. Made ibrahim-part2 'The Broken Idols' (Al-Anbiya 21:52-68, 61.1s, tempo 1.11; 21:57 cut after voicing) for 19 Dec 20:00, FB scheduled (1180482937862376). Next special due 20 Dec: Uthman and the Well of Rumah. git push refused again: rendered and checked locally, re-rendered in the workbench (720p captions to fit 1 GB RAM), frames compared, committed via GitHub API at 720p (2.9 MB). Plan down to 5 items, so Yunus Parts 1-3 were appended."
   }
  ],
  "long_videos_pending": {
