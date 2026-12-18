@@ -1187,7 +1187,7 @@
    "video": "videos/ibrahim-part1.mp4",
    "date": "2026-12-18",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1212427914615455",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1212,7 +1212,12 @@
    "pin_description": "The star set. The moon set. The sun set. Then Ibrahim spoke. He asked his father why he worshipped idols, watched a star, the moon and the sun all set, and turned his face to the One who created the heavens and the earth. Surah Al-An'am 6:74-79. #ProphetIbrahim #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "The star set. The moon set. The sun set. Then Ibrahim spoke ⭐\n\nProphet Ibrahim (AS), Part 1: The Star, the Moon and the Sun\n📖 Surah Al-An'am 6:74-79",
    "fact_notes": "Al-An'am 6:74-83 fetched locally (Saheeh Intl, api.quran.com, 2026-12-17) and checked line by line: 6:76-78 (star, moon, sun set), 6:74 (Azar, idols, clearly astray), 6:76 ('this is my lord', 'I like not those that set'), 6:77 (moon), 6:78 (sun, 'this is greater'), 6:79 (turned my face to the Creator of the heavens and the earth); last line teases Part 2 (21:58-59). Voiced but cut for length: 6:75, 6:77b, 6:78b and 'and his people were shaken' (not in the verses). Left out the scholarly question of whether he spoke as reasoning or as argument (6:83). No person drawn: Ibrahim (AS) is a light; his father and people appear only as idols and lamps.",
-   "note": "Made by the daily run 2026-12-17; first Ibrahim part, so the 8 PM poster must create the Ibrahim YouTube playlist. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. git push refused for this scheduled run: rendered and checked locally at 1080p, re-rendered in the Composio workbench (timing and probe pixels identical), committed via GitHub API at 720p (3.1 MB), published file checked frame by frame."
+   "note": "Made by the daily run 2026-12-17; first Ibrahim part, so the 8 PM poster must create the Ibrahim YouTube playlist. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. git push refused for this scheduled run: rendered and checked locally at 1080p, re-rendered in the Composio workbench (timing and probe pixels identical), committed via GitHub API at 720p (3.1 MB), published file checked frame by frame.",
+   "ig_media_id": "18173276596479597",
+   "ig_permalink": "https://www.instagram.com/reel/DhF-yIVhAEI/",
+   "yt_video_id": "kBcrEmz2JmE",
+   "pin_id": "228135537374639644",
+   "ig_story_id": "18086842811343045"
   },
   {
    "n": 31,
@@ -5796,7 +5801,8 @@
   "playlists": {
    "Musa": "PLZ_eT7sWEYTQ",
    "Yusuf": "PLF_BA_gb_jlg",
-   "Nuh": "PLCAOL0B4o5Kk"
+   "Nuh": "PLCAOL0B4o5Kk",
+   "Ibrahim": "PLNFU4EtESmTI"
   },
   "verified": "2026-11-18"
  },
