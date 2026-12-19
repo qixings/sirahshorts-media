@@ -1,0 +1,115 @@
+{
+ "title": "Sirah Shorts Special: Uthman and the Well of Rumah",
+ "kind": "special",
+ "fact_notes": [
+  "Sahih al-Bukhari 2778; Sunan an-Nasa'i 3606, 3607, 3608 (sahih, Abu Ghuddah/Al-Albani); Jami at-Tirmidhi 3699 (sahih) and 3703 (hasan); fetched locally from fawazahmed0/hadith-api on 2026-12-19.",
+  "Line 1: summary of Nasa'i 3608 (bought it, bucket alongside the Muslims, better in Paradise) and Tirmidhi 3699 (made it for the rich, the poor and the wayfarer). Line 2: 'hadith tell' (not the Qur'an).",
+  "Line 3: Nasa'i 3608 / Tirmidhi 3703 'came to Al-Madinah and it had no water considered sweet except the well of Rumah'. Line 4: Tirmidhi 3699 'no one drank from the well of Rumah but had to pay for it'.",
+  "Lines 5-6: Nasa'i 3608 'Who will buy the well of Rumah and dip his bucket in it alongside the buckets of the Muslims, in return for a better one in Paradise?'. Line 7: 3608 'I bought it with my capital'; 3609 'from my own wealth'.",
+  "Line 8: Tirmidhi 3699 'made it for the rich, the poor, and the wayfarer'. Line 9: Bukhari 2778 / Nasa'i 3608-3609 ('when Uthman was circled / besieged ... looked out over them ... I ask you by Allah'). Line 10: Nasa'i 3608 'They said: By Allah, yes'.",
+  "Line 11 is a reflection, not a claim. The siege, the rebels and his death are not described; no politics. Uthman, the Prophet (peace be upon him) and everyone else are never shown, not even as light: the well, buckets, coins, palms, a lit window and lanterns only."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "One man bought a well, and gave its water away to everyone, for a reward in Paradise.",
+     "spoken": "One man bought a well, and gave its water away to everyone, for a reward in Paradise.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 2,
+     "text": "His name was Uthman ibn Affan, and the hadith tell his story.",
+     "spoken": "His name was Uthmaan ibn Affaan, and the hadith tell his story.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "When the Prophet, peace be upon him, came to Madinah, the only sweet water was the well of Rumah.",
+     "spoken": "When the Prophet, peace be upon him, came to Madeena, the only sweet water was the well of Roomah.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "And no one could drink from it without paying.",
+     "spoken": "And no one could drink from it without paying.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 5,
+     "text": "The Prophet asked: who will buy the well of Rumah,",
+     "spoken": "The Prophet asked: who will buy the well of Roomah,",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.25
+    },
+    {
+     "id": 6,
+     "text": "and put his bucket in it with the buckets of the Muslims, for something better in Paradise?",
+     "spoken": "and put his bucket in it with the buckets of the Muslims, for something better in Paradise?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 7,
+     "text": "Uthman bought it with his own wealth.",
+     "spoken": "Uthmaan bought it with his own wealth.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.5
+    },
+    {
+     "id": 8,
+     "text": "And he made its water free for the rich, the poor, and the traveler.",
+     "spoken": "And he made its water free for the rich, the poor, and the traveler.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.55
+    },
+    {
+     "id": 9,
+     "text": "Years later, when Uthman was surrounded in his house, he reminded the people of that well.",
+     "spoken": "Years later, when Uthmaan was surrounded in his house, he reminded the people of that well.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "And they answered: by Allah, yes.",
+     "spoken": "And they answered: by Allah, yes.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 11,
+     "text": "One well, given for Allah. What will your well be?",
+     "spoken": "One well, given for Allah. What will your well be?",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    },
+    {
+     "id": 12,
+     "text": "Next is Prophet Ibrahim. Follow for Part 3.",
+     "spoken": "Next is Prophet Ibraaheem. Follow for Part three.",
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  }
+ ]
+}
