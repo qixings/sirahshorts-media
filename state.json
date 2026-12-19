@@ -1256,6 +1256,45 @@
    "wa_text": "Every idol lay in pieces. Only the biggest one still stood 🪨\n\nProphet Ibrahim (AS), Part 2: The Broken Idols\n📖 Surah Al-Anbiya 21:52-68",
    "fact_notes": "Al-Anbiya 21:48-71 fetched locally (Saheeh Intl, api.quran.com, 2026-12-18) and checked line by line: 21:58 hook, 21:52, 21:53, 21:56, 21:58, 21:59-60, 21:62-63 ('Rather, this, the largest of them, did it, so ask them'), 21:64-65, 21:66, 21:68 cliffhanger for 21:69. Left out: 21:54-55, 21:57 (voiced, cut after voicing), 21:61, 21:67. No axe shown (tafsir only). No person drawn: Ibrahim (AS) is a light; his father and people are lamps; idols are faceless stones. Narration tempo 1.11 to 61s.",
    "note": "Made by the daily run 2026-12-18; FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 61.1s, so the IG Story may fail (over 60s). git push refused for this scheduled run: rendered and checked locally at 1080p, re-rendered in the Composio workbench (timing within 16 ms), committed via GitHub API at 720p."
+  },
+  {
+   "n": 32,
+   "kind": "special",
+   "prophet": null,
+   "part": null,
+   "title": "Uthman and the Well of Rumah",
+   "slug": "special-well-of-rumah",
+   "refs": "Sahih al-Bukhari 2778; Sunan an-Nasa'i 3608 (sahih), 3606-3607; Jami at-Tirmidhi 3699 (sahih), 3703 (hasan)",
+   "video": "videos/special-well-of-rumah.mp4",
+   "date": "2026-12-20",
+   "time_ist": "20:00",
+   "status": "scheduled",
+   "fb_video_id": "3895856103885700",
+   "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
+   "style": "painted (engine)",
+   "duration_s": 63.1,
+   "ig_caption": "One man bought a well, and gave its water to everyone, for a reward in Paradise 🪣\n\nSirah Shorts Special: Uthman and the Well of Rumah\nIn Madinah the only sweet water had to be paid for, until Uthman bought the well of Rumah with his own wealth and made it free for all.\n📖 Source: Sahih al-Bukhari 2778, Sunan an-Nasa'i 3608, Jami at-Tirmidhi 3699\n\nSend this to someone who loves these stories.\nNew here? Start with Prophet Ibrahim (AS) Part 1 on our profile.\nFollow @sirahshorts for Ibrahim Part 3 🔥\n\n#Seerah #Sahaba #IslamicHistory #IslamicStories #Islam",
+   "fb_caption": "One man bought a well, and gave its water to everyone, for a reward in Paradise 🪣\n\nSirah Shorts Special: Uthman and the Well of Rumah\nIn Madinah the only sweet water had to be paid for, until Uthman bought the well of Rumah with his own wealth and made it free for all.\n📖 Source: Sahih al-Bukhari 2778, Sunan an-Nasa'i 3608, Jami at-Tirmidhi 3699\n\nSend this to someone who loves these stories.\nNew here? Start with Prophet Ibrahim (AS) Part 1 on our Page.\nFollow Sirah Shorts for Ibrahim Part 3 🔥\n\n#Seerah #Sahaba #IslamicHistory #IslamicStories #Islam",
+   "hook": "One man bought a well, and gave its water to everyone, for a reward in Paradise 🪣",
+   "yt_title": "Uthman and the Well of Rumah 🪣 Sirah Shorts Special #Shorts",
+   "yt_tags": [
+    "Sirah Shorts Special",
+    "Uthman ibn Affan",
+    "Well of Rumah",
+    "Bir Rumah",
+    "Sahaba stories",
+    "Seerah stories",
+    "Sahih Bukhari",
+    "Islamic stories",
+    "Islamic shorts",
+    "Islamic history"
+   ],
+   "yt_description_note": "Special: no prophet playlist. Use the caption as description with #Shorts first among the hashtags and the line 'Out of respect, no Prophet or person is shown.' Skip YOUTUBE_ADD_VIDEO_TO_PLAYLIST.",
+   "pin_title": "Sirah Shorts Special: Uthman and the Well of Rumah",
+   "pin_description": "One man bought a well, and gave its water to everyone, for a reward in Paradise. In Madinah the only sweet water had to be paid for, until Uthman bought the well of Rumah with his own wealth and made it free for all. Source: Sahih al-Bukhari 2778, Sunan an-Nasa'i 3608, Jami at-Tirmidhi 3699. #Seerah #Sahaba #IslamicStories #Islam",
+   "wa_text": "One man bought a well, and gave its water to everyone, for a reward in Paradise 🪣\n\nSirah Shorts Special: Uthman and the Well of Rumah\n📖 Source: Sahih al-Bukhari 2778, Sunan an-Nasa'i 3608, Jami at-Tirmidhi 3699",
+   "fact_notes": "Sahih al-Bukhari 2778, Sunan an-Nasa'i 3606-3609 and Jami at-Tirmidhi 3699/3703 fetched locally from fawazahmed0/hadith-api on 2026-12-19 (Nasa'i 3608 graded sahih by Abu Ghuddah and Al-Albani; Tirmidhi 3699 sahih, 3703 hasan) and checked line by line (see episodes/special-well-of-rumah/script.json). The siege is only mentioned as 'surrounded in his house'; rebels, the cut-off water and his death are left out (no politics). No one is shown, not even as light: the well, buckets, coins, palms, houses, a lit window and lanterns only.",
+   "note": "Made by the daily run 2026-12-19 (special every 4 days: 8, 12, 16, 20 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 63.1s, so the IG Story may fail (over 60s). Long inner pauses trimmed, tempo 1.093. git push refused for this scheduled run: rendered and checked locally at 1080p, re-rendered in the Composio workbench (script, paint file and timing.json identical by md5, frame fingerprints match) and committed via GitHub API at 720p (3.3 MB)."
   }
  ],
  "plan": [
@@ -5777,6 +5816,216 @@
    "comments": 0,
    "shares": 2,
    "saved": 1
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "ibrahim-part1",
+   "ig_media_id": "18173276596479597",
+   "views": 137,
+   "reach": 116,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "nuh-part2",
+   "ig_media_id": "18409047724202973",
+   "views": 130,
+   "reach": 106,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "special-thirsty-dog",
+   "ig_media_id": "18069380534653489",
+   "views": 132,
+   "reach": 111,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "nuh-part1",
+   "ig_media_id": "17878923780638851",
+   "views": 122,
+   "reach": 103,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "yusuf-part10",
+   "ig_media_id": "18234148984336547",
+   "views": 98,
+   "reach": 80,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "yusuf-part9",
+   "ig_media_id": "18084690332751294",
+   "views": 154,
+   "reach": 134,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "special-fatimah-stood-up",
+   "ig_media_id": "17918245467578826",
+   "views": 458,
+   "reach": 413,
+   "likes": 16,
+   "comments": 0,
+   "shares": 0,
+   "saved": 4
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "yusuf-part8",
+   "ig_media_id": "17895874155454305",
+   "views": 320,
+   "reach": 299,
+   "likes": 17,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "yusuf-part7",
+   "ig_media_id": "18138056948511195",
+   "views": 134,
+   "reach": 110,
+   "likes": 3,
+   "comments": 0,
+   "shares": 1,
+   "saved": 2
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "yusuf-part6",
+   "ig_media_id": "18098396012168274",
+   "views": 115,
+   "reach": 102,
+   "likes": 1,
+   "comments": 0,
+   "shares": 1,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "special-asiya-house",
+   "ig_media_id": "18442255891195002",
+   "views": 237,
+   "reach": 199,
+   "likes": 11,
+   "comments": 0,
+   "shares": 2,
+   "saved": 1
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "yusuf-part5",
+   "ig_media_id": "18117816319887190",
+   "views": 136,
+   "reach": 114,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "yusuf-part4",
+   "ig_media_id": "18148761007581769",
+   "views": 141,
+   "reach": 125,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "ig_followers": 26,
+   "yt_views": 7033,
+   "yt_subscribers": 57,
+   "episode": "yusuf-part3",
+   "ig_media_id": "18124423150982925",
+   "views": 138,
+   "reach": 119,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
   }
  ],
  "paused": false,
@@ -5900,6 +6149,10 @@
    {
     "date": "2026-12-18",
     "result": "Gmail check: no creator replies (none contacted yet)."
+   },
+   {
+    "date": "2026-12-19",
+    "result": "Gmail check skipped: no creators contacted yet."
    }
   ]
  },
@@ -5982,7 +6235,7 @@
    },
    {
     "title": "Uthman and the Well of Rumah",
-    "status": "accepted",
+    "status": "made",
     "parts": 1,
     "sources": [
      "Sahih al-Bukhari 2778",
@@ -5990,7 +6243,9 @@
      "Jami at-Tirmidhi 3703 (hasan)"
     ],
     "beats": "In Madinah the only sweet water was the well of Rumah; the Prophet ﷺ asked who would buy it and share it with the Muslims for better in Paradise; Uthman bought it with his own wealth. Years later, besieged, he reminded them of it. Show only the well, buckets, coins; no person.",
-    "trend_signal": "Hindi short on Bi'r Rumah trending in the seerah niche, Nov 2026"
+    "trend_signal": "Hindi short on Bi'r Rumah trending in the seerah niche, Nov 2026",
+    "episode": "special-well-of-rumah",
+    "made_date": "2026-12-20"
    },
    {
     "title": "Is He in Debt?",
@@ -6179,6 +6434,10 @@
    {
     "date": "2026-12-18",
     "note": "Friday research: YT search 4 queries (free). vidIQ skipped (4 credits left in December, needs 5). 1 idea verified (Maqam Ibrahim, Bukhari 3364) and folded into Ibrahim Part 7; 4 rejected. Next special due 20 Dec: 'Uthman and the Well of Rumah' (first accepted idea left)."
+   },
+   {
+    "date": "2026-12-19",
+    "note": "Special 'Uthman and the Well of Rumah' made for 20 Dec. Next special due 24 Dec: 'Is He in Debt?' (first accepted idea left)."
    }
   ]
  },
@@ -6241,7 +6500,7 @@
    "18099836084693378"
   ],
   "replied": 12,
-  "note": "2026-11-20: FB reply failed (#3 page access token needed for comments via API); FB comment marked seen. 2026-11-21: 5 replies (2 IG, 3 YT); FB reply failed again (page token), FB comment marked seen; YT spam comment ignored. 2026-11-22: 1 IG reply (Part 4); FB comments read with Page token, none new; YT skipped (quota exceeded). 2026-11-23: no new comments on IG/FB/YT (3 of 4 YT comment-thread calls returned 403 forbidden, 1 empty). 2026-11-24: 1 IG reply (Part 6 hearts); FB none new; YT Part 4/5 comment threads 403, Part 6 empty. 2026-11-25: 1 YT reply (Part 5 hearts); IG/FB none new. 2026-11-26: no new comments on IG/FB; YT comments for Part 7 none, Part 6 forbidden; YT stats quota exceeded. 2026-11-27: no new comments on IG/FB (special, Part 7); YT comment threads 403 forbidden; YT stats quota exceeded. 2026-11-28: 1 IG reply (Part 8 hearts); FB none new; YT reply to a heart comment on the special failed (quota exceeded), left unseen to retry; Part 7 YT comments 403. 2026-11-28 11:30 run: no new IG/FB comments; YT reply to the special heart comment failed again (quota exceeded), left unseen to retry; Part 8 YT comments 403. 2026-11-29 11:30 run: no new IG/FB comments; YT comment threads 403 (quota). 2026-12-01: no new comments on IG/FB (Part 9, Part 10, palm trunk, Part 11 FB); YT quota exceeded (stats, comments, musa-5-9 playlist+thumbnail still pending). 2026-12-02: no new comments on IG/FB (Part 10, palm trunk, Part 11); YT comment threads 403. 2026-12-03: no new comments on IG/FB (Yusuf 1, Musa 11, palm trunk, Musa 10); YT quota exceeded: one new YT comment thread on Musa Part 10 (Ugybtn6uMoWgVg0Si8x4AaABAg) could not be read, left unseen to retry. 2026-12-04: 1 IG reply (Yusuf Part 2 heart); FB none new; YT comments skipped (quota exceeded). 2026-12-05: no new IG/FB comments (trench special, Yusuf 1-2, Yusuf 3 FB); YT quota exceeded (stats, comments): kind-words thread Ugybtn6uMoWgVg0Si8x4AaABAg on Musa Part 10 and thread UgwmPX3pG7VfhMVMScN4AaABAg (not readable) left unseen to retry. 2026-12-06: no new IG/FB comments (Yusuf 2-4, trench special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-09: no new IG/FB comments (Yusuf 4-5, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-10: no new IG/FB comments (Yusuf 5-6, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-12: no new IG/FB comments (Yusuf 6-8); YT quota exceeded (stats); Yusuf 6-7 YT comment threads 403, Part 8 none; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-13: no new IG/FB comments (Yusuf 7-8, Fatimah special); YT quota exceeded (stats) and comment threads 403; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-14: no new IG/FB comments (Yusuf 8-9, Fatimah special, Yusuf 10 FB); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-16: no new IG/FB comments (Nuh 1, Yusuf 9-10); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-17: no new IG/FB comments (Yusuf 10, Nuh 1, thirsty dog); YT channel videos and comment threads 403 (quota); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-18: no new comments on IG (all 0) or FB (Nuh 1-2, thirsty dog); YT Nuh Part 2 none, others 403."
+  "note": "2026-11-20: FB reply failed (#3 page access token needed for comments via API); FB comment marked seen. 2026-11-21: 5 replies (2 IG, 3 YT); FB reply failed again (page token), FB comment marked seen; YT spam comment ignored. 2026-11-22: 1 IG reply (Part 4); FB comments read with Page token, none new; YT skipped (quota exceeded). 2026-11-23: no new comments on IG/FB/YT (3 of 4 YT comment-thread calls returned 403 forbidden, 1 empty). 2026-11-24: 1 IG reply (Part 6 hearts); FB none new; YT Part 4/5 comment threads 403, Part 6 empty. 2026-11-25: 1 YT reply (Part 5 hearts); IG/FB none new. 2026-11-26: no new comments on IG/FB; YT comments for Part 7 none, Part 6 forbidden; YT stats quota exceeded. 2026-11-27: no new comments on IG/FB (special, Part 7); YT comment threads 403 forbidden; YT stats quota exceeded. 2026-11-28: 1 IG reply (Part 8 hearts); FB none new; YT reply to a heart comment on the special failed (quota exceeded), left unseen to retry; Part 7 YT comments 403. 2026-11-28 11:30 run: no new IG/FB comments; YT reply to the special heart comment failed again (quota exceeded), left unseen to retry; Part 8 YT comments 403. 2026-11-29 11:30 run: no new IG/FB comments; YT comment threads 403 (quota). 2026-12-01: no new comments on IG/FB (Part 9, Part 10, palm trunk, Part 11 FB); YT quota exceeded (stats, comments, musa-5-9 playlist+thumbnail still pending). 2026-12-02: no new comments on IG/FB (Part 10, palm trunk, Part 11); YT comment threads 403. 2026-12-03: no new comments on IG/FB (Yusuf 1, Musa 11, palm trunk, Musa 10); YT quota exceeded: one new YT comment thread on Musa Part 10 (Ugybtn6uMoWgVg0Si8x4AaABAg) could not be read, left unseen to retry. 2026-12-04: 1 IG reply (Yusuf Part 2 heart); FB none new; YT comments skipped (quota exceeded). 2026-12-05: no new IG/FB comments (trench special, Yusuf 1-2, Yusuf 3 FB); YT quota exceeded (stats, comments): kind-words thread Ugybtn6uMoWgVg0Si8x4AaABAg on Musa Part 10 and thread UgwmPX3pG7VfhMVMScN4AaABAg (not readable) left unseen to retry. 2026-12-06: no new IG/FB comments (Yusuf 2-4, trench special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-09: no new IG/FB comments (Yusuf 4-5, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-10: no new IG/FB comments (Yusuf 5-6, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-12: no new IG/FB comments (Yusuf 6-8); YT quota exceeded (stats); Yusuf 6-7 YT comment threads 403, Part 8 none; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-13: no new IG/FB comments (Yusuf 7-8, Fatimah special); YT quota exceeded (stats) and comment threads 403; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-14: no new IG/FB comments (Yusuf 8-9, Fatimah special, Yusuf 10 FB); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-16: no new IG/FB comments (Nuh 1, Yusuf 9-10); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-17: no new IG/FB comments (Yusuf 10, Nuh 1, thirsty dog); YT channel videos and comment threads 403 (quota); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-18: no new comments on IG (all 0) or FB (Nuh 1-2, thirsty dog); YT Nuh Part 2 none, others 403. 2026-12-19: no new comments on IG (all 0), FB (Ibrahim 1-2, Nuh 2, thirsty dog) or YT (Ibrahim 1, Nuh 2, thirsty dog)."
  },
  "office": {
   "artifact_slug": "6e86d0a9-1391-41b0-aa5a-27e3f682bd8f",
@@ -6452,6 +6711,11 @@
    "date": "2026-12-18",
    "time_ist": "05:01",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; YouTube API quotaExceeded (channel stats), YT comments 403 on 2 of 3. ibrahim-part1 scheduled for tonight. Friday research: 4 YT searches, vidIQ skipped (4 credits), Maqam Ibrahim (Bukhari 3364) folded into Ibrahim Part 7, 4 rejected. Made ibrahim-part2 'The Broken Idols' (Al-Anbiya 21:52-68, 61.1s, tempo 1.11; 21:57 cut after voicing) for 19 Dec 20:00, FB scheduled (1180482937862376). Next special due 20 Dec: Uthman and the Well of Rumah. git push refused again: rendered and checked locally, re-rendered in the workbench (720p captions to fit 1 GB RAM), frames compared, committed via GitHub API at 720p (2.9 MB). Plan down to 5 items, so Yunus Parts 1-3 were appended."
+  },
+  {
+   "date": "2026-12-19",
+   "time_ist": "05:01",
+   "note": "All connections active; no Telegram messages; no new comments (IG/FB/YT); YT stats readable again (57 subs, 7,033 views); IG 26 followers. ibrahim-part2 scheduled for tonight. Special due: made special-well-of-rumah 'Uthman and the Well of Rumah' (Bukhari 2778, Nasa'i 3608, Tirmidhi 3699; 63.1s, tempo 1.093) for 20 Dec 20:00, FB scheduled (3895856103885700). First TTS call accidentally voiced a placeholder (overwritten, a few characters of quota). git push refused again: rendered and checked locally, re-rendered in workbench (identical timing, fingerprints match), committed via GitHub API at 720p (3.3 MB). Next series part stays Ibrahim Part 3 'Into the Fire'."
   }
  ],
  "long_videos_pending": {
