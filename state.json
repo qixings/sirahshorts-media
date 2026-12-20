@@ -1273,7 +1273,7 @@
    "video": "videos/special-well-of-rumah.mp4",
    "date": "2026-12-20",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "3895856103885700",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1299,7 +1299,12 @@
    "pin_description": "One man bought a well, and gave its water to everyone, for a reward in Paradise. In Madinah the only sweet water had to be paid for, until Uthman bought the well of Rumah with his own wealth and made it free for all. Source: Sahih al-Bukhari 2778, Sunan an-Nasa'i 3608, Jami at-Tirmidhi 3699. #Seerah #Sahaba #IslamicStories #Islam",
    "wa_text": "One man bought a well, and gave its water to everyone, for a reward in Paradise 🪣\n\nSirah Shorts Special: Uthman and the Well of Rumah\n📖 Source: Sahih al-Bukhari 2778, Sunan an-Nasa'i 3608, Jami at-Tirmidhi 3699",
    "fact_notes": "Sahih al-Bukhari 2778, Sunan an-Nasa'i 3606-3609 and Jami at-Tirmidhi 3699/3703 fetched locally from fawazahmed0/hadith-api on 2026-12-19 (Nasa'i 3608 graded sahih by Abu Ghuddah and Al-Albani; Tirmidhi 3699 sahih, 3703 hasan) and checked line by line (see episodes/special-well-of-rumah/script.json). The siege is only mentioned as 'surrounded in his house'; rebels, the cut-off water and his death are left out (no politics). No one is shown, not even as light: the well, buckets, coins, palms, houses, a lit window and lanterns only.",
-   "note": "Made by the daily run 2026-12-19 (special every 4 days: 8, 12, 16, 20 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 63.1s, so the IG Story may fail (over 60s). Long inner pauses trimmed, tempo 1.093. git push refused for this scheduled run: rendered and checked locally at 1080p, re-rendered in the Composio workbench (script, paint file and timing.json identical by md5, frame fingerprints match) and committed via GitHub API at 720p (3.3 MB)."
+   "note": "Made by the daily run 2026-12-19 (special every 4 days: 8, 12, 16, 20 Dec). FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 63.1s, so the IG Story may fail (over 60s). Long inner pauses trimmed, tempo 1.093. git push refused for this scheduled run: rendered and checked locally at 1080p, re-rendered in the Composio workbench (script, paint file and timing.json identical by md5, frame fingerprints match) and committed via GitHub API at 720p (3.3 MB).",
+   "ig_media_id": "17903757981397716",
+   "ig_permalink": "https://www.instagram.com/reel/DhLIe5WRywL/",
+   "yt_video_id": "ZPAqAw9eXug",
+   "pin_id": "228135537374691980",
+   "story": "failed (video 63.1s, over 60s)"
   }
  ],
  "plan": [
