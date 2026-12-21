@@ -342,6 +342,15 @@ For each episode with `date` == today (IST) and `status` "scheduled", publish th
   Finally set the episode's `status` to "posted" and save `ig_media_id`, `ig_permalink`, `yt_video_id`, `pin_id`;
   commit and push state.json ("State: <slug> posted"). Every platform step skips itself if that post already exists,
   so running twice never double-posts. If nothing is due today, do nothing and send nothing.
+  If the YouTube upload fails with quotaExceeded (this happens most nights since the daily quota resets around
+  1:30 PM IST and can run out again by evening), set `yt_pending: true` on the episode, skip the playlist-add and
+  Pinterest steps (both need the YouTube id), and send one 🚨 Telegram line noting it. A separate daily task,
+  "Sirah Shorts YouTube/Pinterest catch-up" (runs ~1:52 PM IST), picks up any episode with `yt_pending`,
+  `yt_playlist_pending` or `pin_pending` true and finishes YouTube + the playlist add + the Pinterest pin once
+  quota allows, updating state.json itself. If YouTube succeeds here but the playlist-add call then hits
+  quotaExceeded, set `yt_playlist_pending: true` instead of leaving it ambiguous. If Pinterest fails for any other
+  reason (not quota — e.g. a 500 that didn't clear after the one retry), set `pin_pending: true` too so the
+  catch-up task retries it the next day.
 
 ## Step 9b. Weekly collab outreach (Mondays only)
 
