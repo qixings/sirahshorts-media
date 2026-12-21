@@ -1317,7 +1317,7 @@
    "video": "videos/ibrahim-part3.mp4",
    "date": "2026-12-21",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1960571431973737",
    "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1342,7 +1342,14 @@
    "pin_description": "They planned to burn him. Then Allah spoke to the fire. His people answered his call with one cry, burn him, but Allah commanded the fire to be coolness and safety. Surah Al-Anbiya 21:66-70, As-Saffat 37:97, Al-Ankabut 29:24. #ProphetIbrahim #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "They planned to burn him. Then Allah spoke to the fire 🔥\n\nProphet Ibrahim (AS), Part 3: Into the Fire\n📖 Surah Al-Anbiya 21:66-70, As-Saffat 37:97, Al-Ankabut 29:24",
    "fact_notes": "Qur'an Al-Anbiya 21:66-71, As-Saffat 37:83-99, Al-Ankabut 29:24-25 (Saheeh International via api.quran.com, fetched locally 2026-12-20). Line 1: 21:70 ('they intended for him a plan') and 21:68-69, hook. Line 2: 21:58 and 21:66. Line 3: 21:67. Line 4: 29:24 ('the answer of his people was not but that they said, Kill him or burn him'). Line 5: 21:68. Line 6: 37:97. Line 7: 21:69. Line 8: 29:24 ('but Allah saved him from the fire'). Line 9: 21:70. Line 10: 29:24. Line 11: teaser for Al-Baqarah 2:258. Not claimed: how big the fire was, how long it burned, how he was thrown (catapult etc. only in tafsir/Israiliyyat). The narration never says the fire was lit or that he was thrown; it gives only the command (37:97) and Allah's command to the fire (21:69). Nothing from Israiliyyat. No person drawn: Ibrahim (AS) is a glowing light only; his people are lanterns; the structure is a plain stone enclosure; idols are faceless stones.",
-   "note": "Script written by the daily run 2026-12-20; voice blocked by the ElevenLabs failed payment on 20 and 21 Dec. Made in the Claude app on 2026-12-21 after Rony paid: voiced, tempo 1.094 to 67.1s, rendered at 1080p, captions and logo, pushed, FB scheduled natively for tonight 20:00. Same-day exception to Step 3 because no episode was scheduled for 21 Dec. IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail."
+   "note": "Script written by the daily run 2026-12-20; voice blocked by the ElevenLabs failed payment on 20 and 21 Dec. Made in the Claude app on 2026-12-21 after Rony paid: voiced, tempo 1.094 to 67.1s, rendered at 1080p, captions and logo, pushed, FB scheduled natively for tonight 20:00. Same-day exception to Step 3 because no episode was scheduled for 21 Dec. IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail.",
+   "ig_media_id": "17918561322475084",
+   "ig_permalink": "https://www.instagram.com/reel/DhNtKeqB1a3/",
+   "yt_video_id": null,
+   "pin_id": null,
+   "yt_pending": true,
+   "pin_pending": true,
+   "poster_note": "8 PM poster 2026-12-21: IG Reel live; Story failed (over 60s); YouTube upload failed (API quotaExceeded), so Pinterest skipped; Rony alerted. YT + Ibrahim playlist + Pin still to do."
   }
  ],
  "plan": [
