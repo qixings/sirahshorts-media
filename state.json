@@ -29,16 +29,15 @@
   "composio_account": "elevenlabs_glory-amapa",
   "voice_id": "8TMmdpPgqHKvDOGYP2lN",
   "voice_name": "Gregory Grumble",
-  "model_id": "eleven_multilingual_v2",
+  "model_id": "eleven_v3",
   "plan": "ElevenAPI Starter (75,000 characters/month), since 2026-11-19",
   "note": "Gregory tested OK via API on 2026-11-19. The API key lacks user_read, so subscription/quota checks return 401; that is not an error. Only 401/402 on TEXT_TO_SPEECH matters.",
   "voice_settings": {
-   "stability": 0.32,
+   "stability": 0.5,
    "similarity_boost": 0.56,
-   "style": 0.4,
-   "use_speaker_boost": true,
+   "style": 0.0,
    "speed": 1.0,
-   "note": "Warmer settings from 2026-12-21 (Rony: voice too serious and robotic). Previous: stability 0.5, style 0. Option C, eleven_v3 with emotion tags, was sent to Rony as a sample."
+   "note": "Voice C chosen by Rony 2026-12-21: Gregory on eleven_v3 with per-line emotion cues (script line field `tone`). Previous: multilingual_v2, stability 0.5, style 0 (too serious and robotic)."
   }
  },
  "posting": {
@@ -6501,6 +6500,11 @@
    "date": "2026-11-22",
    "source": "Claude app (new account)",
    "instruction": "Automation moved to Rony's new Claude account: daily maker at 5:01 AM IST, recurring 8 PM poster; no one-time post tasks. First trend research run manually."
+  },
+  {
+   "date": "2026-12-21",
+   "from": "Rony (Claude app)",
+   "instruction": "Voice needs more feeling; chose sample C: eleven_v3 with emotion cues. Applies from the next episode."
   }
  ],
  "report_style": "short: 2 to 4 lines, no explanations",
