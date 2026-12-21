@@ -1305,16 +1305,47 @@
    "yt_video_id": "ZPAqAw9eXug",
    "pin_id": "228135537374691980",
    "story": "failed (video 63.1s, over 60s)"
-  }
- ],
- "plan": [
+  },
   {
+   "n": 33,
+   "kind": "series",
    "prophet": "Ibrahim",
    "part": 3,
    "title": "Into the Fire",
-   "refs": "Al-Anbiya 21:68-70; As-Saffat 37:97-98",
-   "beats": "They throw him into a fire; Allah says, O fire, be coolness and safety upon Ibrahim."
-  },
+   "slug": "ibrahim-part3",
+   "refs": "Al-Anbiya 21:66-70; As-Saffat 37:97; Al-Ankabut 29:24",
+   "video": "videos/ibrahim-part3.mp4",
+   "date": "2026-12-21",
+   "time_ist": "20:00",
+   "status": "scheduled",
+   "fb_video_id": "1960571431973737",
+   "voice": "Gregory Grumble (API, stability 0.5, similarity 0.56)",
+   "style": "painted (engine)",
+   "duration_s": 67.1,
+   "ig_caption": "They planned to burn him. Then Allah spoke to the fire 🔥\n\nProphet Ibrahim (AS), Part 3: Into the Fire\nHis people answered his call with one cry, burn him, but Allah commanded the fire to be coolness and safety.\n📖 Surah Al-Anbiya 21:66-70, As-Saffat 37:97, Al-Ankabut 29:24\n\nNew here? Start with Part 1, pinned on our profile.\nFollow @sirahshorts for Part 4 👑\n\n#ProphetIbrahim #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
+   "fb_caption": "They planned to burn him. Then Allah spoke to the fire 🔥\n\nProphet Ibrahim (AS), Part 3: Into the Fire\nHis people answered his call with one cry, burn him, but Allah commanded the fire to be coolness and safety.\n📖 Surah Al-Anbiya 21:66-70, As-Saffat 37:97, Al-Ankabut 29:24\n\nNew here? Start with Part 1, on our Page.\nFollow Sirah Shorts for Part 4 👑\n\n#ProphetIbrahim #StoriesOfTheProphets #IslamicHistory #QuranStories #Islam",
+   "hook": "They planned to burn him. Then Allah spoke to the fire 🔥",
+   "yt_title": "Prophet Ibrahim (AS) Part 3: Into the Fire 🔥 #Shorts",
+   "yt_tags": [
+    "Prophet Ibrahim",
+    "Prophet Abraham",
+    "Ibrahim and the fire",
+    "O fire be coolness and safety",
+    "Surah Al-Anbiya",
+    "Ibrahim thrown into the fire",
+    "Stories of the Prophets",
+    "Quran stories",
+    "Islamic shorts",
+    "Islamic history"
+   ],
+   "pin_title": "Prophet Ibrahim (AS) Part 3: Into the Fire",
+   "pin_description": "They planned to burn him. Then Allah spoke to the fire. His people answered his call with one cry, burn him, but Allah commanded the fire to be coolness and safety. Surah Al-Anbiya 21:66-70, As-Saffat 37:97, Al-Ankabut 29:24. #ProphetIbrahim #StoriesOfTheProphets #QuranStories #Islam",
+   "wa_text": "They planned to burn him. Then Allah spoke to the fire 🔥\n\nProphet Ibrahim (AS), Part 3: Into the Fire\n📖 Surah Al-Anbiya 21:66-70, As-Saffat 37:97, Al-Ankabut 29:24",
+   "fact_notes": "Qur'an Al-Anbiya 21:66-71, As-Saffat 37:83-99, Al-Ankabut 29:24-25 (Saheeh International via api.quran.com, fetched locally 2026-12-20). Line 1: 21:70 ('they intended for him a plan') and 21:68-69, hook. Line 2: 21:58 and 21:66. Line 3: 21:67. Line 4: 29:24 ('the answer of his people was not but that they said, Kill him or burn him'). Line 5: 21:68. Line 6: 37:97. Line 7: 21:69. Line 8: 29:24 ('but Allah saved him from the fire'). Line 9: 21:70. Line 10: 29:24. Line 11: teaser for Al-Baqarah 2:258. Not claimed: how big the fire was, how long it burned, how he was thrown (catapult etc. only in tafsir/Israiliyyat). The narration never says the fire was lit or that he was thrown; it gives only the command (37:97) and Allah's command to the fire (21:69). Nothing from Israiliyyat. No person drawn: Ibrahim (AS) is a glowing light only; his people are lanterns; the structure is a plain stone enclosure; idols are faceless stones.",
+   "note": "Script written by the daily run 2026-12-20; voice blocked by the ElevenLabs failed payment on 20 and 21 Dec. Made in the Claude app on 2026-12-21 after Rony paid: voiced, tempo 1.094 to 67.1s, rendered at 1080p, captions and logo, pushed, FB scheduled natively for tonight 20:00. Same-day exception to Step 3 because no episode was scheduled for 21 Dec. IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Over 60s, so the IG Story will likely fail."
+  }
+ ],
+ "plan": [
   {
    "prophet": "Ibrahim",
    "part": 4,
@@ -7161,6 +7192,11 @@
    "date": "2026-12-21",
    "time_ist": "05:01",
    "note": "All connections active; no Telegram messages; IG 25 followers; YouTube API quotaExceeded (stats; YT comments skipped). No new IG/FB comments. No episode scheduled ahead; target 22 Dec was Ibrahim Part 3 'Into the Fire' (script re-checked against 21:66-70, 37:97-98, 29:24, unchanged) but ElevenLabs TEXT_TO_SPEECH again returned payment_required (failed or incomplete invoice); per Step 6 stopped, alert sent. Monday collab outreach and Gmail reply check skipped because the run stopped. git push refused (repo not authorized for this run); state committed via GitHub API. Plan unchanged (Ibrahim Part 3 still first); next special due 24 Dec."
+  },
+  {
+   "date": "2026-12-21",
+   "time_ist": "14:45",
+   "note": "Claude app: ElevenLabs payment fixed by Rony. Made ibrahim-part3 'Into the Fire' for tonight 20:00 (FB 1960571431973737 scheduled); 8 PM poster publishes IG/YT/Pinterest. Next in plan: The King Who Argued"
   }
  ],
  "long_videos_pending": {
