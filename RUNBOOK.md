@@ -210,6 +210,10 @@ format as `engine/examples/part3/script.json`: one take "T01_all", lines with `t
 - Line 1 is a hook. The last line is a cliffhanger that ends "Follow for Part <next>." (or the next prophet's name when a
   series ends).
 - `spoken`: numbers as words; write names phonetically if needed (Mad-yan, Toor, Haaroon).
+- Write `spoken` for feeling, not for reading (Rony, 21 Dec: the voice must not sound serious or robotic). Use
+  punctuation to act: "..." for a held breath before a turn ("Then... Allah spoke to the fire."), a colon before a
+  quote, a question mark where the line is really a question, at most one "!" per episode. Mix short and longer
+  sentences. Never use these marks to add words or change meaning; the text stays true to the verses.
 - Slug: `<prophet>-part<N>`, lower case, for example `musa-part4`.
 
 ## Step 6. Record the voice (ElevenLabs via Composio, then GitHub)
@@ -218,11 +222,14 @@ Join the `spoken` lines with a blank line between them. In COMPOSIO_REMOTE_WORKB
 ```python
 import base64, requests
 res, err = run_composio_tool("ELEVENLABS_TEXT_TO_SPEECH", {"voice_id": VOICE_ID, "text": TEXT, "model_id": "eleven_multilingual_v2",
-    "voice_settings": {"stability": 0.5, "similarity_boost": 0.56, "style": 0.0, "speed": 1.0}}, account=ELEVEN_ACCOUNT)
+    "voice_settings": {"stability": 0.32, "similarity_boost": 0.56, "style": 0.4, "use_speaker_boost": True, "speed": 1.0}},
+    account=ELEVEN_ACCOUNT)
 b = requests.get(res["data"]["file"]["s3url"], timeout=60).content
 r, e = proxy_execute("PUT", f"/repos/qixings/sirahshorts-media/contents/episodes/{SLUG}/vo.mp3", "github",
     body={"message": f"Voice for {SLUG}", "content": base64.b64encode(b).decode()})
 ```
+These are the warmer settings from 21 Dec (was stability 0.5, style 0). Always use state.elevenlabs.voice_settings if it
+differs from this line; Rony may pick another option.
 Then `git pull` (or `git fetch --depth 1 origin main && git reset --hard origin/main` before you have local changes)
 so `episodes/<slug>/vo.mp3` is on disk.
 - If ElevenLabs answers 401, 402, "quota", "credits" or "payment": send 🚨 "ElevenLabs credits are used up (or the key
