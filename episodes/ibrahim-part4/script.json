@@ -1,0 +1,115 @@
+{
+ "title": "Ibrahim, Part 4: The King Who Argued",
+ "fact_notes": [
+  "Qur'an Al-Baqarah 2:258 (Saheeh International via api.quran.com, fetched locally 2026-12-22); teaser 2:260.",
+  "Line 1: 2:258, hook (both statements are in the verse). Line 2: 'argued with Abraham about his Lord because Allah had given him kingship'. Lines 3-6: direct quotes. Line 7: 'the disbeliever was overwhelmed [by astonishment]'. Line 8: kingship given by Allah, and Allah brings up the sun. Line 10: 2:260.",
+  "Not claimed: the name Namrud (tafsir only), the two prisoners story (tafsir only), where or when they met. No person drawn: Ibrahim (AS) is a glowing light only; the king is shown only by a palace, an empty throne and a crown."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A king told Ibrahim: \"I give life and cause death.\" Then Ibrahim spoke of the sun.",
+     "spoken": "A king told Ibraaheem: \"I give life, and cause death.\" Then Ibraaheem spoke of the sun.",
+     "tone": [
+      "tense"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "Allah had given this man kingship, so he argued with Ibrahim about his Lord.",
+     "spoken": "Allah had given this man kingship, so he argued with Ibraaheem about his Lord.",
+     "tone": [
+      "serious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "Ibrahim said: \"My Lord is the one who gives life and causes death.\"",
+     "spoken": "Ibraaheem said: \"My Lord is the one who gives life and causes death.\"",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "The king answered: \"I give life and cause death.\"",
+     "spoken": "The king answered: \"I give life, and cause death.\"",
+     "tone": [
+      "firm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "Ibrahim said: \"Indeed, Allah brings up the sun from the east.",
+     "spoken": "Ibraaheem said: \"Indeed, Allah brings up the sun from the east.",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "So bring it up from the west.\"",
+     "spoken": "So bring it up from the west.\"",
+     "tone": [
+      "firm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "And the disbeliever was overwhelmed, astonished.",
+     "spoken": "And the disbeliever was overwhelmed, astonished.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "He had been given a kingdom. But it is Allah who brings up the sun.",
+     "spoken": "He had been given a kingdom. But it is Allah who brings up the sun.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "Next, Ibrahim asks: \"My Lord, show me how You give life to the dead.\" Follow for Part 5.",
+     "spoken": "Next, Ibraaheem asks: \"My Lord, show me how You give life to the dead.\" Follow for Part Five.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ],
+ "voice_note": "vo.mp3 also holds a line 9 ('And Allah does not guide the wrongdoing people.', end of 2:258) between lines 8 and 10; it was cut from the edit to keep the film under 60 s. Inner pauses trimmed to 0.26 s, tempo 1.1095."
+}
