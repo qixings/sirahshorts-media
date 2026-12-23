@@ -1,0 +1,127 @@
+{
+ "title": "Sirah Shorts Special: Is He in Debt?",
+ "kind": "special",
+ "fact_notes": [
+  "Sahih al-Bukhari 2289 (Salama ibn al-Akwa), 2295 (shorter version) and 2298 (Abu Hurayra), fetched locally from fawazahmed0/hadith-api on 2026-12-23. Teaser: Qur'an 2:260 (four birds).",
+  "Lines 1-7: 2289, in its order (no debt: led the prayer; debt with three dinars left: led the prayer; three dinars owed and nothing left: 'Then pray for your companion'; Abu Qatada: 'Lead his funeral prayer, and I will pay his debt'; so he led the prayer). The question about wealth left by the first man is left out for length.",
+  "Line 8: 2298, 'When Allah made the Prophet wealthy through conquests, he said ... if a Muslim dies while in debt, I am responsible for the repayment of his debt'. Included so the story is not left as if the first practice was the final one. No ruling is stated.",
+  "Line 9 is a reflection, not a claim. No one is shown, not even as light: only a lamp, a scale, coins, a purse, a debt note, palms, houses, the mosque and the sky. No body, bier or grave is shown."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "\"Is he in debt?\" The Prophet, peace be upon him, asked this before a funeral prayer.",
+     "spoken": "\"Is he in debt?\" The Prophet, peace be upon him, asked this before a funeral prayer.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "A man had died. He owed nothing, so the Prophet led his prayer.",
+     "spoken": "A man had died. He owed nothing... so the Prophet led his prayer.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "A second man had a debt, but he had left three dinars. The Prophet led his prayer too.",
+     "spoken": "A second man had a debt, but he had left three dinaars. The Prophet led his prayer too.",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "Then came a third. He owed three dinars, and he had left nothing.",
+     "spoken": "Then came a third. He owed three dinaars, and he had left nothing.",
+     "tone": [
+      "serious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "The Prophet said: \"Then pray for your companion.\"",
+     "spoken": "The Prophet said: \"Then pray for your companion.\"",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "Abu Qatada spoke up: \"Lead his funeral prayer, and I will pay his debt.\"",
+     "spoken": "Aboo Qataada spoke up: \"Lead his funeral prayer, and I will pay his debt.\"",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "So the Prophet led the prayer.",
+     "spoken": "So... the Prophet led the prayer.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "Later, when Allah gave him wealth, he said: \"If a Muslim dies while in debt, I am responsible for the repayment.\"",
+     "spoken": "Later, when Allah gave him wealth, he said: \"If a Muslim dies while in debt, I am responsible for the repayment.\"",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "Is there a debt you still need to repay?",
+     "spoken": "Is there a debt you still need to repay?",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "Next, Prophet Ibrahim and the four birds. Follow for Part 5.",
+     "spoken": "Next, Prophet Ibraaheem and the four birds. Follow for Part Five.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
