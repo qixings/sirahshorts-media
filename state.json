@@ -1389,6 +1389,45 @@
       "wa_text": "A king claimed he gives life and causes death. Then Ibrahim spoke of the sun 👑\n\nProphet Ibrahim (AS), Part 4: The King Who Argued\n📖 Surah Al-Baqarah 2:258",
       "fact_notes": "Qur'an Al-Baqarah 2:258 (Saheeh International via api.quran.com, fetched locally 2026-12-22); teaser 2:260. Line 1: 2:258, hook (both statements are in the verse). Line 2: 'argued with Abraham about his Lord because Allah had given him kingship'. Lines 3-6: direct quotes. Line 7: 'the disbeliever was overwhelmed [by astonishment]'. Line 8: kingship given by Allah, and Allah brings up the sun. Line 10: 2:260. Not claimed: the name Namrud (tafsir only), the two prisoners story (tafsir only), where or when they met. No person drawn: Ibrahim (AS) is a glowing light only; the king is shown only by a palace, an empty throne and a crown.",
       "note": "Made by the daily run 2026-12-22, first episode with the eleven_v3 voice. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 59.7s, so the IG Story should fit. First v3 take was 112s, second 91s: v3 leaves 1 to 2s pauses inside lines, so inner pauses were trimmed to 0.26s and tempo set to 1.1095; one line (end of 2:258) cut. git push refused: rendered and checked locally at 1080p, re-rendered in the Composio workbench (script, paint file and timing.json identical by sha256) and committed via GitHub API at 720p (3.3 MB)."
+    },
+    {
+      "n": 35,
+      "kind": "special",
+      "prophet": null,
+      "part": null,
+      "title": "Is He in Debt?",
+      "slug": "special-is-he-in-debt",
+      "refs": "Sahih al-Bukhari 2289, 2295, 2298",
+      "video": "videos/special-is-he-in-debt.mp4",
+      "date": "2026-12-24",
+      "time_ist": "20:00",
+      "status": "scheduled",
+      "fb_video_id": "1128599336888693",
+      "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
+      "style": "painted (engine)",
+      "duration_s": 59.1,
+      "ig_caption": "“Is he in debt?” One question the Prophet ﷺ asked before a funeral prayer ⚖️\n\nSirah Shorts Special: Is He in Debt?\nA man died owing three dinars and leaving nothing, until Abu Qatada said: I will pay his debt.\n📖 Source: Sahih al-Bukhari 2289, 2298\n\nSave this as a reminder.\nNew here? Start with Prophet Ibrahim (AS) Part 1 on our profile.\nFollow @sirahshorts for Ibrahim Part 5 🕊️\n\n#Seerah #Hadith #IslamicHistory #IslamicStories #Islam",
+      "fb_caption": "“Is he in debt?” One question the Prophet ﷺ asked before a funeral prayer ⚖️\n\nSirah Shorts Special: Is He in Debt?\nA man died owing three dinars and leaving nothing, until Abu Qatada said: I will pay his debt.\n📖 Source: Sahih al-Bukhari 2289, 2298\n\nSave this as a reminder.\nNew here? Start with Prophet Ibrahim (AS) Part 1 on our Page.\nFollow Sirah Shorts for Ibrahim Part 5 🕊️\n\n#Seerah #Hadith #IslamicHistory #IslamicStories #Islam",
+      "hook": "“Is he in debt?” One question the Prophet ﷺ asked before a funeral prayer ⚖️",
+      "yt_title": "Is He in Debt? ⚖️ The Prophet's Question | Sirah Shorts Special #Shorts",
+      "yt_tags": [
+        "Sirah Shorts Special",
+        "Is he in debt hadith",
+        "Abu Qatada",
+        "Debt in Islam",
+        "Sahih Bukhari",
+        "Hadith stories",
+        "Sahaba stories",
+        "Seerah stories",
+        "Islamic shorts",
+        "Islamic history"
+      ],
+      "yt_description_note": "Special: no prophet playlist. Use the caption as description with #Shorts first among the hashtags and the line 'Out of respect, no Prophet or person is shown.' Skip YOUTUBE_ADD_VIDEO_TO_PLAYLIST.",
+      "pin_title": "Sirah Shorts Special: Is He in Debt?",
+      "pin_description": "“Is he in debt?” One question the Prophet ﷺ asked before a funeral prayer. A man died owing three dinars and leaving nothing, until Abu Qatada said: I will pay his debt. Source: Sahih al-Bukhari 2289, 2298. #Seerah #Hadith #IslamicStories #Islam",
+      "wa_text": "“Is he in debt?” One question the Prophet ﷺ asked before a funeral prayer ⚖️\n\nSirah Shorts Special: Is He in Debt?\n📖 Source: Sahih al-Bukhari 2289, 2298",
+      "fact_notes": "Bukhari 2289, 2295 and 2298 fetched locally from fawazahmed0/hadith-api on 2026-12-23 and checked line by line (see episodes/special-is-he-in-debt/script.json). 2298 is included so the story does not end on the first practice; no ruling is stated. No one is shown, not even as light; no body or grave is shown.",
+      "note": "Made by the daily run 2026-12-23. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Inner pauses trimmed to 0.30s, tempo 1.0415 (episodes/special-is-he-in-debt/prep_audio.sh). git push refused: checked locally at 1080p, re-rendered in the Composio workbench (sources and timing.json identical by sha256), committed via GitHub API at 720p (3.4 MB)."
     }
   ],
   "plan": [
@@ -6736,6 +6775,201 @@
       "comments": 0,
       "shares": 0,
       "saved": 1
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "ibrahim-part3",
+      "ig_media_id": "17918561322475084",
+      "views": 93,
+      "reach": 80,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "special-well-of-rumah",
+      "ig_media_id": "17903757981397716",
+      "views": 141,
+      "reach": 124,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "ibrahim-part2",
+      "ig_media_id": "18140630758662645",
+      "views": 166,
+      "reach": 148,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "saved": 2
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "ibrahim-part1",
+      "ig_media_id": "18173276596479597",
+      "views": 161,
+      "reach": 140,
+      "likes": 7,
+      "comments": 1,
+      "shares": 0,
+      "saved": 2
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "nuh-part2",
+      "ig_media_id": "18409047724202973",
+      "views": 132,
+      "reach": 107,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "special-thirsty-dog",
+      "ig_media_id": "18069380534653489",
+      "views": 132,
+      "reach": 111,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "nuh-part1",
+      "ig_media_id": "17878923780638851",
+      "views": 122,
+      "reach": 103,
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "yusuf-part10",
+      "ig_media_id": "18234148984336547",
+      "views": 98,
+      "reach": 80,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "yusuf-part9",
+      "ig_media_id": "18084690332751294",
+      "views": 154,
+      "reach": 134,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "special-fatimah-stood-up",
+      "ig_media_id": "17918245467578826",
+      "views": 458,
+      "reach": 413,
+      "likes": 16,
+      "comments": 0,
+      "shares": 0,
+      "saved": 4
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "yusuf-part8",
+      "ig_media_id": "17895874155454305",
+      "views": 320,
+      "reach": 299,
+      "likes": 17,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "yusuf-part7",
+      "ig_media_id": "18138056948511195",
+      "views": 134,
+      "reach": 110,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "saved": 2
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "ig_followers": 26,
+      "yt_views": "unavailable",
+      "yt_subscribers": "unavailable",
+      "episode": "yusuf-part6",
+      "ig_media_id": "18098396012168274",
+      "views": 115,
+      "reach": 102,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "saved": 0
     }
   ],
   "paused": false,
@@ -6876,6 +7110,10 @@
       {
         "date": "2026-12-22",
         "result": "Gmail check skipped: no creators contacted yet."
+      },
+      {
+        "date": "2026-12-23",
+        "result": "Gmail check skipped: no creators contacted yet."
       }
     ]
   },
@@ -6972,13 +7210,16 @@
       },
       {
         "title": "Is He in Debt?",
-        "status": "accepted",
+        "status": "made",
         "parts": 1,
         "sources": [
-          "Sahih al-Bukhari 2289"
+          "Sahih al-Bukhari 2289",
+          "Sahih al-Bukhari 2295",
+          "Sahih al-Bukhari 2298"
         ],
         "beats": "A funeral is brought; the Prophet ﷺ asks: is he in debt? Three dinars, nothing left behind; he says pray over your companion; Abu Qatada says I will pay his debt, and he leads the prayer. Show only coins, a lamp and a doorway; no person or body.",
-        "trend_signal": "@officialmnn reel on this hadith, 28.8K views, 24x median (Nov 2026)"
+        "trend_signal": "@officialmnn reel on this hadith, 28.8K views, 24x median (Nov 2026)",
+        "episode": "special-is-he-in-debt"
       },
       {
         "title": "The Last Man to Enter Paradise",
@@ -7161,6 +7402,10 @@
       {
         "date": "2026-12-19",
         "note": "Special 'Uthman and the Well of Rumah' made for 20 Dec. Next special due 24 Dec: 'Is He in Debt?' (first accepted idea left)."
+      },
+      {
+        "date": "2026-12-23",
+        "note": "Special 'Is He in Debt?' made for 24 Dec. Next special due 28 Dec: 'The Last Man to Enter Paradise' (first accepted idea left)."
       }
     ]
   },
@@ -7225,7 +7470,7 @@
       "UgzZuEyY1EAfnGptX594AaABAg"
     ],
     "replied": 12,
-    "note": "2026-11-20: FB reply failed (#3 page access token needed for comments via API); FB comment marked seen. 2026-11-21: 5 replies (2 IG, 3 YT); FB reply failed again (page token), FB comment marked seen; YT spam comment ignored. 2026-11-22: 1 IG reply (Part 4); FB comments read with Page token, none new; YT skipped (quota exceeded). 2026-11-23: no new comments on IG/FB/YT (3 of 4 YT comment-thread calls returned 403 forbidden, 1 empty). 2026-11-24: 1 IG reply (Part 6 hearts); FB none new; YT Part 4/5 comment threads 403, Part 6 empty. 2026-11-25: 1 YT reply (Part 5 hearts); IG/FB none new. 2026-11-26: no new comments on IG/FB; YT comments for Part 7 none, Part 6 forbidden; YT stats quota exceeded. 2026-11-27: no new comments on IG/FB (special, Part 7); YT comment threads 403 forbidden; YT stats quota exceeded. 2026-11-28: 1 IG reply (Part 8 hearts); FB none new; YT reply to a heart comment on the special failed (quota exceeded), left unseen to retry; Part 7 YT comments 403. 2026-11-28 11:30 run: no new IG/FB comments; YT reply to the special heart comment failed again (quota exceeded), left unseen to retry; Part 8 YT comments 403. 2026-11-29 11:30 run: no new IG/FB comments; YT comment threads 403 (quota). 2026-12-01: no new comments on IG/FB (Part 9, Part 10, palm trunk, Part 11 FB); YT quota exceeded (stats, comments, musa-5-9 playlist+thumbnail still pending). 2026-12-02: no new comments on IG/FB (Part 10, palm trunk, Part 11); YT comment threads 403. 2026-12-03: no new comments on IG/FB (Yusuf 1, Musa 11, palm trunk, Musa 10); YT quota exceeded: one new YT comment thread on Musa Part 10 (Ugybtn6uMoWgVg0Si8x4AaABAg) could not be read, left unseen to retry. 2026-12-04: 1 IG reply (Yusuf Part 2 heart); FB none new; YT comments skipped (quota exceeded). 2026-12-05: no new IG/FB comments (trench special, Yusuf 1-2, Yusuf 3 FB); YT quota exceeded (stats, comments): kind-words thread Ugybtn6uMoWgVg0Si8x4AaABAg on Musa Part 10 and thread UgwmPX3pG7VfhMVMScN4AaABAg (not readable) left unseen to retry. 2026-12-06: no new IG/FB comments (Yusuf 2-4, trench special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-09: no new IG/FB comments (Yusuf 4-5, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-10: no new IG/FB comments (Yusuf 5-6, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-12: no new IG/FB comments (Yusuf 6-8); YT quota exceeded (stats); Yusuf 6-7 YT comment threads 403, Part 8 none; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-13: no new IG/FB comments (Yusuf 7-8, Fatimah special); YT quota exceeded (stats) and comment threads 403; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-14: no new IG/FB comments (Yusuf 8-9, Fatimah special, Yusuf 10 FB); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-16: no new IG/FB comments (Nuh 1, Yusuf 9-10); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-17: no new IG/FB comments (Yusuf 10, Nuh 1, thirsty dog); YT channel videos and comment threads 403 (quota); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-18: no new comments on IG (all 0) or FB (Nuh 1-2, thirsty dog); YT Nuh Part 2 none, others 403. 2026-12-19: no new comments on IG (all 0), FB (Ibrahim 1-2, Nuh 2, thirsty dog) or YT (Ibrahim 1, Nuh 2, thirsty dog). 2026-12-20: 1 new IG comment on Ibrahim Part 1 ('The man that recited at the Stars from an island'), unclear group, not replied, sent to Rony. FB none new. YT skipped (quotaExceeded). 2026-12-22: no new IG/FB comments. YT Ibrahim Part 2: anti-Islam debate comment ignored (UgzZuEyY1EAfnGptX594AaABAg, marked seen); kind-words comment UgzmSTPnRON363qydn54AaABAg reply failed (quotaExceeded), left unseen to retry. YT Ibrahim Part 1 and 3 threads 403."
+    "note": "2026-11-20: FB reply failed (#3 page access token needed for comments via API); FB comment marked seen. 2026-11-21: 5 replies (2 IG, 3 YT); FB reply failed again (page token), FB comment marked seen; YT spam comment ignored. 2026-11-22: 1 IG reply (Part 4); FB comments read with Page token, none new; YT skipped (quota exceeded). 2026-11-23: no new comments on IG/FB/YT (3 of 4 YT comment-thread calls returned 403 forbidden, 1 empty). 2026-11-24: 1 IG reply (Part 6 hearts); FB none new; YT Part 4/5 comment threads 403, Part 6 empty. 2026-11-25: 1 YT reply (Part 5 hearts); IG/FB none new. 2026-11-26: no new comments on IG/FB; YT comments for Part 7 none, Part 6 forbidden; YT stats quota exceeded. 2026-11-27: no new comments on IG/FB (special, Part 7); YT comment threads 403 forbidden; YT stats quota exceeded. 2026-11-28: 1 IG reply (Part 8 hearts); FB none new; YT reply to a heart comment on the special failed (quota exceeded), left unseen to retry; Part 7 YT comments 403. 2026-11-28 11:30 run: no new IG/FB comments; YT reply to the special heart comment failed again (quota exceeded), left unseen to retry; Part 8 YT comments 403. 2026-11-29 11:30 run: no new IG/FB comments; YT comment threads 403 (quota). 2026-12-01: no new comments on IG/FB (Part 9, Part 10, palm trunk, Part 11 FB); YT quota exceeded (stats, comments, musa-5-9 playlist+thumbnail still pending). 2026-12-02: no new comments on IG/FB (Part 10, palm trunk, Part 11); YT comment threads 403. 2026-12-03: no new comments on IG/FB (Yusuf 1, Musa 11, palm trunk, Musa 10); YT quota exceeded: one new YT comment thread on Musa Part 10 (Ugybtn6uMoWgVg0Si8x4AaABAg) could not be read, left unseen to retry. 2026-12-04: 1 IG reply (Yusuf Part 2 heart); FB none new; YT comments skipped (quota exceeded). 2026-12-05: no new IG/FB comments (trench special, Yusuf 1-2, Yusuf 3 FB); YT quota exceeded (stats, comments): kind-words thread Ugybtn6uMoWgVg0Si8x4AaABAg on Musa Part 10 and thread UgwmPX3pG7VfhMVMScN4AaABAg (not readable) left unseen to retry. 2026-12-06: no new IG/FB comments (Yusuf 2-4, trench special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-09: no new IG/FB comments (Yusuf 4-5, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-10: no new IG/FB comments (Yusuf 5-6, Asiya special); YT quota exceeded (stats, comments): threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-12: no new IG/FB comments (Yusuf 6-8); YT quota exceeded (stats); Yusuf 6-7 YT comment threads 403, Part 8 none; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-13: no new IG/FB comments (Yusuf 7-8, Fatimah special); YT quota exceeded (stats) and comment threads 403; threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-14: no new IG/FB comments (Yusuf 8-9, Fatimah special, Yusuf 10 FB); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-16: no new IG/FB comments (Nuh 1, Yusuf 9-10); YT quota exceeded (stats, videos); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-17: no new IG/FB comments (Yusuf 10, Nuh 1, thirsty dog); YT channel videos and comment threads 403 (quota); threads Ugybtn6uMoWgVg0Si8x4AaABAg and UgwmPX3pG7VfhMVMScN4AaABAg still left unseen to retry. 2026-12-18: no new comments on IG (all 0) or FB (Nuh 1-2, thirsty dog); YT Nuh Part 2 none, others 403. 2026-12-19: no new comments on IG (all 0), FB (Ibrahim 1-2, Nuh 2, thirsty dog) or YT (Ibrahim 1, Nuh 2, thirsty dog). 2026-12-20: 1 new IG comment on Ibrahim Part 1 ('The man that recited at the Stars from an island'), unclear group, not replied, sent to Rony. FB none new. YT skipped (quotaExceeded). 2026-12-22: no new IG/FB comments. YT Ibrahim Part 2: anti-Islam debate comment ignored (UgzZuEyY1EAfnGptX594AaABAg, marked seen); kind-words comment UgzmSTPnRON363qydn54AaABAg reply failed (quotaExceeded), left unseen to retry. YT Ibrahim Part 1 and 3 threads 403. 2026-12-23: no new IG/FB comments (Ibrahim 1-3, Rumah); YT skipped (quotaExceeded), UgzmSTPnRON363qydn54AaABAg still left unseen to retry."
   },
   "office": {
     "artifact_slug": "6e86d0a9-1391-41b0-aa5a-27e3f682bd8f",
@@ -7466,6 +7711,11 @@
       "date": "2026-12-22",
       "time_ist": "05:01",
       "note": "All connections active; no Telegram messages; IG 26 followers; YouTube API quotaExceeded (stats, comment reply). ibrahim-part3 confirmed live on IG and FB. Made ibrahim-part4 'The King Who Argued' (2:258, 59.7s, eleven_v3) for 23 Dec 20:00, FB scheduled (1641001227831112). No episode for 22 Dec (none was scheduled and runs never schedule for today). git push refused (repo not authorized for this scheduled task; add_repo not available); everything committed via GitHub API. Workbench tips: about 1 GB RAM, so caption at 720p with one worker; it pauses between calls; the API file limit is about 3.5 MB raw. Next special due 24 Dec: 'Is He in Debt?'."
+    },
+    {
+      "date": "2026-12-23",
+      "time_ist": "05:01",
+      "note": "All connections active; no Telegram messages; IG 26 followers; YouTube API quotaExceeded (stats, comments). ibrahim-part4 scheduled for tonight. Made special-is-he-in-debt (59.1s) for 24 Dec 20:00, FB scheduled (1128599336888693). git push refused (repo not authorized for this scheduled task, and a run cannot add it); everything committed via GitHub API. Workbench: a 720p re-render takes about 7 min in resumable 90-frame segments, captions 5 min, logo 3 min, then a 2-pass 345k encode to stay under 3.5 MB. Next in plan: Ibrahim Part 5 'Four Birds' for 25 Dec."
     }
   ],
   "long_videos_pending": {
