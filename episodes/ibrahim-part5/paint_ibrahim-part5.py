@@ -12,6 +12,13 @@ BIRDS = [(214, 120, 84), (92, 150, 190), (232, 196, 110), (150, 176, 120)]   # f
 HILLS = [(150, 1190, 460, 250), (400, 1090, 420, 230), (690, 1120, 440, 260), (940, 1200, 460, 280)]  # x, top, w, h
 
 
+_big = bigtext
+
+
+def bigtext(c, t, t0, t1, l1, l2, c1=CREAM, c2=GOLD, s1=110, s2=140):
+    _big(c, t, t0, t1, l1, l2, c1, c2, min(s1, 100), min(s2, 168))       # keeps clear of the verse label above
+
+
 # ------------------------------------------------------------- pieces
 def flyer(c, x, y, s, t, ph, rgb, face=1, a=1.0, rate=9):
     """A flying bird: body, tail, head and two flapping wings."""
@@ -50,16 +57,16 @@ def percher(c, x, base, s, t, ph, rgb, face=1, a=1.0):
 
 
 def bundle(c, x, base, s, t, a=1.0, glow=0.6):
-    """A small covered cloth bundle: one portion. Nothing graphic."""
-    radial(c, x, base - 30 * s, 150 * s, (255, 214, 140), 0.45 * glow * a)
-    p = skia.Path(); p.moveTo(x - 52 * s, base); p.cubicTo(x - 62 * s, base - 46 * s, x - 24 * s, base - 58 * s, x, base - 62 * s)
-    p.cubicTo(x + 24 * s, base - 58 * s, x + 62 * s, base - 46 * s, x + 52 * s, base); p.close()
-    c.drawPath(p, P((222, 200, 164), a))
-    for dx in (-22, 4, 26):
-        c.drawLine(x + dx * 0.3 * s, base - 58 * s, x + dx * s, base - 8 * s, P((160, 134, 100), 0.6 * a, stroke=3 * s))
-    for sd in (-1, 1):
-        k = skia.Path(); k.moveTo(x, base - 60 * s); k.lineTo(x + sd * 30 * s, base - 88 * s); k.lineTo(x + sd * 12 * s, base - 58 * s); k.close()
-        c.drawPath(k, P((238, 220, 186), a))
+    """A small woven basket covered with a cloth: one portion. Nothing graphic."""
+    radial(c, x, base - 40 * s, 170 * s, (255, 220, 150), 0.5 * glow * a)
+    b = skia.Path(); b.moveTo(x - 58 * s, base - 50 * s); b.quadTo(x - 50 * s, base, x - 34 * s, base + 4 * s); b.lineTo(x + 34 * s, base + 4 * s)
+    b.quadTo(x + 50 * s, base, x + 58 * s, base - 50 * s); b.close()
+    c.drawPath(b, P((150, 98, 54), a))
+    for k in range(3):
+        c.drawLine(x - (52 - 6 * k) * s, base - (36 - 14 * k) * s, x + (52 - 6 * k) * s, base - (36 - 14 * k) * s, P((206, 152, 92), 0.8 * a, stroke=4 * s))
+    q = skia.Path(); q.moveTo(x - 66 * s, base - 46 * s); q.cubicTo(x - 50 * s, base - 88 * s, x + 50 * s, base - 88 * s, x + 66 * s, base - 46 * s)
+    q.lineTo(x + 36 * s, base - 30 * s); q.lineTo(x + 8 * s, base - 46 * s); q.lineTo(x - 24 * s, base - 28 * s); q.close()
+    c.drawPath(q, P((244, 232, 206), a))
 
 
 def rings(c, x, y, t, t0, a=1.0, rgb=(255, 226, 160), rmax=900):
@@ -77,7 +84,7 @@ def hills(c, rgb1, rgb2, put=(0, 0, 0, 0), t=0.0, glow=0.6, s=0.8):
     for k in (1, 2, 0, 3):
         x, top, w, h = HILLS[k]
         rgb = rgb1 if k in (1, 2) else rgb2
-        hilltop(c, x, 1660, w * 1.45, 1660 - top, rgb)
+        hilltop(c, x, 1800, w * 1.55, 1800 - top, rgb)
         if put[k] > 0:
             bundle(c, x, top + 14 - 90 * (1 - ease(put[k])), s, t, ease(put[k]), glow)
 
@@ -120,7 +127,7 @@ def s2_believed(c, t, u):
     c.restore()
     c.save(); cam(c, 1.03 + 0.14 * ease(u), 0, 30 * u, 1.0)
     ground(c, 1460, (46, 38, 62), (12, 10, 20))
-    hilltop(c, 540, 1820, 1000, 380, (30, 26, 46))
+    hilltop(c, 540, 2060, 1500, 620, (30, 26, 46))
     rays(c, 540, 1430, 1.1 * g + 0.15 * math.sin(t * 2), t)
     light(c, 540, 1420, 54, t, 1.05 + 0.35 * clamp((t - L[3]) / 1.5))
     motes(c, t, (230, 226, 255), a=0.45)
@@ -167,7 +174,7 @@ def s4_birds(c, t, u):
     palm(c, 1010, 1560, 420, (70, 74, 56), t, 1)
     light(c, 540, 1500, 62, t, 1.2)
     for j, (x1, y1, s) in enumerate(((190, 1600, 1.15), (380, 1690, 1.3), (720, 1690, 1.3), (900, 1600, 1.15))):
-        ta = tf - 0.9 + j * 0.32; q = ease(clamp((t - ta) / 1.3)); fc = 1 if x1 < 540 else -1
+        ta = tf - 1.9 + j * 0.5; q = ease(clamp((t - ta) / 1.3)); fc = 1 if x1 < 540 else -1
         if q < 1:
             x0, y0 = (-260, 820 + 60 * j) if x1 < 540 else (W + 260, 820 + 30 * j)
             flyer(c, x0 + (x1 - x0) * q, y0 + (y1 - 70 - y0) * q, s, t, j * 1.6, BIRDS[j], fc, rate=12)
@@ -214,7 +221,7 @@ def s6_silence(c, t, u):
         c.restore()
         fx = 60 * math.sin(t * 0.3 + d)
         c.drawOval(skia.Rect.MakeLTRB(-200 + fx, y + 60, W + 200 + fx, y + 200), P((190, 186, 214), 0.16, blur=40))   # mist
-    ground(c, 1640, (34, 30, 52), (10, 8, 16))
+    ground(c, 1640, (52, 46, 76), (14, 12, 24))
     light(c, 540, 1690, 48, t, 1.1)
     motes(c, t, (220, 220, 250), a=0.4)
     lin(c, (0, 180, W, 820), DIM)
@@ -243,7 +250,7 @@ def s7_haste(c, t, u):
         x0, y0 = HILLS[j][0], HILLS[j][1] - 20
         q = clamp((t - tw + 0.1 - j * 0.12) / 2.1); q = q * q * (2.2 - 1.2 * q)
         sd = -1 if x0 < 540 else 1
-        x1, y1 = lx + sd * (170 + 90 * (j in (0, 3))), ly - 110 - 90 * (j in (1, 2))
+        x1, y1 = lx + sd * (190 + 150 * (j in (0, 3))), ly - 60 - 210 * (j in (1, 2))
         bx = x0 + (x1 - x0) * q + 90 * sd * math.sin(math.pi * q); by = y0 + (y1 - y0) * q - 120 * math.sin(math.pi * q) + 12 * math.sin(t * 3 + j)
         s = 0.55 + 0.65 * q
         if 0 < q < 1:                                                          # streaks of haste
@@ -281,7 +288,7 @@ def s8_next(c, t, u):
     c.save(); cam(c, 1.03 + 0.12 * ease(u), 0, 25 * u, 1.0)
     ground(c, 1480, (52, 42, 66), (12, 10, 20))
     tent(c, 640, 1620, 1.15, t)
-    light(c, 250, 1590, 50, t, 1.15)
+    light(c, 190, 1610, 50, t, 1.15)
     for j in range(9):                                                         # a drift of dream light rising into the stars
         q = (t * 0.12 + j / 9) % 1.0
         c.drawCircle(270 + 330 * q + 50 * math.sin(6 * q + j), 1500 - 560 * q, 16 * (1 - q) + 5, P((214, 220, 255), 0.55 * math.sin(math.pi * q), blur=7))
