@@ -1,0 +1,136 @@
+{
+ "title": "Ibrahim, Part 5: Four Birds",
+ "fact_notes": [
+  "Qur'an Al-Baqarah 2:260 (Saheeh International via api.quran.com, fetched locally 2026-12-24); teaser As-Saffat 37:102, 37:106.",
+  "Lines 1-3, 5-7, 9-10: direct quotes of 2:260. Line 4: 'Yes, but [I ask] only that my heart may be satisfied'. Line 8: restates 'put on each hill a portion of them'. Line 11: 37:102 (the dream) and 37:106 (the clear trial).",
+  "Not claimed: slaughtering (bracketed gloss, not in the Arabic text), the kinds of birds, the number of hills (tafsir only). The verse gives the command and the promise 'they will come to you in haste', so the narration does not add a scene after it. No person drawn: Ibrahim (AS) is a glowing light only; the portions are shown as small covered bundles, nothing graphic."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Ibrahim asked: \"My Lord, show me how You give life to the dead.\"",
+     "spoken": "Ibraaheem asked: \"My Lord, show me how You give life to the dead.\"",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "Allah said: \"Have you not believed?\"",
+     "spoken": "Allah said: \"Have you not believed?\"",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "He said: \"Yes, but only that my heart may be satisfied.\"",
+     "spoken": "He said: \"Yes... but only that my heart may be satisfied.\"",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "He already believed. He was asking for a heart at rest.",
+     "spoken": "He already believed. He was asking, for a heart at rest.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "So Allah told him: \"Take four birds, and commit them to yourself.",
+     "spoken": "So Allah told him: \"Take four birds, and commit them to yourself.",
+     "tone": [
+      "serious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "Then put a portion of them on each hill.",
+     "spoken": "Then put a portion of them on each hill.",
+     "tone": [
+      "serious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "Then call them.\"",
+     "spoken": "Then... call them.\"",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "A portion here, a portion there, hill after hill. What could answer a call?",
+     "spoken": "A portion here, a portion there, hill after hill. What could answer a call?",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "Allah said: \"They will come to you in haste.",
+     "spoken": "Allah said: \"They will come to you in haste.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "And know that Allah is Exalted in Might, and Wise.\"",
+     "spoken": "And know that Allah is Exalted in Might, and Wise.\"",
+     "tone": [
+      "firm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "Next, Ibrahim sees a dream, and it will test him and his son. Follow for Part 6.",
+     "spoken": "Next, Ibraaheem sees a dream... and it will test him, and his son. Follow for Part Six.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
