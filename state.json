@@ -1363,7 +1363,7 @@
       "video": "videos/ibrahim-part4.mp4",
       "date": "2026-12-23",
       "time_ist": "20:00",
-      "status": "scheduled",
+      "status": "posted",
       "fb_video_id": "1641001227831112",
       "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
       "style": "painted (engine)",
@@ -1388,7 +1388,14 @@
       "pin_description": "A king claimed he gives life and causes death. Then Ibrahim spoke of the sun. A man given kingship argued with Ibrahim about his Lord, until one answer about the sunrise left him overwhelmed. Surah Al-Baqarah 2:258. #ProphetIbrahim #StoriesOfTheProphets #QuranStories #Islam",
       "wa_text": "A king claimed he gives life and causes death. Then Ibrahim spoke of the sun 👑\n\nProphet Ibrahim (AS), Part 4: The King Who Argued\n📖 Surah Al-Baqarah 2:258",
       "fact_notes": "Qur'an Al-Baqarah 2:258 (Saheeh International via api.quran.com, fetched locally 2026-12-22); teaser 2:260. Line 1: 2:258, hook (both statements are in the verse). Line 2: 'argued with Abraham about his Lord because Allah had given him kingship'. Lines 3-6: direct quotes. Line 7: 'the disbeliever was overwhelmed [by astonishment]'. Line 8: kingship given by Allah, and Allah brings up the sun. Line 10: 2:260. Not claimed: the name Namrud (tafsir only), the two prisoners story (tafsir only), where or when they met. No person drawn: Ibrahim (AS) is a glowing light only; the king is shown only by a palace, an empty throne and a crown.",
-      "note": "Made by the daily run 2026-12-22, first episode with the eleven_v3 voice. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 59.7s, so the IG Story should fit. First v3 take was 112s, second 91s: v3 leaves 1 to 2s pauses inside lines, so inner pauses were trimmed to 0.26s and tempo set to 1.1095; one line (end of 2:258) cut. git push refused: rendered and checked locally at 1080p, re-rendered in the Composio workbench (script, paint file and timing.json identical by sha256) and committed via GitHub API at 720p (3.3 MB)."
+      "note": "Made by the daily run 2026-12-22, first episode with the eleven_v3 voice. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. 59.7s, so the IG Story should fit. First v3 take was 112s, second 91s: v3 leaves 1 to 2s pauses inside lines, so inner pauses were trimmed to 0.26s and tempo set to 1.1095; one line (end of 2:258) cut. git push refused: rendered and checked locally at 1080p, re-rendered in the Composio workbench (script, paint file and timing.json identical by sha256) and committed via GitHub API at 720p (3.3 MB).",
+      "ig_media_id": "17930760123204894",
+      "ig_permalink": "https://www.instagram.com/reel/DhS2zshIaa7/",
+      "ig_story_id": "18138145450690815",
+      "yt_video_id": "UmdrY_iweRE",
+      "pin_id": "228135537374760078",
+      "yt_playlist_added": true,
+      "posted_at": "2026-12-23T20:09+05:30"
     },
     {
       "n": 35,
