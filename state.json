@@ -1408,7 +1408,7 @@
       "video": "videos/special-is-he-in-debt.mp4",
       "date": "2026-12-24",
       "time_ist": "20:00",
-      "status": "scheduled",
+      "status": "posted",
       "fb_video_id": "1128599336888693",
       "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
       "style": "painted (engine)",
@@ -1434,7 +1434,15 @@
       "pin_description": "“Is he in debt?” One question the Prophet ﷺ asked before a funeral prayer. A man died owing three dinars and leaving nothing, until Abu Qatada said: I will pay his debt. Source: Sahih al-Bukhari 2289, 2298. #Seerah #Hadith #IslamicStories #Islam",
       "wa_text": "“Is he in debt?” One question the Prophet ﷺ asked before a funeral prayer ⚖️\n\nSirah Shorts Special: Is He in Debt?\n📖 Source: Sahih al-Bukhari 2289, 2298",
       "fact_notes": "Bukhari 2289, 2295 and 2298 fetched locally from fawazahmed0/hadith-api on 2026-12-23 and checked line by line (see episodes/special-is-he-in-debt/script.json). 2298 is included so the story does not end on the first practice; no ruling is stated. No one is shown, not even as light; no body or grave is shown.",
-      "note": "Made by the daily run 2026-12-23. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Inner pauses trimmed to 0.30s, tempo 1.0415 (episodes/special-is-he-in-debt/prep_audio.sh). git push refused: checked locally at 1080p, re-rendered in the Composio workbench (sources and timing.json identical by sha256), committed via GitHub API at 720p (3.4 MB)."
+      "note": "Made by the daily run 2026-12-23. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Inner pauses trimmed to 0.30s, tempo 1.0415 (episodes/special-is-he-in-debt/prep_audio.sh). git push refused: checked locally at 1080p, re-rendered in the Composio workbench (sources and timing.json identical by sha256), committed via GitHub API at 720p (3.4 MB).",
+      "ig_media_id": "18122548312992692",
+      "ig_permalink": "https://www.instagram.com/reel/DhVbnWkhk9h/",
+      "ig_story_id": "18487598005119534",
+      "yt_video_id": null,
+      "pin_id": null,
+      "yt_pending": true,
+      "pin_pending": true,
+      "post_notes": "8 PM poster 2026-12-24: IG Reel + Story live; YouTube quotaExceeded (yt_pending, special so no playlist); Pinterest skipped (needs YT id, pin_pending); Telegram LIVE + alert + WhatsApp post (IG link) sent. git push refused; committed via Composio GitHub."
     },
     {
       "n": 36,
