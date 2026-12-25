@@ -1,0 +1,136 @@
+{
+ "title": "Ibrahim, Part 7: Building the House",
+ "fact_notes": [
+  "Qur'an Al-Baqarah 2:125-129 (Saheeh International via api.quran.com) and Sahih al-Bukhari 3364 (fawazahmed0/hadith-api), both fetched locally 2026-12-26; teaser As-Saffat 37:140-142.",
+  "Lines 1-3: Bukhari 3364 (Allah has given me an order... to build a house here, pointing to a hillock higher than the land surrounding it; I will help you). Line 4: 2:127 and Bukhari 3364. Lines 5-6: Bukhari 3364. Lines 7-8: direct quote of 2:127, said by both while building in Bukhari 3364. Line 9: 2:128 (our descendants) and direct quote of 2:129. Line 10: 2:125. Line 11: 37:140 (laden ship), 37:142 (the fish).",
+  "Lines 1-3, 5 and 6 come from the hadith, not the Qur'an: the narration does not say the Qur'an mentions them, and the on-screen label and the caption name Sahih al-Bukhari 3364. Not claimed: that this happened after the dream, the size or shape of the first building, the origin of any stone. No person drawn: Ibrahim (AS) and Ismail (AS) are glowing lights only."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Ibrahim said to his son: \"Allah has ordered me to build a House here.\"",
+     "spoken": "Ibraaheem said to his son: \"Allah has ordered me... to build a House, here.\"",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "He was pointing to a hillock, higher than the land around it.",
+     "spoken": "He was pointing to a hillock, higher than the land around it.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "Ismail answered: \"I will help you.\"",
+     "spoken": "Ismaeel answered: \"I will help you.\"",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "Together, they raised the foundations of the House.",
+     "spoken": "Together, they raised the foundations of the House.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "Ismail brought the stones, and Ibrahim was building.",
+     "spoken": "Ismaeel brought the stones, and Ibraaheem was building.",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "When the walls became high, Ibrahim stood on a stone and carried on.",
+     "spoken": "When the walls became high, Ibraaheem stood on a stone... and carried on.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "And both of them were saying: \"Our Lord, accept this from us.",
+     "spoken": "And both of them were saying: \"Our Lord... accept this from us.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "Indeed, You are the Hearing, the Knowing.\"",
+     "spoken": "Indeed, You are the Hearing, the Knowing.\"",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "They prayed for those yet to come: \"Send among them a messenger from themselves.\"",
+     "spoken": "They prayed for those yet to come: \"Send among them a messenger, from themselves.\"",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "And Allah made the House a place of return for the people, and a place of security.",
+     "spoken": "And Allah made the House a place of return for the people, and a place of security.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "Next: a laden ship, and a fish in the sea. Follow for Prophet Yunus.",
+     "spoken": "Next: a laden ship... and a fish in the sea. Follow for Prophet Yoonus.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    }
+   ]
+  }
+ ]
+}
