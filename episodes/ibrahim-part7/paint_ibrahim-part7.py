@@ -299,7 +299,7 @@ def s7_messenger(c, t, u):
 
 
 def s8_return(c, t, u):
-    ts = wt(10, "and"); g = ease(clamp((t - ts) / 1.2))
+    ts = wt(10, "and", 2); g = ease(clamp((t - ts) / 1.2))
     valley(c, t, u, (44, 96, 170), (190, 196, 206), (255, 226, 176), (146, 108, 96), (182, 146, 132), 0, (880, 1040))
     c.save(); cam(c, 1.12 - 0.09 * ease(u), 0, 20, 1.0)                          # pulling back: the place grows
     ground(c, 1430, (212, 168, 122), (78, 54, 46))
