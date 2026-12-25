@@ -1,0 +1,125 @@
+{
+ "title": "Ibrahim, Part 6: The Dream of Sacrifice",
+ "fact_notes": [
+  "Qur'an As-Saffat 37:99-111 (Saheeh International via api.quran.com, fetched locally 2026-12-25); teaser Al-Baqarah 2:127.",
+  "Line 1: 37:102. Line 2: 37:100 (his prayer), 37:101 (a forbearing boy), 37:102 (reached with him the age of exertion). Lines 3-5: direct quotes of 37:102. Line 6: 37:103. Line 7: 37:104-105. Line 8: 37:106-107. Line 9: 37:108-109. Line 10: 2:127.",
+  "Not claimed: which son it was (37:101-107 does not name him and scholars have differed), the place, a knife, or what the ransom was (tafsir only). The teaser names Ismail only for the raising of the House (2:127). No person drawn: Ibrahim (AS) and his son are glowing lights only; nothing graphic is shown."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Ibrahim told his son: \"I have seen in a dream that I must sacrifice you.\"",
+     "spoken": "Ibraaheem told his son: \"I have seen in a dream... that I must sacrifice you.\"",
+     "tone": [
+      "serious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "This was the son he had prayed for: a forbearing boy, now old enough to strive beside him.",
+     "spoken": "This was the son he had prayed for: a forbearing boy, now old enough to strive beside him.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 3,
+     "text": "He asked him: \"So see what you think.\"",
+     "spoken": "He asked him: \"So see what you think.\"",
+     "tone": [
+      "tense"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 4,
+     "text": "His son said: \"O my father, do as you are commanded.",
+     "spoken": "His son said: \"O my father, do as you are commanded.",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 5,
+     "text": "You will find me, if Allah wills, of the steadfast.\"",
+     "spoken": "You will find me, if Allah wills, of the steadfast.\"",
+     "tone": [
+      "firm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "They both submitted. And he put him down upon his forehead.",
+     "spoken": "They both submitted. And he put him down upon his forehead.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 7,
+     "text": "Then Allah called: \"O Ibrahim, you have fulfilled the vision.\"",
+     "spoken": "Then Allah called: \"O Ibraaheem! You have fulfilled the vision.\"",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 8,
+     "text": "This was the clear trial. And Allah ransomed his son with a great sacrifice.",
+     "spoken": "This was the clear trial. And Allah ransomed his son with a great sacrifice.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 9,
+     "text": "And He left for him, among later generations: \"Peace upon Ibrahim.\"",
+     "spoken": "And He left for him, among later generations: \"Peace upon Ibraaheem.\"",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "Next, Ibrahim and Ismail raise the foundations of the House. Follow for Part 7.",
+     "spoken": "Next, Ibraaheem and Ismaeel raise the foundations of the House. Follow for Part Seven.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.4
+    }
+   ]
+  }
+ ]
+}
