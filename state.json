@@ -1438,9 +1438,9 @@
       "ig_media_id": "18122548312992692",
       "ig_permalink": "https://www.instagram.com/reel/DhVbnWkhk9h/",
       "ig_story_id": "18487598005119534",
-      "yt_video_id": null,
+      "yt_video_id": "UsLGWAZBLUA",
       "pin_id": null,
-      "yt_pending": true,
+      "yt_pending": false,
       "pin_pending": true,
       "post_notes": "8 PM poster 2026-12-24: IG Reel + Story live; YouTube quotaExceeded (yt_pending, special so no playlist); Pinterest skipped (needs YT id, pin_pending); Telegram LIVE + alert + WhatsApp post (IG link) sent. git push refused; committed via Composio GitHub."
     },
