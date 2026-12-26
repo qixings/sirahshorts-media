@@ -1502,7 +1502,7 @@
    "video": "videos/ibrahim-part6.mp4",
    "date": "2026-12-26",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "2223572948556080",
    "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1527,7 +1527,15 @@
    "pin_description": "“O my son, I have seen in a dream that I must sacrifice you.” His son answered with one sentence. A long-awaited son, a dream, and two hearts that submitted, until Allah called and ransomed him with a great sacrifice. Surah As-Saffat 37:99-111. #ProphetIbrahim #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "“O my son, I have seen in a dream that I must sacrifice you.” His son answered with one sentence 🌙\n\nProphet Ibrahim (AS), Part 6: The Dream of Sacrifice\n📖 Surah As-Saffat 37:99-111",
    "fact_notes": "Qur'an As-Saffat 37:99-111 (Saheeh International via api.quran.com, fetched locally 2026-12-25); teaser Al-Baqarah 2:127. Line 1: 37:102. Line 2: 37:100 (his prayer), 37:101 (a forbearing boy), 37:102 (reached with him the age of exertion). Lines 3-5: direct quotes of 37:102. Line 6: 37:103. Line 7: 37:104-105. Line 8: 37:106-107. Line 9: 37:108-109. Line 10: 2:127. Not claimed: which son it was (37:101-107 does not name him and scholars have differed), the place, a knife, or what the ransom was (tafsir only). The teaser names Ismail only for the raising of the House (2:127). No person drawn: Ibrahim (AS) and his son are glowing lights only; nothing graphic is shown.",
-   "note": "Made by the daily run 2026-12-25. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. First read was too slow (93 s), script shortened and recorded once more; cuts pinned in prep_audio.sh, tempo 1.136. git push refused: checked locally at 1080p, re-rendered in the Composio workbench (sources and timing.json identical by sha256), committed via GitHub API at 720p (3.4 MB)."
+   "note": "Made by the daily run 2026-12-25. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. First read was too slow (93 s), script shortened and recorded once more; cuts pinned in prep_audio.sh, tempo 1.136. git push refused: checked locally at 1080p, re-rendered in the Composio workbench (sources and timing.json identical by sha256), committed via GitHub API at 720p (3.4 MB).",
+   "ig_media_id": "17876774895645709",
+   "ig_permalink": "https://www.instagram.com/reel/DhalPOjBYhv/",
+   "yt_pending": true,
+   "pin_pending": true,
+   "yt_playlist_pending": false,
+   "yt_video_id": null,
+   "pin_id": null,
+   "poster_note": "8 PM poster 2026-12-26: IG Reel live; Story failed (IG container processing ERROR, retried once); YouTube quotaExceeded (daily video uploads), so yt_pending and pin_pending set for the catch-up task; Telegram LIVE, alert and WhatsApp post (IG link) sent."
   },
   {
    "n": 38,
