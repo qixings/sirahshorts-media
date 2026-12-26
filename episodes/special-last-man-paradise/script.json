@@ -1,0 +1,138 @@
+{
+ "title": "Sirah Shorts Special: The Last Man to Enter Paradise",
+ "kind": "special",
+ "fact_notes": [
+  "Sahih al-Bukhari 6571 (Abdullah ibn Mas'ud) and Sahih Muslim 186 (hadith-api numbers 461, 462), fetched locally from fawazahmed0/hadith-api on 2026-12-27. Teaser: Qur'an 37:139-142 (Yunus and the fish).",
+  "Lines 1-5, 7, 8: Bukhari 6571, in its order. Line 6 (sent a second time, and it seemed full again): Muslim 186. Line 9: 'I saw Allah's Messenger smiling that his premolar teeth became visible' (Bukhari 6571), narrator Abdullah ibn Mas'ud (named in Muslim 186). Line 10: 'It is said that will be the lowest in degree amongst the people of Paradise', kept as 'it is said'.",
+  "Bukhari gives two wordings for the gift ('what equals the world and ten times as much' or 'ten times the like of the world'); the first is quoted.",
+  "No person is shown, not even as light. Nothing represents Allah. The Fire is only a distant glow on the horizon. The gate, garden and worlds are symbolic pictures, not a claim about how Paradise looks."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Who will be the last person to enter Paradise? The Prophet, peace be upon him, told us.",
+     "spoken": "Who will be the last person to enter Paradise? The Prophet, peace be upon him, told us.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "A man will come out of the Fire, crawling.",
+     "spoken": "A man will come out of the Fire... crawling.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "Allah will say to him: \"Go and enter Paradise.\"",
+     "spoken": "Allah will say to him: \"Go, and enter Paradise.\"",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "He will go to it, but it will seem to him that it is already full.",
+     "spoken": "He will go to it, but it will seem to him that it is already full.",
+     "tone": [
+      "sad"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "So he will return and say: \"O Lord, I have found it full.\"",
+     "spoken": "So he will return and say: \"O Lord, I have found it full.\"",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "Allah will tell him again: \"Go and enter Paradise.\" And again, it will seem full.",
+     "spoken": "Allah will tell him again: \"Go, and enter Paradise.\" And again, it will seem full.",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "Then Allah will say: \"Go and enter Paradise. You will have what equals the world, and ten times as much.\"",
+     "spoken": "Then Allah will say: \"Go, and enter Paradise. You will have what equals the world... and ten times as much.\"",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "The man will say: \"Do You mock me, though You are the King?\"",
+     "spoken": "The man will say: \"Do You mock me, though You are the King?\"",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "Ibn Mas'ud saw the Prophet smile as he told this, until his teeth could be seen.",
+     "spoken": "Ibn Mas-ood saw the Prophet smile as he told this, until his teeth could be seen.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "And that, it is said, is the lowest place in Paradise.",
+     "spoken": "And that, it is said, is the lowest place in Paradise.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "Next, Prophet Yunus, and the fish that swallowed him. Follow for Part 1.",
+     "spoken": "Next, Prophet Yoonus, and the fish that swallowed him. Follow for Part One.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
