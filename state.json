@@ -1484,11 +1484,12 @@
    "ig_media_id": "18669654082038530",
    "ig_permalink": "https://www.instagram.com/reel/DhYAXTisjlq/",
    "ig_story_id": "18128036893937151",
-   "yt_pending": true,
-   "pin_pending": true,
-   "yt_video_id": null,
-   "pin_id": null,
-   "poster_note": "8 PM poster 2026-12-25: IG Reel + Story live; YouTube quotaExceeded, so yt_pending and pin_pending set for the catch-up task; Telegram LIVE, alert and WhatsApp post (IG link) sent."
+   "yt_pending": false,
+   "pin_pending": false,
+   "yt_video_id": "am6X_3ku1_4",
+   "pin_id": "228135537374821703",
+   "poster_note": "8 PM poster 2026-12-25: IG Reel + Story live; YouTube quotaExceeded, so yt_pending and pin_pending set for the catch-up task; Telegram LIVE, alert and WhatsApp post (IG link) sent. | Catch-up task 2026-12-26: YouTube upload, playlist add, and Pinterest pin all completed after quota reset.",
+   "yt_playlist_pending": false
   },
   {
    "n": 37,
