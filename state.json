@@ -1531,10 +1531,10 @@
       "ig_media_id": "17876774895645709",
       "ig_permalink": "https://www.instagram.com/reel/DhalPOjBYhv/",
       "yt_pending": false,
-      "pin_pending": true,
+      "pin_pending": false,
       "yt_playlist_pending": false,
       "yt_video_id": "Qfln-thTa_k",
-      "pin_id": null,
+      "pin_id": "228135537374846042",
       "poster_note": "8 PM poster 2026-12-26: IG Reel live; Story failed (IG container processing ERROR, retried once); YouTube quotaExceeded (daily video uploads), so yt_pending and pin_pending set for the catch-up task; Telegram LIVE, alert and WhatsApp post (IG link) sent."
     },
     {
