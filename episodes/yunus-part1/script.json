@@ -1,0 +1,127 @@
+{
+ "title": "Prophet Yunus Part 1: Swallowed by the Whale",
+ "kind": "series",
+ "fact_notes": [
+  "Qur'an (Saheeh International, translation 20, and Abdel Haleem, 85) fetched locally from api.quran.com on 2026-12-28 and checked line by line.",
+  "Line 1: 37:142 (the fish swallowed him) and 21:87 (he called out within the darknesses, so he was alive). Line 2: 37:139. Line 3: 21:87 (he went off in anger). Line 4: 37:140 (ran away to the laden ship). Lines 5-6: 37:141 (he drew lots and was among the losers). Line 7: 37:142 (the fish swallowed him, while he was blameworthy). Line 8: picture of 'the darknesses' of 21:87. Line 9: 37:143-144 (had he not been of those who exalt Allah, he would have remained inside its belly until the Day they are resurrected); the 'one thing' is told in Part 2. Line 10: 21:87.",
+  "Left out: 21:87 'thought that We would not decree anything upon him' (scholars explain it differently), why he was angry, why lots were cast, that he was thrown or jumped, the storm, the number of days and the kind of fish (not in these verses). The title says Whale because it is the common name; the narration says fish, as the Qur'an does.",
+  "No person drawn: Yunus (AS) is a glowing light only; the people on the ship are only lots (wooden arrows) and a lantern."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A fish swallowed a prophet of Allah, and he was still alive inside it.",
+     "spoken": "A fish swallowed a prophet of Allah... and he was still alive inside it.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "His name was Yunus, and the Qur'an says he was one of the messengers.",
+     "spoken": "His name was Yoonus, and the Qur'an says: he was one of the messengers.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "But he went off in anger.",
+     "spoken": "But he went off... in anger.",
+     "tone": [
+      "serious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "He ran away to a ship, and it was already full.",
+     "spoken": "He ran away to a ship, and it was already full.",
+     "tone": [
+      "tense"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "On board, they cast lots.",
+     "spoken": "On board, they cast lots.",
+     "tone": [
+      "tense"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "Yunus drew with them, and he was among those who lost.",
+     "spoken": "Yoonus drew with them... and he was among those who lost.",
+     "tone": [
+      "sad"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "Then the fish swallowed him, and the Qur'an says he was to blame.",
+     "spoken": "Then the fish swallowed him, and the Qur'an says he was to blame.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "Now there was no sky, and no shore. Only darkness upon darkness.",
+     "spoken": "Now there was no sky, and no shore. Only darkness, upon darkness.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "He would have stayed inside that fish until the Day of Resurrection, if not for one thing.",
+     "spoken": "He would have stayed inside that fish until the Day of Resurrection... if not for one thing.",
+     "tone": [
+      "serious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "Within the darkness, he called out to his Lord. What did he say? Follow for Part 2.",
+     "spoken": "Within the darkness, he called out to his Lord. What did he say? Follow for Part Two.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
