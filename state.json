@@ -1548,7 +1548,7 @@
       "video": "videos/ibrahim-part7.mp4",
       "date": "2026-12-27",
       "time_ist": "20:00",
-      "status": "scheduled",
+      "status": "posted",
       "fb_video_id": "1041405125110682",
       "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
       "style": "painted (engine)",
@@ -1573,7 +1573,15 @@
       "pin_description": "“Allah has ordered me to build a House here.” His son answered: I will help you. Father and son raised the foundations of the House, stone by stone, asking Allah to accept it from them. Surah Al-Baqarah 2:125-129, Sahih al-Bukhari 3364. #ProphetIbrahim #StoriesOfTheProphets #QuranStories #Islam",
       "wa_text": "“Allah has ordered me to build a House here.” His son answered with four words: I will help you 🕋\n\nProphet Ibrahim (AS), Part 7: Building the House\n📖 Surah Al-Baqarah 2:125-129, Sahih al-Bukhari 3364",
       "fact_notes": "Qur'an Al-Baqarah 2:125-129 (Saheeh International via api.quran.com) and Sahih al-Bukhari 3364 (fawazahmed0/hadith-api), both fetched locally 2026-12-26; teaser As-Saffat 37:140-142. Lines 1-3: Bukhari 3364 (Allah has given me an order... to build a house here, pointing to a hillock higher than the land surrounding it; I will help you). Line 4: 2:127 and Bukhari 3364. Lines 5-6: Bukhari 3364. Lines 7-8: direct quote of 2:127, said by both while building in Bukhari 3364. Line 9: 2:128 (our descendants) and direct quote of 2:129. Line 10: 2:125. Line 11: 37:140 (laden ship), 37:142 (the fish). Lines 1-3, 5 and 6 come from the hadith, not the Qur'an: the narration does not say the Qur'an mentions them, and the on-screen label and the caption name Sahih al-Bukhari 3364. Not claimed: that this happened after the dream, the size or shape of the first building, the origin of any stone. No person drawn: Ibrahim (AS) and Ismail (AS) are glowing lights only.",
-      "note": "Made by the daily run 2026-12-26. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Last part of the Ibrahim series. Cuts pinned in prep_audio.sh, tempo 1.094. git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked. Small label text fell back to a default font in the workbench render."
+      "note": "Made by the daily run 2026-12-26. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Last part of the Ibrahim series. Cuts pinned in prep_audio.sh, tempo 1.094. git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked. Small label text fell back to a default font in the workbench render.",
+      "ig_media_id": "18110654612370741",
+      "ig_permalink": "https://www.instagram.com/reel/DhdJ_A5BxOp/",
+      "yt_video_id": null,
+      "pin_id": null,
+      "yt_pending": true,
+      "pin_pending": true,
+      "yt_playlist_pending": false,
+      "poster_note": "8 PM poster 2026-12-27: IG Reel live; Story failed (IG publish Fatal code -1, retried once); YouTube quotaExceeded, so yt_pending and pin_pending set for the catch-up task; Telegram LIVE, alert and WhatsApp post (IG link) sent."
     },
     {
       "n": 39,
@@ -8804,6 +8812,11 @@
       "date": "2026-12-27",
       "time_ist": "05:01",
       "note": "All connections active; no Telegram messages; no new IG/FB comments; IG 27 followers; YouTube API quotaExceeded (stats, comments, Sunday long video skipped). ibrahim-part6 confirmed live on IG and FB; its YouTube and Pinterest are pending for the catch-up task. ibrahim-part7 scheduled for tonight (FB confirmed). Made special-last-man-paradise (64.6s) for 28 Dec 20:00, FB scheduled (1519067510107139). git push refused (repo not authorized for this scheduled task, and a run cannot add it); everything committed via GitHub API. Tips: Composio file references (sha256:<hash>:<path>) work for .py files over 2,000 characters in GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS, not for .json; eleven_v3 reads long, keep scripts near 115 words; the workbench pauses between calls. Next: Yunus Part 1 for 29 Dec (create the Yunus playlist); next special due 1 Jan."
+    },
+    {
+      "date": "2026-12-27",
+      "time_ist": "20:10",
+      "note": "8 PM poster: ibrahim-part7 IG Reel live (DhdJ_A5BxOp); Story failed; YouTube quotaExceeded -> yt_pending/pin_pending; Telegram LIVE + alert + WhatsApp post sent."
     }
   ],
   "long_videos_pending": {
