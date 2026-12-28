@@ -1,0 +1,127 @@
+{
+ "title": "Prophet Yunus Part 2: A Prayer in the Darkness",
+ "kind": "series",
+ "fact_notes": [
+  "Qur'an (Saheeh International, translation 20, and Abdel Haleem, 85) fetched locally from api.quran.com on 2026-12-29 and checked line by line.",
+  "Line 1: 21:87-88, 37:142-144. Line 2: 21:87 (he called out within the darknesses). Lines 3-4: 21:87, his words. Line 5: the order of his words in 21:87. Line 6: 21:88. Line 7: 37:145 (thrown onto the open shore while he was ill), after 37:144 (he would have remained inside its belly). Line 8: 37:146. Line 9: 21:88. Line 10: 37:147.",
+  "Left out: how many days he was inside the fish, which sea or shore, why the gourd plant (shade, food: tafsir only), and whether he was sent to the same people as before (scholars explain it differently).",
+  "No person drawn: Yunus (AS) is a glowing light only."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "One prayer was called out from inside a fish, and Allah answered it.",
+     "spoken": "One prayer was called out from inside a fish... and Allah answered it.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "Prophet Yunus was within the darkness, and he said:",
+     "spoken": "Prophet Yoonus was within the darkness... and he said:",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "“There is no god but You. Glory be to You.”",
+     "spoken": "There is no god but You. Glory be to You.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "“Indeed, I was among the wrongdoers.”",
+     "spoken": "Indeed... I was among the wrongdoers.",
+     "tone": [
+      "sad"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "First he praised Allah. Then he admitted his own wrong.",
+     "spoken": "First, he praised Allah. Then, he admitted his own wrong.",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "And the Qur'an says: “We answered him, and saved him from the distress.”",
+     "spoken": "And the Qur'an says: We answered him, and saved him from the distress.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "The fish did not keep him. He was cast onto an open shore, and he was ill.",
+     "spoken": "The fish did not keep him. He was cast onto an open shore... and he was ill.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "There, Allah made a gourd plant grow over him.",
+     "spoken": "There, Allah made a gourd plant grow over him.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "After his prayer, the Qur'an tells us: “Thus do We save the believers.”",
+     "spoken": "After his prayer, the Qur'an tells us: thus do We save the believers.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "Then he was sent to a hundred thousand people, or more. Would they believe? Follow for Part 3.",
+     "spoken": "Then he was sent to a hundred thousand people... or more. Would they believe? Follow for Part Three.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
