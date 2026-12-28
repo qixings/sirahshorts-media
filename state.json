@@ -1594,7 +1594,7 @@
    "video": "videos/special-last-man-paradise.mp4",
    "date": "2026-12-28",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1519067510107139",
    "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1620,7 +1620,14 @@
    "pin_description": "Who will be the last person to enter Paradise? He will think it is already full, until Allah gives him what equals the world, and ten times as much. Source: Sahih al-Bukhari 6571, Sahih Muslim 186. #Hadith #Jannah #IslamicStories #Islam",
    "wa_text": "Who will be the last person to enter Paradise? The Prophet ﷺ told us, and smiled as he told it 🌿\n\nSirah Shorts Special: The Last Man to Enter Paradise\n📖 Source: Sahih al-Bukhari 6571, Sahih Muslim 186",
    "fact_notes": "Bukhari 6571 and Muslim 186 fetched locally from fawazahmed0/hadith-api on 2026-12-27 and checked line by line (see script.json). No one is shown, not even as light; nothing stands for Allah; the Fire is only a distant glow; the gate, garden and worlds are symbolic.",
-   "note": "Made by the daily run 2026-12-27. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. First read was 108s: one line cut out of vo.mp3, inner pauses trimmed to 0.24s, tempo 1.142 (prep_audio.sh). git push refused: checked locally at 1080p, re-rendered in the Composio workbench from identical sources, committed via GitHub API at 720p (3.5 MB); the public file was downloaded and checked."
+   "note": "Made by the daily run 2026-12-27. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. First read was 108s: one line cut out of vo.mp3, inner pauses trimmed to 0.24s, tempo 1.142 (prep_audio.sh). git push refused: checked locally at 1080p, re-rendered in the Composio workbench from identical sources, committed via GitHub API at 720p (3.5 MB); the public file was downloaded and checked.",
+   "ig_media_id": "18116050685317545",
+   "ig_permalink": "https://www.instagram.com/reel/Dhfu7trhG-P/",
+   "yt_video_id": null,
+   "pin_id": null,
+   "yt_pending": true,
+   "pin_pending": true,
+   "story_failed": true
   },
   {
    "n": 40,
@@ -9053,6 +9060,11 @@
    "date": "2026-12-28",
    "time_ist": "05:01",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; IG 27 followers; YouTube channel stats readable (7,904 views, 68 subscribers) but writes hit quotaExceeded. ibrahim-part7 confirmed live on IG and FB; its YouTube and Pinterest are pending for the catch-up task. special-last-man-paradise scheduled for tonight (FB confirmed). Made yunus-part1 'Swallowed by the Whale' (62.1s) for 29 Dec 20:00, FB scheduled (1852621089313880). git push refused (repo not authorized for this scheduled task, and a run cannot add it); everything committed via GitHub API. Workbench tips: 1 core and 1 GB RAM; burn_captions failed with x264 preset medium (probably out of memory), ultrafast with 1 thread works; download Montserrat[wght].ttf from google/fonts so labels match; proxy_execute prints the full response the first time, so the Page-token GET in Step 2b shows the token in the output: wrap it in contextlib.redirect_stdout. Next: Yunus Part 2 for 30 Dec; next special due 1 Jan; Sunday 3 Jan: Ibrahim full story qualifies for the long video."
+  },
+  {
+   "date": "2026-12-28",
+   "time_ist": "20:15",
+   "note": "8 PM poster: special-last-man-paradise IG Reel live (Dhfu7trhG-P); Story failed (Fatal -1); YouTube quotaExceeded -> yt_pending/pin_pending (special: no playlist); Telegram LIVE + alert + WhatsApp post (IG link) sent. git push refused again; committed via GitHub API."
   }
  ],
  "long_videos_pending": {
