@@ -1576,9 +1576,9 @@
    "note": "Made by the daily run 2026-12-26. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Last part of the Ibrahim series. Cuts pinned in prep_audio.sh, tempo 1.094. git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked. Small label text fell back to a default font in the workbench render.",
    "ig_media_id": "18110654612370741",
    "ig_permalink": "https://www.instagram.com/reel/DhdJ_A5BxOp/",
-   "yt_video_id": null,
+   "yt_video_id": "pFMy1n4lOzI",
    "pin_id": null,
-   "yt_pending": true,
+   "yt_pending": false,
    "pin_pending": true,
    "yt_playlist_pending": false,
    "poster_note": "8 PM poster 2026-12-27: IG Reel live; Story failed (IG publish Fatal code -1, retried once); YouTube quotaExceeded, so yt_pending and pin_pending set for the catch-up task; Telegram LIVE, alert and WhatsApp post (IG link) sent."
