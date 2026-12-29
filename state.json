@@ -1623,9 +1623,9 @@
    "note": "Made by the daily run 2026-12-27. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. First read was 108s: one line cut out of vo.mp3, inner pauses trimmed to 0.24s, tempo 1.142 (prep_audio.sh). git push refused: checked locally at 1080p, re-rendered in the Composio workbench from identical sources, committed via GitHub API at 720p (3.5 MB); the public file was downloaded and checked.",
    "ig_media_id": "18116050685317545",
    "ig_permalink": "https://www.instagram.com/reel/Dhfu7trhG-P/",
-   "yt_video_id": null,
+   "yt_video_id": "EDVFJity8J8",
    "pin_id": null,
-   "yt_pending": true,
+   "yt_pending": false,
    "pin_pending": true,
    "story_failed": true
   },
