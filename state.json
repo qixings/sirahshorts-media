@@ -1673,8 +1673,8 @@
    "yt_pending": false,
    "pin_pending": true,
    "story_failed": true,
-   "yt_playlist_create_needed": true,
-   "yt_playlist_pending": true,
+   "yt_playlist_create_needed": false,
+   "yt_playlist_pending": false,
    "yt_description_note": "First Yunus part: catch-up must create the playlist 'Prophet Yunus (AS) | Full Story in Parts' (public), save it in youtube.playlists.Yunus, then add the Short."
   },
   {
@@ -8717,7 +8717,8 @@
    "Musa": "PLZ_eT7sWEYTQ",
    "Yusuf": "PLF_BA_gb_jlg",
    "Nuh": "PLCAOL0B4o5Kk",
-   "Ibrahim": "PLNFU4EtESmTI"
+   "Ibrahim": "PLNFU4EtESmTI",
+   "Yunus": "PLfnN7rvWQLRA"
   },
   "verified": "2026-11-18"
  },
