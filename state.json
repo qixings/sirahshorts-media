@@ -1688,7 +1688,7 @@
    "video": "videos/yunus-part2.mp4",
    "date": "2026-12-30",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1195978119798376",
    "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1713,7 +1713,13 @@
    "pin_description": "He was inside a fish, in the darkness, and one prayer changed everything. Allah answered him, saved him from the distress, and made a gourd plant grow over him. Surah Al-Anbiya 21:87-88, As-Saffat 37:143-147. #ProphetYunus #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "He was inside a fish, in the darkness, and one prayer changed everything 🤲\n\nProphet Yunus (AS), Part 2: A Prayer in the Darkness\n📖 Surah Al-Anbiya 21:87-88, As-Saffat 37:143-147",
    "fact_notes": "Qur'an (Saheeh International, translation 20, and Abdel Haleem, 85) fetched locally from api.quran.com on 2026-12-29 and checked line by line. Line 1: 21:87-88, 37:142-144. Line 2: 21:87 (he called out within the darknesses). Lines 3-4: 21:87, his words. Line 5: the order of his words in 21:87. Line 6: 21:88. Line 7: 37:145 (thrown onto the open shore while he was ill), after 37:144 (he would have remained inside its belly). Line 8: 37:146. Line 9: 21:88. Line 10: 37:147. Left out: how many days he was inside the fish, which sea or shore, why the gourd plant (shade, food: tafsir only), and whether he was sent to the same people as before (scholars explain it differently). No person drawn: Yunus (AS) is a glowing light only.",
-   "note": "Made by the daily run 2026-12-29. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Cuts pinned in prep_audio.sh, tempo 1.109. git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources (timing.json identical), committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked."
+   "note": "Made by the daily run 2026-12-29. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Cuts pinned in prep_audio.sh, tempo 1.109. git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources (timing.json identical), committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked.",
+   "ig_media_id": "18033375674699277",
+   "ig_permalink": "https://www.instagram.com/reel/Dhk4XWLhGZZ/",
+   "yt_video_id": null,
+   "pin_id": null,
+   "yt_pending": true,
+   "pin_pending": true
   },
   {
    "n": 42,
@@ -9594,6 +9600,11 @@
    "date": "2026-12-30",
    "time_ist": "05:01",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; IG 27 followers; YouTube stats readable (8,121 views, 74 subscribers) but writes hit quotaExceeded. yunus-part1 confirmed live on IG and FB; its YouTube and Pinterest are pending for the catch-up task. yunus-part2 scheduled for tonight (FB confirmed). Made yunus-part3 'The Town That Believed' (65.1s) for 31 Dec 20:00, FB scheduled (1765958851760836). git push refused (repo not authorized for this scheduled task, and a run cannot add it); everything committed via GitHub API. Workbench tips: needs apt ffmpeg, libegl1, libgl1; keep a call open while it renders (it pauses between calls); decode-check every segment before joining (one was corrupt); keep the final file under 3.53 MB; FACEBOOK_GET_COMMENTS now needs page_id. Next: special due 1 Jan (Friday, also trend research), then Sulaiman Part 1; Sunday 3 Jan: Ibrahim and Yunus full stories qualify for the long video."
+  },
+  {
+   "date": "2026-12-30",
+   "time_ist": "20:15",
+   "note": "8 PM poster: yunus-part2 IG Reel live (Dhk4XWLhGZZ); Story failed (Fatal -1); YouTube API 403 on the existence check (quota, as most nights) so no upload -> yt_pending/pin_pending; Telegram LIVE + alert + WhatsApp post (IG link) sent."
   }
  ],
  "long_videos_pending": {
