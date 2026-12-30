@@ -1,0 +1,127 @@
+{
+ "title": "Prophet Yunus Part 3: The Town That Believed",
+ "kind": "series",
+ "fact_notes": [
+  "Qur'an (Saheeh International, translation 20, and Abdel Haleem, 85) fetched locally from api.quran.com on 2026-12-30 and checked line by line.",
+  "Line 1: 10:98 and 37:148 (they believed, the punishment of disgrace was removed). Line 2: 37:147. Line 3: 37:148, where 'and they believed' is one Arabic word. Line 4: quote of 10:98 (shortened: 'in worldly life' left out). Line 5: 10:98 and 37:148 (enjoyment for a time). Line 6: the question of 10:98, reworded. Line 7: 21:87. Line 8: 68:50. Line 9: 21:87-88, 68:49 (a favor from his Lord reached him) and 10:98. Line 10: 27:16, 27:18-19.",
+  "Left out: the name of the town, what the punishment looked like or how near it was, that the people went out to pray, how long he was away, and whether he was sent before or after the fish (tafsir only, or scholars differ).",
+  "No person drawn: Yunus (AS) and Sulaiman (AS) are a glowing light only; the people are only the lit windows of a town."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "A whole people believed, and their punishment was taken away.",
+     "spoken": "A whole people believed... and their punishment was taken away.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "Allah sent Prophet Yunus to a hundred thousand people, or more.",
+     "spoken": "Allah sent Prophet Yoonus to a hundred thousand people... or more.",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "Would they turn away? The Qur'an gives their answer in one Arabic word: they believed.",
+     "spoken": "Would they turn away? The Qur'an gives their answer in one Arabic word: they believed.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "“When they believed, We removed from them the punishment of disgrace.”",
+     "spoken": "When they believed, We removed from them the punishment of disgrace.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "And He let them enjoy life, for a time.",
+     "spoken": "And He let them enjoy life, for a time.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "The Qur'an asks: was there any other town whose belief saved it like this? Only the people of Yunus.",
+     "spoken": "The Qur'an asks: was there any other town whose belief saved it like this? Only the people of Yoonus.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "And Prophet Yunus, who had called out from the darkness?",
+     "spoken": "And Prophet Yoonus, who had called out from the darkness?",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "“His Lord chose him, and made him of the righteous.”",
+     "spoken": "His Lord chose him... and made him of the righteous.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "He called on Allah inside a fish. They believed in their town. And mercy reached them both.",
+     "spoken": "He called on Allah inside a fish. They believed, in their town. And mercy reached them both.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "Next, a prophet who knew the speech of birds, and smiled at the words of an ant. Follow for Prophet Sulaiman.",
+     "spoken": "Next, a prophet who knew the speech of birds... and smiled at the words of an ant. Follow for Prophet Sulaymaan.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
