@@ -1,0 +1,127 @@
+{
+ "title": "Sirah Shorts Special: The Ring That Fell in the Well of Aris",
+ "kind": "special",
+ "fact_notes": [
+  "Sahih al-Bukhari 5866, 5873, 5875, 5878, 5879 and Sahih Muslim 379 (hadith-api number 842), fetched locally from fawazahmed0/hadith-api on 2026-12-31. Teaser: Qur'an 27:18-19 (Sulaiman and the ant), fetched locally from api.quran.com.",
+  "Lines 1, 6, 7, 8: Bukhari 5879 (Anas): Uthman was sitting at the well of Aris, removed the ring from his hand and it dropped into the well; they kept going to the well with him for three days; the well was drained; the ring was not found. Lines 2-3: Bukhari 5875 (Byzantines, 'do not read your letter unless it is stamped'). Line 4: Bukhari 5875 (silver ring, engraving). Line 5: Bukhari 5866, 5873. Line 9: the adhan says 'I testify that Muhammad is the Messenger of Allah' (Muslim 379), the same words as the engraving.",
+  "Sahih Muslim (hadith-api 5477) says it fell from Mu'ayqib; the narration only says that Uthman took it off and 'it fell in', following Bukhari, and claims nothing about fault or meaning. The earlier gold ring (Bukhari 5866, 5876) is left out for length.",
+  "No person is shown, not even as light. The engraving is drawn as three plain strokes, not as writing, out of respect for the names."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "For three days, they searched a well... for one small ring.",
+     "spoken": "For three days, they searched a well... for one small ring.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "The Prophet, peace be upon him, wanted to write to the Byzantines.",
+     "spoken": "The Prophet, peace be upon him, wanted to write to the Byzantines.",
+     "tone": [
+      "calm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "He was told: \"They do not read a letter unless it is stamped.\"",
+     "spoken": "He was told: \"They do not read a letter, unless it is stamped.\"",
+     "tone": [
+      "firm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "So he had a silver ring made, engraved with: \"Muhammad, the Messenger of Allah.\"",
+     "spoken": "So he had a silver ring made, engraved with: \"Muhammad... the Messenger of Allah.\"",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "After him, Abu Bakr wore that ring. Then Umar. Then Uthman.",
+     "spoken": "After him, Aboo Bakr wore that ring. Then Umar. Then Uthmaan.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "One day, Uthman sat by the well of Aris. He took the ring from his hand, and it fell in.",
+     "spoken": "One day, Uthmaan sat by the well of Arees. He took the ring from his hand... and it fell in.",
+     "tone": [
+      "tense"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "For three days they kept going back to the well with him, looking for it.",
+     "spoken": "For three days they kept going back to the well with him, looking for it.",
+     "tone": [
+      "sad"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "Finally, the well was drained. But the ring was not found.",
+     "spoken": "Finally, the well was drained. But the ring... was not found.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "The ring was lost. But its words are still called out in every adhan.",
+     "spoken": "The ring was lost. But its words... are still called out, in every adhaan.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "Next, Prophet Sulaiman, and the ant that spoke. Follow for Part 1.",
+     "spoken": "Next, Prophet Sulaymaan, and the ant that spoke. Follow for Part One.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
