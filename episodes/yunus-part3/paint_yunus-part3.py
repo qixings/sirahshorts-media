@@ -187,7 +187,7 @@ def s3_doors(c, t, u):
     lin(c, (0, 180, W, 760), DIM)
     bigtext(c, t, B[2] + 0.15, tq, "WOULD THEY", "TURN AWAY?", s1=130, s2=190)
     bigtext(c, t, tq + 0.05, tb - 0.15, "THE ANSWER", "IN ONE WORD", s1=120, s2=170)
-    bigtext(c, t, tb - 0.1, B[3] + 0.2, "THEY", "BELIEVED", s1=130, s2=220, c2=WARM)
+    bigtext(c, t, tb - 0.1, B[3] + 0.2, "THEY", "BELIEVED", s1=130, s2=190, c2=WARM)
     lab(c, SAT + "37:148", t, B[2] + 0.2, B[3] + 0.2)
 
 
@@ -258,7 +258,7 @@ def s6_only(c, t, u):
     motes(c, t, a=0.6 * g); c.restore()
     lin(c, (0, 180, W, 760), DIM)
     bigtext(c, t, B[5] + 0.2, to, "WAS THERE ANY", "OTHER TOWN?", s1=120, s2=180, c2=(190, 206, 236))
-    bigtext(c, t, to + 0.05, B[6] + 0.2, "ONLY THE PEOPLE", "OF YUNUS", s1=120, s2=210, c2=WARM)
+    bigtext(c, t, to + 0.05, B[6] + 0.2, "ONLY THE PEOPLE", "OF YUNUS", s1=120, s2=190, c2=WARM)
     lab(c, YUN + "10:98", t, B[5] + 0.25, B[6] + 0.2)
 
 
@@ -290,7 +290,7 @@ def s8_chosen(c, t, u):
     motes(c, t, a=0.8); c.restore()
     lin(c, (0, 180, W, 760), DIM)
     ta = wt(8, "and") - 0.1
-    bigtext(c, t, B[7] + 0.15, ta, "HIS LORD", "CHOSE HIM", s1=130, s2=210)
+    bigtext(c, t, B[7] + 0.15, ta, "HIS LORD", "CHOSE HIM", s1=130, s2=190)
     bigtext(c, t, ta + 0.05, B[8] + 0.2, "ONE OF", "THE RIGHTEOUS", s1=120, s2=180, c2=WARM)
     lab(c, "AL-QALAM 68:50", t, B[7] + 0.2, B[8] + 0.2)
 
@@ -324,8 +324,8 @@ def s9_mercy(c, t, u):
     light(c, fx - 14, fy + 4, 30, t, 1.05 + 0.25 * g)                           # Yunus (AS)
     motes(c, t, a=0.7 * g); c.restore()
     lin(c, (0, 180, W, 760), DIM)
-    bigtext(c, t, B[8] + 0.15, t2, "HE CALLED", "ON ALLAH", s1=130, s2=210)
-    bigtext(c, t, t2 + 0.05, tm, "THEY", "BELIEVED", s1=130, s2=210)
+    bigtext(c, t, B[8] + 0.15, t2, "HE CALLED", "ON ALLAH", s1=130, s2=190)
+    bigtext(c, t, t2 + 0.05, tm, "THEY", "BELIEVED", s1=130, s2=190)
     bigtext(c, t, tm + 0.05, B[9] + 0.2, "MERCY REACHED", "THEM BOTH", s1=120, s2=200, c2=WARM)
     lab(c, "AL-ANBIYA 21:87", t, B[8] + 0.2, t2); lab(c, YUN + "10:98", t, t2, tm); lab(c, "AL-QALAM 68:49  ·  10:98", t, tm, B[9] + 0.2)
 
