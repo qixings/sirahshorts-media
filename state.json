@@ -1733,7 +1733,7 @@
       "video": "videos/yunus-part3.mp4",
       "date": "2026-12-31",
       "time_ist": "20:00",
-      "status": "scheduled",
+      "status": "posted",
       "fb_video_id": "1765958851760836",
       "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
       "style": "painted (engine)",
@@ -1758,7 +1758,15 @@
       "pin_description": "A whole town believed, and Allah removed the punishment from them. Prophet Yunus was sent to a hundred thousand people or more, and they believed. Surah Yunus 10:98, As-Saffat 37:147-148, Al-Qalam 68:49-50. #ProphetYunus #StoriesOfTheProphets #QuranStories #Islam",
       "wa_text": "A whole town believed, and Allah removed the punishment from them 🌅\n\nProphet Yunus (AS), Part 3: The Town That Believed\n📖 Surah Yunus 10:98, As-Saffat 37:147-148, Al-Qalam 68:49-50",
       "fact_notes": "Qur'an (Saheeh International, translation 20, and Abdel Haleem, 85) fetched locally from api.quran.com on 2026-12-30 and checked line by line. Line 1: 10:98 and 37:148 (they believed, the punishment of disgrace was removed). Line 2: 37:147. Line 3: 37:148, where 'and they believed' is one Arabic word. Line 4: quote of 10:98 (shortened: 'in worldly life' left out). Line 5: 10:98 and 37:148 (enjoyment for a time). Line 6: the question of 10:98, reworded. Line 7: 21:87. Line 8: 68:50. Line 9: 21:87-88, 68:49 (a favor from his Lord reached him) and 10:98. Line 10: 27:16, 27:18-19. Left out: the name of the town, what the punishment looked like or how near it was, that the people went out to pray, how long he was away, and whether he was sent before or after the fish (tafsir only, or scholars differ). No person drawn: Yunus (AS) and Sulaiman (AS) are a glowing light only; the people are only the lit windows of a town.",
-      "note": "Made by the daily run 2026-12-30. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Cuts pinned in prep_audio.sh (checked with a word alignment), inner pauses trimmed to 0.2s, tempo 1.13. git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.5 MB); the public file was downloaded and checked."
+      "note": "Made by the daily run 2026-12-30. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Cuts pinned in prep_audio.sh (checked with a word alignment), inner pauses trimmed to 0.2s, tempo 1.13. git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.5 MB); the public file was downloaded and checked. 8 PM poster 2026-12-31: Reel live; Story publish failed (Fatal -1); YouTube quotaExceeded, so yt_pending (playlist and Pinterest left to the catch-up); WhatsApp post sent with the IG link instead of the YT link.",
+      "ig_media_id": "17971319657981429",
+      "ig_permalink": "https://www.instagram.com/reel/DhndSJavk0b/",
+      "yt_video_id": null,
+      "pin_id": null,
+      "yt_pending": true,
+      "yt_playlist_pending": false,
+      "pin_pending": false,
+      "story_failed": true
     },
     {
       "n": 43,
