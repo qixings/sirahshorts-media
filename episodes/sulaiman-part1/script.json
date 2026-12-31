@@ -1,0 +1,138 @@
+{
+ "title": "Prophet Sulaiman Part 1: The Valley of the Ants",
+ "kind": "series",
+ "fact_notes": [
+  "Qur'an (Saheeh International, translation 20, and Abdel Haleem, 85) fetched locally from api.quran.com on 2027-01-01 and checked line by line.",
+  "Line 1: 27:17-18. Line 2: 27:15. Line 3: 27:16 (short quote). Line 4: 27:17. Line 5: 27:18. Line 6: 27:18 (the ant's words, 'while they perceive not'). Line 7: 27:19 (he smiled, amused at her speech); 'understood' follows from his smile at her words. Lines 8-9: 27:19, shortened: 'to do righteousness of which You approve' is left out. Line 10: 27:17 and 27:19. Line 11: 27:20 (Why do I not see the hoopoe?).",
+  "Left out: where the valley was, the ant's name or size, how far away he heard her, whether the army stopped, the size of the army (tafsir only).",
+  "No person drawn: Dawud (AS) and Sulaiman (AS) are glowing lights only; the men are only rows of spears and banners, the jinn only rows of plain glimmers of light with no shape."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "An army was marching. And one small ant saw it coming.",
+     "spoken": "An army was marching... And one small ant saw it coming.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "Allah gave knowledge to Prophet Dawud and Prophet Sulaiman, and they praised Him.",
+     "spoken": "Allah gave knowledge to Prophet Daawood, and Prophet Sulaymaan... and they praised Him.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "Sulaiman said: “We have been taught the language of birds.”",
+     "spoken": "Sulaymaan said: We have been taught... the language of birds.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "His soldiers gathered before him: jinn, men and birds, all in rows.",
+     "spoken": "His soldiers gathered before him: jinn, men, and birds... all in rows.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "Then they came to the valley of the ants.",
+     "spoken": "Then they came... to the valley of the ants.",
+     "tone": [
+      "tense"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "And one ant called out: “O ants! Enter your homes, or Sulaiman and his soldiers may crush you, without knowing it.”",
+     "spoken": "And one ant called out: O ants! Enter your homes! Or Sulaymaan and his soldiers may crush you... without knowing it.",
+     "tone": [
+      "urgent"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "Sulaiman understood her words, and he smiled.",
+     "spoken": "Sulaymaan understood her words... and he smiled.",
+     "tone": [
+      "warmly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "“My Lord, help me to be grateful for Your favor, upon me and upon my parents.”",
+     "spoken": "My Lord, help me to be grateful for Your favor... upon me, and upon my parents.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "“And admit me, by Your mercy, among Your righteous servants.”",
+     "spoken": "And admit me, by Your mercy, among Your righteous servants.",
+     "tone": [
+      "softly"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "He led a great army, and he asked to be grateful.",
+     "spoken": "He led a great army... and he asked to be grateful.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "But one bird was missing from the rows. Follow for Part 2.",
+     "spoken": "But one bird was missing from the rows. Follow for Part Two.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
