@@ -1779,7 +1779,7 @@
       "video": "videos/special-ring-of-aris.mp4",
       "date": "2027-01-01",
       "time_ist": "20:00",
-      "status": "scheduled",
+      "status": "posted",
       "fb_video_id": "2348518762727015",
       "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
       "style": "painted (engine)",
@@ -1804,7 +1804,14 @@
       "pin_description": "For three days, they searched a well for one small ring. A silver ring engraved \"Muhammad, the Messenger of Allah\" passed from Abu Bakr to Umar to Uthman, until it fell into the well of Aris. Source: Sahih al-Bukhari 5866, 5875, 5879. #Seerah #Hadith #IslamicHistory #Islam",
       "wa_text": "For three days, they searched a well for one small ring 💍\n\nSirah Shorts Special: The Ring That Fell in the Well of Aris\n📖 Source: Sahih al-Bukhari 5866, 5875, 5879",
       "fact_notes": "Sahih al-Bukhari 5866, 5873, 5875, 5878, 5879 and Sahih Muslim 379 (hadith-api number 842), fetched locally from fawazahmed0/hadith-api on 2026-12-31. Teaser: Qur'an 27:18-19 (Sulaiman and the ant), fetched locally from api.quran.com. Lines 1, 6, 7, 8: Bukhari 5879 (Anas): Uthman was sitting at the well of Aris, removed the ring from his hand and it dropped into the well; they kept going to the well with him for three days; the well was drained; the ring was not found. Lines 2-3: Bukhari 5875 (Byzantines, 'do not read your letter unless it is stamped'). Line 4: Bukhari 5875 (silver ring, engraving). Line 5: Bukhari 5866, 5873. Line 9: the adhan says 'I testify that Muhammad is the Messenger of Allah' (Muslim 379), the same words as the engraving. Sahih Muslim (hadith-api 5477) says it fell from Mu'ayqib; the narration only says that Uthman took it off and 'it fell in', following Bukhari, and claims nothing about fault or meaning. The earlier gold ring (Bukhari 5866, 5876) is left out for length. No person is shown, not even as light. The engraving is drawn as three plain strokes, not as writing, out of respect for the names.",
-      "note": "Made by the daily run 2026-12-31. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Cuts pinned in prep_audio.sh (checked with a word alignment). git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked."
+      "note": "Made by the daily run 2026-12-31. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Cuts pinned in prep_audio.sh (checked with a word alignment). git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked.",
+      "ig_media_id": "18021504896969378",
+      "ig_permalink": "https://www.instagram.com/reel/DhqB5rpM1mW/",
+      "yt_video_id": null,
+      "pin_id": null,
+      "yt_pending": true,
+      "pin_pending": true,
+      "yt_playlist_pending": false
     },
     {
       "n": 44,
@@ -10155,6 +10162,11 @@
       "date": "2027-01-01",
       "time_ist": "05:01",
       "note": "All connections active; no Telegram messages; no new IG/FB comments; IG 27 followers; YouTube API quotaExceeded (stats, search, most comments). yunus-part3 confirmed live on IG and FB; its YouTube and Pinterest are pending for the catch-up task. special-ring-of-aris scheduled for tonight (FB confirmed). Made sulaiman-part1 'The Valley of the Ants' (66.1s) for 2 Jan 20:00, FB scheduled (1207280998674146). git push refused (repo not authorized for this scheduled task, and a run cannot add it); everything committed via GitHub API. Tips: pip pocketsphinx (bundled model) force-aligns the voice, so captions and headlines hit the real words (see episodes/sulaiman-part1/render_final.py, reusable: one pass, scene + captions + logo to 720p in 16 parts); save parts to /mnt/files, the workbench resets if a cell passes 180s; encode each part separately in two-pass at 314k with lookahead 8 (one long encode runs out of memory); file must be under 3.5 MB (GitHub body limit 4,718,592 bytes of base64). Next: Sulaiman Part 2 for 3 Jan; Sunday 3 Jan: Ibrahim and Yunus full stories qualify for the long video; next special due 5 Jan (Zamzam)."
+    },
+    {
+      "date": "2027-01-01",
+      "time_ist": "20:10",
+      "note": "8 PM poster: special-ring-of-aris IG Reel live (DhqB5rpM1mW); Story failed (Fatal -1); YouTube upload hit quotaExceeded (video_insert) -> yt_pending/pin_pending (special, no playlist); Telegram LIVE + alert + WhatsApp post (IG link) sent."
     }
   ],
   "long_videos_pending": {
