@@ -1764,7 +1764,7 @@
       "yt_video_id": "Xc7G4Tdeuvk",
       "pin_id": null,
       "yt_pending": false,
-      "yt_playlist_pending": true,
+      "yt_playlist_pending": false,
       "pin_pending": false,
       "story_failed": true
     },
