@@ -1761,10 +1761,10 @@
       "note": "Made by the daily run 2026-12-30. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Cuts pinned in prep_audio.sh (checked with a word alignment), inner pauses trimmed to 0.2s, tempo 1.13. git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.5 MB); the public file was downloaded and checked. 8 PM poster 2026-12-31: Reel live; Story publish failed (Fatal -1); YouTube quotaExceeded, so yt_pending (playlist and Pinterest left to the catch-up); WhatsApp post sent with the IG link instead of the YT link.",
       "ig_media_id": "17971319657981429",
       "ig_permalink": "https://www.instagram.com/reel/DhndSJavk0b/",
-      "yt_video_id": null,
+      "yt_video_id": "Xc7G4Tdeuvk",
       "pin_id": null,
-      "yt_pending": true,
-      "yt_playlist_pending": false,
+      "yt_pending": false,
+      "yt_playlist_pending": true,
       "pin_pending": false,
       "story_failed": true
     },
