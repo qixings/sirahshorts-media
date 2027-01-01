@@ -1,0 +1,140 @@
+{
+ "title": "Prophet Sulaiman Part 2: The Bird That Was Missing",
+ "kind": "series",
+ "fact_notes": [
+  "Qur'an (Saheeh International, translation 20, and Abdel Haleem, 85) fetched locally from api.quran.com on 2027-01-02 and checked line by line.",
+  "Lines 1-2: 27:20, 22-23. Line 3: 27:21 (severe punishment or slaughter, unless he brings a clear reason; the slaughter is left out as sensitive). Line 4: 27:22. Line 5: 27:22. Line 6: 27:23. Line 7: 27:24. Line 8: 27:26, the hoopoe's words. Line 9: 27:27. Line 10: 27:28. Line 11: 27:29 (a noble letter has been delivered to me).",
+  "Left out: the queen's name (Bilqis), how the letter was dropped, distances and the look of the throne (tafsir only); Satan making their deeds pleasing (27:24) and what is hidden (27:25), for length. The throne drawn is plain and empty.",
+  "No person drawn: Sulaiman (AS) is a glowing light only; the queen is only an empty throne and a palace, her people only lamps and lit windows."
+ ],
+ "takes": [
+  {
+   "take": "T01_all",
+   "lines": [
+    {
+     "id": 1,
+     "text": "One bird was missing. And it came back with news of a queen.",
+     "spoken": "One bird was missing... And it came back, with news of a queen.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 2,
+     "text": "Prophet Sulaiman looked over the birds: “Why do I not see the hoopoe?”",
+     "spoken": "Prophet Sulaymaan looked over the birds: Why do I not see... the hoopoe?",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 3,
+     "text": "Without a clear reason, it would face a severe punishment.",
+     "spoken": "Without a clear reason, it would face... a severe punishment.",
+     "tone": [
+      "tense"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 4,
+     "text": "But the hoopoe did not stay away for long.",
+     "spoken": "But the hoopoe did not stay away for long.",
+     "tone": [
+      "hopeful"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 5,
+     "text": "“I have come to you from Sheba, with certain news.”",
+     "spoken": "I have come to you from Sheba... with certain news!",
+     "tone": [
+      "urgent"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 6,
+     "text": "“I found a woman ruling them. She has been given of all things, and she has a great throne.”",
+     "spoken": "I found a woman ruling them. She has been given of all things... and she has a great throne.",
+     "tone": [
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 7,
+     "text": "“But she and her people bow to the sun, instead of Allah.”",
+     "spoken": "But she and her people bow to the sun... instead of Allah.",
+     "tone": [
+      "sad"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 8,
+     "text": "“Allah, there is no god but Him, the Lord of the Great Throne.”",
+     "spoken": "Allah... there is no god but Him. The Lord of the Great Throne.",
+     "tone": [
+      "softly",
+      "awed"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 9,
+     "text": "Sulaiman said: “We will see if you told the truth, or if you lied.”",
+     "spoken": "Sulaymaan said: We will see if you told the truth... or if you lied.",
+     "tone": [
+      "calm",
+      "firm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 10,
+     "text": "“Take this letter of mine to them. Then leave them, and see what they answer.”",
+     "spoken": "Take this letter of mine to them. Then leave them... and see what they answer.",
+     "tone": [
+      "firm"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    },
+    {
+     "id": 11,
+     "text": "And the letter reached the queen. What would she do? Follow for Part 3.",
+     "spoken": "And the letter reached the queen... What would she do? Follow for Part Three.",
+     "tone": [
+      "curious"
+     ],
+     "hero": "",
+     "typed": "",
+     "gap_after": 0.45
+    }
+   ]
+  }
+ ]
+}
