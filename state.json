@@ -1807,9 +1807,9 @@
    "note": "Made by the daily run 2026-12-31. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. Cuts pinned in prep_audio.sh (checked with a word alignment). git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources, committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked.",
    "ig_media_id": "18021504896969378",
    "ig_permalink": "https://www.instagram.com/reel/DhqB5rpM1mW/",
-   "yt_video_id": null,
+   "yt_video_id": "wrgtjW0ZcHk",
    "pin_id": null,
-   "yt_pending": true,
+   "yt_pending": false,
    "pin_pending": true,
    "yt_playlist_pending": false
   },
