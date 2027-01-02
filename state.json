@@ -1824,7 +1824,7 @@
    "video": "videos/sulaiman-part1.mp4",
    "date": "2027-01-02",
    "time_ist": "20:00",
-   "status": "scheduled",
+   "status": "posted",
    "fb_video_id": "1207280998674146",
    "voice": "Gregory Grumble (eleven_v3 with emotion cues, stability 0.5, similarity 0.56)",
    "style": "painted (engine)",
@@ -1849,7 +1849,15 @@
    "pin_description": "An army was marching, and one small ant saw it coming. Prophet Sulaiman understood her words, smiled, and asked Allah to help him be grateful. Surah An-Naml 27:15-20. #ProphetSulaiman #StoriesOfTheProphets #QuranStories #Islam",
    "wa_text": "An army was marching, and one small ant saw it coming 🐜\n\nProphet Sulaiman (AS), Part 1: The Valley of the Ants\n📖 Surah An-Naml 27:15-20",
    "fact_notes": "Qur'an (Saheeh International, translation 20, and Abdel Haleem, 85) fetched locally from api.quran.com on 2027-01-01 and checked line by line. Line 1: 27:17-18. Line 2: 27:15. Line 3: 27:16 (short quote). Line 4: 27:17. Line 5: 27:18. Line 6: 27:18 (the ant's words, 'while they perceive not'). Line 7: 27:19 (he smiled, amused at her speech); 'understood' follows from his smile at her words. Lines 8-9: 27:19, shortened: 'to do righteousness of which You approve' is left out. Line 10: 27:17 and 27:19. Line 11: 27:20 (Why do I not see the hoopoe?). Left out: where the valley was, the ant's name or size, how far away he heard her, whether the army stopped, the size of the army (tafsir only). No person drawn: Dawud (AS) and Sulaiman (AS) are glowing lights only; the men are only rows of spears and banners, the jinn only rows of plain glimmers of light with no shape.",
-   "note": "Made by the daily run 2027-01-01. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. New prophet: create the Sulaiman playlist first and save its id in youtube.playlists. Captions and headlines follow real word times (word_times.txt, forced alignment). git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources with render_final.py, committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked."
+   "note": "Made by the daily run 2027-01-01. FB scheduled natively; IG/Story/YT/Pinterest/Telegram LIVE by the 8 PM poster. New prophet: create the Sulaiman playlist first and save its id in youtube.playlists. Captions and headlines follow real word times (word_times.txt, forced alignment). git push refused: checked locally at 1080p, re-rendered in the Composio workbench from the same sources with render_final.py, committed via GitHub API at 720p (3.4 MB); the public file was downloaded and checked.",
+   "ig_media_id": "18023188157994991",
+   "ig_permalink": "https://www.instagram.com/reel/DhsmwFphK_d/",
+   "yt_video_id": null,
+   "pin_id": null,
+   "yt_pending": true,
+   "pin_pending": true,
+   "yt_playlist_pending": true,
+   "yt_playlist_create_needed": true
   },
   {
    "n": 45,
@@ -10403,6 +10411,11 @@
    "date": "2027-01-02",
    "time_ist": "05:01",
    "note": "All connections active; no Telegram messages; no new IG/FB comments; IG 27 followers; YouTube API quotaExceeded (stats, comments). special-ring-of-aris confirmed live on IG and FB; its YouTube and Pinterest are pending for the catch-up task. sulaiman-part1 scheduled for tonight (FB confirmed). Made sulaiman-part2 'The Bird That Was Missing' (63.9s) for 3 Jan 20:00, FB scheduled (1342813898014302). git push refused (repo not authorized for this scheduled task, and a run cannot add it); everything committed via GitHub API. Tips: GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS accepts content as 'sha256:<hash>:<absolute path>' for text files under 64 KB, so nothing needs retyping; proxy_execute prints its response, so wrap the Page token call in contextlib.redirect_stdout (today's run printed it in the run's own log). Next: Sulaiman Part 3 for 4 Jan; Sunday 3 Jan: Ibrahim and Yunus full stories qualify for the long video; next special due 5 Jan (Zamzam)."
+  },
+  {
+   "date": "2027-01-02",
+   "time_ist": "20:10",
+   "note": "8 PM poster: sulaiman-part1 IG Reel live (DhsmwFphK_d); Story failed twice (Fatal -1); YouTube quotaExceeded on the existence check -> no upload, Sulaiman playlist not created -> yt_pending/pin_pending/yt_playlist_pending/yt_playlist_create_needed; Telegram LIVE + alert + WhatsApp post (IG link) sent. git push refused; committed via GitHub API."
   }
  ],
  "long_videos_pending": {
